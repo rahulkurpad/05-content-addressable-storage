@@ -1,0 +1,29 @@
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+Corpus & Chunker & Layout & Stored & Alloc. & Alloc.+cat. & Meta B/chunk & Files & Ingest MiB/s & Read MiB/s & Scrub MiB/s\\
+\midrule
+Synthetic (6 seeds) & fixed-8k & file & 2.032 & 2.009 & 1.980 & 48 & 2996 & 30 & 38 & 38\\
+Synthetic (6 seeds) & fixed-8k & pack & 2.021 & 2.021 & 1.979 & 105 & 5 & 315 & 343 & 362\\
+Synthetic (6 seeds) & cdcm-8k & file & 2.717 & 2.204 & 2.175 & 49 & 2206 & 30 & 39 & 38\\
+Synthetic (6 seeds) & cdcm-8k & pack & 2.703 & 2.703 & 2.645 & 108 & 5 & 96 & 344 & 337\\
+Synthetic (6 seeds) & fixed-64k & file & 1.823 & 1.804 & 1.797 & 64 & 498 & 141 & 240 & 188\\
+Synthetic (6 seeds) & fixed-64k & pack & 1.822 & 1.822 & 1.813 & 136 & 5 & 996 & 1133 & 1051\\
+Synthetic (6 seeds) & cdcm-64k & file & 2.078 & 2.003 & 1.994 & 67 & 406 & 60 & 238 & 196\\
+Synthetic (6 seeds) & cdcm-64k & pack & 2.077 & 2.076 & 2.065 & 147 & 5 & 102 & 1148 & 1013\\
+\midrule
+USGS DEM (raster) & fixed-8k & file & 1.079 & 1.079 & 1.066 & 48 & 71882 & 16 & 38 & 39\\
+USGS DEM (raster) & fixed-8k & pack & 1.074 & 1.073 & 1.052 & 104 & 13 & 264 & 314 & 407\\
+USGS DEM (raster) & cdcm-8k & file & 2.253 & 1.835 & 1.812 & 49 & 33890 & 26 & 39 & 39\\
+USGS DEM (raster) & cdcm-8k & pack & 2.241 & 2.220 & 2.179 & 104 & 9 & 97 & 323 & 374\\
+\midrule
+USGS lidar (LAZ) & fixed-8k & file & 0.991 & 0.991 & 0.977 & 48 & 46456 & 15 & 36 & 39\\
+USGS lidar (LAZ) & fixed-8k & pack & 0.986 & 0.986 & 0.967 & 104 & 10 & 273 & 321 & 408\\
+USGS lidar (LAZ) & cdcm-8k & file & 0.991 & 0.804 & 0.795 & 48 & 46418 & 14 & 36 & 38\\
+USGS lidar (LAZ) & cdcm-8k & pack & 0.986 & 0.983 & 0.964 & 104 & 10 & 93 & 313 & 410\\
+\midrule
+NIST CAD, extracted & fixed-8k & file & 1.006 & 1.003 & 0.988 & 48 & 35103 & 14 & 38 & 39\\
+NIST CAD, extracted & fixed-8k & pack & 1.001 & 1.000 & 0.979 & 105 & 9 & 192 & 322 & 406\\
+NIST CAD, extracted & cdcm-8k & file & 1.068 & 0.887 & 0.878 & 49 & 29651 & 14 & 41 & 43\\
+NIST CAD, extracted & cdcm-8k & pack & 1.063 & 1.060 & 1.039 & 105 & 9 & 81 & 353 & 437\\
+\bottomrule
+\end{tabular}

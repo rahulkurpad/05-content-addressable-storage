@@ -1,0 +1,32 @@
+{
+ "files": [
+  {
+   "blocks_8k_touched": 5,
+   "cdcm_8k_new_bytes": 94447,
+   "differing_bytes": 605,
+   "file": "v5.0.1/ne_10m_populated_places.dbf",
+   "first_difference_offset": 1,
+   "fixed_8k_new_bytes": 40960,
+   "header_date_bytes_differ": true,
+   "last_difference_offset": 41394257,
+   "previous": "v5.0.0/ne_10m_populated_places.dbf",
+   "same_length": true,
+   "size": 46413168,
+   "whole_new_bytes": 46413168
+  },
+  {
+   "blocks_8k_touched": 3,
+   "cdcm_8k_new_bytes": 33580,
+   "differing_bytes": 228,
+   "file": "v5.1.2/ne_10m_populated_places.dbf",
+   "first_difference_offset": 3,
+   "fixed_8k_new_bytes": 24576,
+   "header_date_bytes_differ": true,
+   "last_difference_offset": 15729457,
+   "previous": "v5.1.1/ne_10m_populated_places.dbf",
+   "same_length": true,
+   "size": 48278068,
+   "whole_new_bytes": 48278068
+  }
+ ]
+}

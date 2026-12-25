@@ -1,0 +1,20 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Strategy & Range p50, warm, no verify ($\mu$s) & Range p50, warm, verify ($\mu$s) & Range p99, warm, verify ($\mu$s) & Bytes read per 64\,KiB request (KiB) & Amplification\\
+\midrule
+none & 181\,{\scriptsize$\pm$12} & -- & -- & 64\,{\scriptsize$\pm$0} & 1.00\,{\scriptsize$\pm$0.00}\\
+whole & 500\,{\scriptsize$\pm$149} & 1075\,{\scriptsize$\pm$472} & 2420\,{\scriptsize$\pm$2872} & 755\,{\scriptsize$\pm$5} & 11.80\,{\scriptsize$\pm$0.08}\\
+fixed-4k & 4775\,{\scriptsize$\pm$2146} & 4313\,{\scriptsize$\pm$368} & 8472\,{\scriptsize$\pm$4715} & 68\,{\scriptsize$\pm$0} & 1.06\,{\scriptsize$\pm$0.00}\\
+fixed-8k & 2748\,{\scriptsize$\pm$1149} & 2690\,{\scriptsize$\pm$860} & 5791\,{\scriptsize$\pm$5677} & 72\,{\scriptsize$\pm$0} & 1.12\,{\scriptsize$\pm$0.00}\\
+fixed-16k & 1306\,{\scriptsize$\pm$114} & 1448\,{\scriptsize$\pm$145} & 2188\,{\scriptsize$\pm$324} & 80\,{\scriptsize$\pm$0} & 1.25\,{\scriptsize$\pm$0.00}\\
+fixed-64k & 652\,{\scriptsize$\pm$47} & 810\,{\scriptsize$\pm$123} & 1575\,{\scriptsize$\pm$630} & 127\,{\scriptsize$\pm$0} & 1.98\,{\scriptsize$\pm$0.00}\\
+cdc-4k & 3337\,{\scriptsize$\pm$310} & 3592\,{\scriptsize$\pm$250} & 6128\,{\scriptsize$\pm$657} & 72\,{\scriptsize$\pm$0} & 1.12\,{\scriptsize$\pm$0.01}\\
+cdc-8k & 1768\,{\scriptsize$\pm$175} & 1938\,{\scriptsize$\pm$170} & 3572\,{\scriptsize$\pm$698} & 79\,{\scriptsize$\pm$1} & 1.24\,{\scriptsize$\pm$0.01}\\
+cdc-16k & 1174\,{\scriptsize$\pm$183} & 1283\,{\scriptsize$\pm$194} & 2807\,{\scriptsize$\pm$1331} & 94\,{\scriptsize$\pm$1} & 1.47\,{\scriptsize$\pm$0.02}\\
+cdc-64k & 613\,{\scriptsize$\pm$38} & 730\,{\scriptsize$\pm$23} & 1385\,{\scriptsize$\pm$112} & 179\,{\scriptsize$\pm$6} & 2.80\,{\scriptsize$\pm$0.09}\\
+cdcm-8k & 2245\,{\scriptsize$\pm$188} & 2563\,{\scriptsize$\pm$279} & 5368\,{\scriptsize$\pm$1707} & 76\,{\scriptsize$\pm$0} & 1.19\,{\scriptsize$\pm$0.01}\\
+fastcdc-8k & 2114\,{\scriptsize$\pm$178} & 2312\,{\scriptsize$\pm$166} & 3542\,{\scriptsize$\pm$494} & 73\,{\scriptsize$\pm$0} & 1.14\,{\scriptsize$\pm$0.00}\\
+rabin-8k & 2178\,{\scriptsize$\pm$159} & 2375\,{\scriptsize$\pm$164} & 4104\,{\scriptsize$\pm$740} & 76\,{\scriptsize$\pm$1} & 1.19\,{\scriptsize$\pm$0.01}\\
+cdc-8k{+}bin & 1866\,{\scriptsize$\pm$200} & 2002\,{\scriptsize$\pm$187} & 3586\,{\scriptsize$\pm$646} & 79\,{\scriptsize$\pm$1} & 1.24\,{\scriptsize$\pm$0.01}\\
+\bottomrule
+\end{tabular}

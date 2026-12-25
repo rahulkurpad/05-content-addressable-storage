@@ -1,0 +1,558 @@
+{
+ "10.1007/3-540-48184-2_32": {
+  "author": [
+   "Merkle"
+  ],
+  "container": [
+   "Lecture Notes in Computer Science",
+   "Advances in Cryptology \u2014 CRYPTO \u201987"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     1988
+    ]
+   ]
+  },
+  "page": "369-378",
+  "title": [
+   "A Digital Signature Based on a Conventional Encryption Function"
+  ],
+  "volume": null
+ },
+ "10.1007/978-1-4613-9323-8_11": {
+  "author": [
+   "Broder"
+  ],
+  "container": [
+   "Sequences II"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     1993
+    ]
+   ]
+  },
+  "page": "143-152",
+  "title": [
+   "Some applications of Rabin\u2019s fingerprinting method"
+  ],
+  "volume": null
+ },
+ "10.1007/978-3-319-63688-7_19": {
+  "author": [
+   "Stevens",
+   "Bursztein",
+   "Karpman",
+   "Albertini",
+   "Markov"
+  ],
+  "container": [
+   "Lecture Notes in Computer Science",
+   "Advances in Cryptology \u2013 CRYPTO 2017"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "page": "570-596",
+  "title": [
+   "The First Collision for Full SHA-1"
+  ],
+  "volume": null
+ },
+ "10.1007/978-3-642-38348-9_18": {
+  "author": [
+   "Bellare",
+   "Keelveedhi",
+   "Ristenpart"
+  ],
+  "container": [
+   "Lecture Notes in Computer Science",
+   "Advances in Cryptology \u2013 EUROCRYPT 2013"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2013
+    ]
+   ]
+  },
+  "page": "296-312",
+  "title": [
+   "Message-Locked Encryption and Secure Deduplication"
+  ],
+  "volume": null
+ },
+ "10.1016/j.patrec.2005.10.010": {
+  "author": [
+   "Fawcett"
+  ],
+  "container": [
+   "Pattern Recognition Letters"
+  ],
+  "issue": "8",
+  "issued": {
+   "date-parts": [
+    [
+     2006,
+     6
+    ]
+   ]
+  },
+  "page": "861-874",
+  "title": [
+   "An introduction to ROC analysis"
+  ],
+  "volume": "27"
+ },
+ "10.1016/j.peva.2014.07.016": {
+  "author": [
+   "Xia",
+   "Jiang",
+   "Feng",
+   "Tian",
+   "Fu",
+   "Zhou"
+  ],
+  "container": [
+   "Performance Evaluation"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     9
+    ]
+   ]
+  },
+  "page": "258-272",
+  "title": [
+   "Ddelta: A deduplication-inspired fast delta compression approach"
+  ],
+  "volume": "79"
+ },
+ "10.1109/JPROC.2016.2571298": {
+  "author": [
+   "Xia",
+   "Jiang",
+   "Feng",
+   "Douglis",
+   "Shilane",
+   "Hua",
+   "Fu",
+   "Zhang",
+   "Zhou"
+  ],
+  "container": [
+   "Proceedings of the IEEE"
+  ],
+  "issue": "9",
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     9
+    ]
+   ]
+  },
+  "page": "1681-1710",
+  "title": [
+   "A Comprehensive Study of the Past, Present, and Future of Data Deduplication"
+  ],
+  "volume": "104"
+ },
+ "10.1109/MASCOT.2009.5366623": {
+  "author": [
+   "Bhagwat",
+   "Eshghi",
+   "Long",
+   "Lillibridge"
+  ],
+  "container": [
+   "2009 IEEE International Symposium on Modeling, Analysis &amp; Simulation of Computer and Telecommunication Systems"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2009,
+     9
+    ]
+   ]
+  },
+  "page": "1-9",
+  "title": [
+   "Extreme Binning: Scalable, parallel deduplication for chunk-based file backup"
+  ],
+  "volume": null
+ },
+ "10.1109/MSP.2010.187": {
+  "author": [
+   "Harnik",
+   "Pinkas",
+   "Shulman-Peleg"
+  ],
+  "container": [
+   "IEEE Security &amp; Privacy Magazine"
+  ],
+  "issue": "6",
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     11
+    ]
+   ]
+  },
+  "page": "40-47",
+  "title": [
+   "Side Channels in Cloud Services: Deduplication in Cloud Storage"
+  ],
+  "volume": "8"
+ },
+ "10.1109/SC.2012.14": {
+  "author": [
+   "Meister",
+   "Kaiser",
+   "Brinkmann",
+   "Cortes",
+   "Kuhn",
+   "Kunkel"
+  ],
+  "container": [
+   "2012 International Conference for High Performance Computing, Networking, Storage and Analysis"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     11
+    ]
+   ]
+  },
+  "page": "1-11",
+  "title": [
+   "A study on data deduplication in HPC storage systems"
+  ],
+  "volume": null
+ },
+ "10.1109/TPDS.2020.2984632": {
+  "author": [
+   "Xia",
+   "Zou",
+   "Jiang",
+   "Zhou",
+   "Liu",
+   "Feng",
+   "Hua",
+   "Hu",
+   "Zhang"
+  ],
+  "container": [
+   "IEEE Transactions on Parallel and Distributed Systems"
+  ],
+  "issue": "9",
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     9,
+     1
+    ]
+   ]
+  },
+  "page": "2017-2031",
+  "title": [
+   "The Design of Fast Content-Defined Chunking for Data Deduplication Based Storage Systems"
+  ],
+  "volume": "31"
+ },
+ "10.1145/2046707.2046765": {
+  "author": [
+   "Halevi",
+   "Harnik",
+   "Pinkas",
+   "Shulman-Peleg"
+  ],
+  "container": [
+   "Proceedings of the 18th ACM conference on Computer and communications security"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2011,
+     10,
+     17
+    ]
+   ]
+  },
+  "page": "491-500",
+  "title": [
+   "Proofs of ownership in remote storage systems"
+  ],
+  "volume": null
+ },
+ "10.1145/2078861.2078864": {
+  "author": [
+   "Meyer",
+   "Bolosky"
+  ],
+  "container": [
+   "ACM Transactions on Storage"
+  ],
+  "issue": "4",
+  "issued": {
+   "date-parts": [
+    [
+     2012,
+     1
+    ]
+   ]
+  },
+  "page": "1-20",
+  "title": [
+   "A study of practical deduplication"
+  ],
+  "volume": "7"
+ },
+ "10.1145/3017428": {
+  "author": [
+   "Shin",
+   "Koo",
+   "Hur"
+  ],
+  "container": [
+   "ACM Computing Surveys"
+  ],
+  "issue": "4",
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     1,
+     9
+    ]
+   ]
+  },
+  "page": "1-38",
+  "title": [
+   "A Survey of Secure Data Deduplication Schemes for Cloud Storage Systems"
+  ],
+  "volume": "49"
+ },
+ "10.1145/3052973.3053019": {
+  "author": [
+   "Armknecht",
+   "Boyd",
+   "Davies",
+   "Gj\u00f8steen",
+   "Toorani"
+  ],
+  "container": [
+   "Proceedings of the 2017 ACM on Asia Conference on Computer and Communications Security"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     4,
+     2
+    ]
+   ]
+  },
+  "page": "266-274",
+  "title": [
+   "Side Channels in Deduplication"
+  ],
+  "volume": null
+ },
+ "10.1145/3357223.3362731": {
+  "author": [
+   "Ni",
+   "Jiang"
+  ],
+  "container": [
+   "Proceedings of the ACM Symposium on Cloud Computing"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     11,
+     20
+    ]
+   ]
+  },
+  "page": "220-232",
+  "title": [
+   "RapidCDC"
+  ],
+  "volume": null
+ },
+ "10.1145/3652892.3700766": {
+  "author": [
+   "Udayashankar",
+   "Baba",
+   "Al-Kiswany"
+  ],
+  "container": [
+   "Proceedings of the 25th International Middleware Conference"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     12,
+     2
+    ]
+   ]
+  },
+  "page": "292-298",
+  "title": [
+   "SeqCDC: Hashless Content-Defined Chunking for Data Deduplication"
+  ],
+  "volume": null
+ },
+ "10.1145/502034.502052": {
+  "author": [
+   "Muthitacharoen",
+   "Chen",
+   "Mazi\u00e8res"
+  ],
+  "container": [
+   "Proceedings of the eighteenth ACM symposium on Operating systems principles"
+  ],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2001,
+     10,
+     21
+    ]
+   ]
+  },
+  "page": "174-187",
+  "title": [
+   "A low-bandwidth network file system"
+  ],
+  "volume": null
+ },
+ "10.2202/1544-6115.1585": {
+  "author": [
+   "Phipson",
+   "Smyth"
+  ],
+  "container": [
+   "Statistical Applications in Genetics and Molecular Biology"
+  ],
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     10,
+     31
+    ]
+   ]
+  },
+  "page": null,
+  "title": [
+   "Permutation P-values Should Never Be Zero: Calculating Exact P-values When Permutations Are Randomly Drawn"
+  ],
+  "volume": "9"
+ },
+ "10.48550/arXiv.1407.3561": {
+  "author": [
+   "Benet"
+  ],
+  "container": null,
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "page": null,
+  "title": [
+   "IPFS - Content Addressed, Versioned, P2P File System"
+  ],
+  "volume": null
+ },
+ "10.6028/NIST.FIPS.180-4": {
+  "author": [
+   null
+  ],
+  "container": [],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "page": null,
+  "title": [
+   "Secure hash standard"
+  ],
+  "volume": null
+ },
+ "10.6028/NIST.FIPS.202": {
+  "author": [
+   null
+  ],
+  "container": [],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2015
+    ]
+   ]
+  },
+  "page": null,
+  "title": [
+   "SHA-3 standard :"
+  ],
+  "volume": null
+ },
+ "10.6028/NIST.SP.800-131Ar2": {
+  "author": [
+   "Barker",
+   "Roginsky"
+  ],
+  "container": [],
+  "issue": null,
+  "issued": {
+   "date-parts": [
+    [
+     2019,
+     3
+    ]
+   ]
+  },
+  "page": null,
+  "title": [
+   "Transitioning the use of cryptographic algorithms and key lengths"
+  ],
+  "volume": null
+ }
+}

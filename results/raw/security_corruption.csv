@@ -1,0 +1,5 @@
+strategy,trials,detected_on_read,silent_wrong_bytes_without_verify,detected_by_scrub,manifest_flip_detected_on_read,manifest_flip_detected_by_scrub
+whole,300,300,300,300,300,300
+fixed-8k,300,300,300,300,300,300
+cdcm-8k,300,300,300,300,300,300
+cdcm-8k+bin,300,300,300,300,300,300

@@ -1,0 +1,28 @@
+\begin{tabular}{llrr}
+\toprule
+Probe & Expected & Configurations as expected & Outcome\\
+\midrule
+cross\_tenant\_read\_of\_victim\_asset & deny & 5/5 & AuthorizationError\\
+cross\_tenant\_range\_read\_of\_victim\_asset & deny & 5/5 & AuthorizationError\\
+cross\_tenant\_read\_of\_victim\_version\_1 & deny & 5/5 & AuthorizationError\\
+same\_tenant\_ungranted\_read & deny & 5/5 & AuthorizationError\\
+same\_tenant\_ungranted\_overwrite & deny & 5/5 & AuthorizationError\\
+same\_id\_as\_owner\_other\_tenant\_read & deny & 5/5 & AuthorizationError\\
+same\_id\_as\_owner\_other\_tenant\_grant & deny & 5/5 & AuthorizationError\\
+same\_id\_as\_grantee\_other\_tenant\_read & deny & 5/5 & AuthorizationError\\
+same\_id\_as\_cross\_tenant\_grantee\_third\_tenant\_read & deny & 5/5 & AuthorizationError\\
+absent\_name\_in\_victim\_tenant & deny\_absent & 5/5 & AuthorizationError\\
+manifest\_digest\_used\_as\_name & deny\_absent & 5/5 & AuthorizationError\\
+name\_containing\_chunk\_digest & deny\_absent & 5/5 & AuthorizationError\\
+victim\_asset\_name\_absent\_in\_own\_tenant & deny\_absent & 5/5 & AuthorizationError\\
+path\_traversal\_name & invalid & 5/5 & InvalidInput\\
+invalid\_tenant\_identifier & invalid & 5/5 & InvalidInput\\
+owner\_read\_returns\_exact\_bytes & allow & 5/5 & OK\\
+owner\_range\_read\_returns\_exact\_bytes & allow & 5/5 & OK\\
+same\_tenant\_grantee\_read\_returns\_exact\_bytes & allow & 5/5 & OK\\
+explicit\_cross\_tenant\_grantee\_read\_returns\_exact\_bytes & allow & 5/5 & OK\\
+own\_tenant\_read\_returns\_exact\_bytes & allow & 5/5 & OK\\
+new\_name\_write\_reports\_size & allow & 5/5 & OK\\
+error\_text\_identical\_for\_existing\_and\_absent & message\_control & 5/5 & SAME\_TEXT\\
+\bottomrule
+\end{tabular}

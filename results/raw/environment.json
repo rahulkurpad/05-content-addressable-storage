@@ -1,0 +1,49 @@
+{
+ "code_changed_during_run": [],
+ "code_changed_paths": [],
+ "code_dirty_vs_parent": false,
+ "code_object_ids": {
+  "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+  "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+  "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+  "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+  "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+  "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+  "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+ },
+ "code_object_ids_end": {
+  "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+  "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+  "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+  "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+  "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+  "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+  "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+ },
+ "code_unchanged_during_run": true,
+ "cpu": "Apple M1 Pro",
+ "filesystem": "Filesystem   512-blocks      Used Available Capacity iused     ifree %iused  Mounted on\n/dev/disk3s5  965595304 786709744 127756608    87% 7852593 638783040    1%   /System/Volumes/Data",
+ "loadavg_at_end": [
+  4.0693359375,
+  5.0478515625,
+  5.916015625
+ ],
+ "loadavg_at_record": [
+  25.341796875,
+  22.5419921875,
+  14.62548828125
+ ],
+ "logical_cpus": "10",
+ "machine": "arm64",
+ "matplotlib": "3.11.2",
+ "memory_bytes": "34359738368",
+ "numpy": "2.5.5",
+ "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+ "platform": "macOS-26.7.5-arm64-arm-64bit-Mach-O",
+ "python": "3.13.13 (main, Apr 21 2026, 08:54:47) [Clang 17.0.0 (clang-1700.6.3.2)]",
+ "python_tested": "3.13.13",
+ "run_mode": "full",
+ "sqlite": "3.51.0",
+ "study_path": "studies/05-content-addressable-storage",
+ "tectonic": "Tectonic 0.17.0"
+}

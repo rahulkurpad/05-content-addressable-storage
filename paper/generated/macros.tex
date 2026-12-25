@@ -1,0 +1,3350 @@
+\newcommand{\AuthzAbsentDenied}{20}
+\newcommand{\AuthzAbsentProbes}{20}
+\newcommand{\AuthzAllExpected}{110}
+\newcommand{\AuthzAllProbes}{110}
+\newcommand{\AuthzConfigs}{5}
+\newcommand{\AuthzControlAllowed}{30}
+\newcommand{\AuthzControlProbes}{30}
+\newcommand{\AuthzInvalidProbes}{10}
+\newcommand{\AuthzInvalidRejected}{10}
+\newcommand{\AuthzMessageControls}{5}
+\newcommand{\AuthzMessageControlsIdentical}{5}
+\newcommand{\AuthzProbeTypes}{22}
+\newcommand{\AuthzRealDenied}{45}
+\newcommand{\AuthzRealOther}{0}
+\newcommand{\AuthzRealProbes}{45}
+\newcommand{\BestAllocLabel}{rabin-16k}
+\newcommand{\BestNetLabel}{rabin-4k}
+\newcommand{\BestNetbinLabel}{rabin-4k}
+\newcommand{\BestPackLabel}{rabin-4k}
+\newcommand{\BinVsJsonManifest}{-175062 (-186609---163515)}
+\newcommand{\BinVsJsonManifestHalf}{11547}
+\newcommand{\BinVsJsonManifestM}{-175062}
+\newcommand{\CatalogPFiveZeroCdcEightK}{9.3 (9.2--9.5)}
+\newcommand{\CatalogPFiveZeroCdcEightKBin}{9.5 (9.3--9.6)}
+\newcommand{\CatalogPFiveZeroCdcEightKBinHalf}{0.2}
+\newcommand{\CatalogPFiveZeroCdcEightKBinM}{9.5}
+\newcommand{\CatalogPFiveZeroCdcEightKHalf}{0.2}
+\newcommand{\CatalogPFiveZeroCdcEightKM}{9.3}
+\newcommand{\CatalogPFiveZeroCdcFourK}{9.6 (9.3--9.8)}
+\newcommand{\CatalogPFiveZeroCdcFourKHalf}{0.2}
+\newcommand{\CatalogPFiveZeroCdcFourKM}{9.6}
+\newcommand{\CatalogPFiveZeroCdcSixteenK}{8.3 (8.2--8.4)}
+\newcommand{\CatalogPFiveZeroCdcSixteenKHalf}{0.1}
+\newcommand{\CatalogPFiveZeroCdcSixteenKM}{8.3}
+\newcommand{\CatalogPFiveZeroCdcSixtyFourK}{8.3 (8.1--8.5)}
+\newcommand{\CatalogPFiveZeroCdcSixtyFourKHalf}{0.2}
+\newcommand{\CatalogPFiveZeroCdcSixtyFourKM}{8.3}
+\newcommand{\CatalogPFiveZeroCdcmEightK}{9.6 (9.2--9.9)}
+\newcommand{\CatalogPFiveZeroCdcmEightKHalf}{0.3}
+\newcommand{\CatalogPFiveZeroCdcmEightKM}{9.6}
+\newcommand{\CatalogPFiveZeroFastcdcEightK}{9.5 (9.3--9.7)}
+\newcommand{\CatalogPFiveZeroFastcdcEightKHalf}{0.2}
+\newcommand{\CatalogPFiveZeroFastcdcEightKM}{9.5}
+\newcommand{\CatalogPFiveZeroFixedEightK}{9.6 (9.2--9.9)}
+\newcommand{\CatalogPFiveZeroFixedEightKHalf}{0.4}
+\newcommand{\CatalogPFiveZeroFixedEightKM}{9.6}
+\newcommand{\CatalogPFiveZeroFixedFourK}{9.5 (9.3--9.7)}
+\newcommand{\CatalogPFiveZeroFixedFourKHalf}{0.2}
+\newcommand{\CatalogPFiveZeroFixedFourKM}{9.5}
+\newcommand{\CatalogPFiveZeroFixedSixteenK}{9.5 (9.4--9.6)}
+\newcommand{\CatalogPFiveZeroFixedSixteenKHalf}{0.1}
+\newcommand{\CatalogPFiveZeroFixedSixteenKM}{9.5}
+\newcommand{\CatalogPFiveZeroFixedSixtyFourK}{8.4 (8.1--8.8)}
+\newcommand{\CatalogPFiveZeroFixedSixtyFourKHalf}{0.3}
+\newcommand{\CatalogPFiveZeroFixedSixtyFourKM}{8.4}
+\newcommand{\CatalogPFiveZeroRabinEightK}{9.6 (9.4--9.8)}
+\newcommand{\CatalogPFiveZeroRabinEightKHalf}{0.2}
+\newcommand{\CatalogPFiveZeroRabinEightKM}{9.6}
+\newcommand{\CatalogPFiveZeroWhole}{8.2 (8.0--8.5)}
+\newcommand{\CatalogPFiveZeroWholeHalf}{0.3}
+\newcommand{\CatalogPFiveZeroWholeM}{8.2}
+\newcommand{\ColdVsWarmRatioMean}{1.0}
+\newcommand{\ColdWarmRatio}{0.99}
+\newcommand{\CorrDetected}{1200}
+\newcommand{\CorrManRead}{1200}
+\newcommand{\CorrManScrub}{1200}
+\newcommand{\CorrScrub}{1200}
+\newcommand{\CorrSilent}{1200}
+\newcommand{\CorrTrials}{1200}
+\newcommand{\CpuCdcEightK}{22.8 (22.0--23.5)}
+\newcommand{\CpuCdcEightKBin}{23.2 (21.5--24.9)}
+\newcommand{\CpuCdcEightKBinHalf}{1.7}
+\newcommand{\CpuCdcEightKBinM}{23.2}
+\newcommand{\CpuCdcEightKHalf}{0.7}
+\newcommand{\CpuCdcEightKM}{22.8}
+\newcommand{\CpuCdcFourK}{35.5 (32.8--38.2)}
+\newcommand{\CpuCdcFourKHalf}{2.7}
+\newcommand{\CpuCdcFourKM}{35.5}
+\newcommand{\CpuCdcSixteenK}{16.7 (15.6--17.8)}
+\newcommand{\CpuCdcSixteenKHalf}{1.1}
+\newcommand{\CpuCdcSixteenKM}{16.7}
+\newcommand{\CpuCdcSixtyFourK}{11.8 (11.2--12.4)}
+\newcommand{\CpuCdcSixtyFourKHalf}{0.6}
+\newcommand{\CpuCdcSixtyFourKM}{11.8}
+\newcommand{\CpuCdcmEightK}{26.4 (24.8--28.1)}
+\newcommand{\CpuCdcmEightKHalf}{1.6}
+\newcommand{\CpuCdcmEightKM}{26.4}
+\newcommand{\CpuFastcdcEightK}{26.6 (25.3--27.8)}
+\newcommand{\CpuFastcdcEightKHalf}{1.2}
+\newcommand{\CpuFastcdcEightKM}{26.6}
+\newcommand{\CpuFixedEightK}{23.9 (22.1--25.7)}
+\newcommand{\CpuFixedEightKHalf}{1.8}
+\newcommand{\CpuFixedEightKM}{23.9}
+\newcommand{\CpuFixedFourK}{48.4 (39.8--57.1)}
+\newcommand{\CpuFixedFourKHalf}{8.7}
+\newcommand{\CpuFixedFourKM}{48.4}
+\newcommand{\CpuFixedSixteenK}{14.9 (13.8--16.0)}
+\newcommand{\CpuFixedSixteenKHalf}{1.1}
+\newcommand{\CpuFixedSixteenKM}{14.9}
+\newcommand{\CpuFixedSixtyFourK}{5.0 (4.7--5.3)}
+\newcommand{\CpuFixedSixtyFourKHalf}{0.3}
+\newcommand{\CpuFixedSixtyFourKM}{5.0}
+\newcommand{\CpuNone}{0.5 (0.4--0.5)}
+\newcommand{\CpuNoneHalf}{0.0}
+\newcommand{\CpuNoneM}{0.5}
+\newcommand{\CpuRabinEightK}{114.4 (110.0--118.9)}
+\newcommand{\CpuRabinEightKHalf}{4.4}
+\newcommand{\CpuRabinEightKM}{114.4}
+\newcommand{\CpuWhole}{1.9 (1.5--2.3)}
+\newcommand{\CpuWholeHalf}{0.4}
+\newcommand{\CpuWholeM}{1.9}
+\newcommand{\DbAllocKibCdcEightK}{256 (219--293)}
+\newcommand{\DbAllocKibCdcEightKBin}{256 (219--293)}
+\newcommand{\DbAllocKibCdcEightKBinHalf}{37}
+\newcommand{\DbAllocKibCdcEightKBinM}{256}
+\newcommand{\DbAllocKibCdcEightKHalf}{37}
+\newcommand{\DbAllocKibCdcEightKM}{256}
+\newcommand{\DbAllocKibCdcFourK}{411 (378--444)}
+\newcommand{\DbAllocKibCdcFourKHalf}{33}
+\newcommand{\DbAllocKibCdcFourKM}{411}
+\newcommand{\DbAllocKibCdcSixteenK}{156 (150--163)}
+\newcommand{\DbAllocKibCdcSixteenKHalf}{6}
+\newcommand{\DbAllocKibCdcSixteenKM}{156}
+\newcommand{\DbAllocKibCdcSixtyFourK}{89 (85--94)}
+\newcommand{\DbAllocKibCdcSixtyFourKHalf}{4}
+\newcommand{\DbAllocKibCdcSixtyFourKM}{89}
+\newcommand{\DbAllocKibCdcmEightK}{283 (250--316)}
+\newcommand{\DbAllocKibCdcmEightKHalf}{33}
+\newcommand{\DbAllocKibCdcmEightKM}{283}
+\newcommand{\DbAllocKibFastcdcEightK}{288 (288--288)}
+\newcommand{\DbAllocKibFastcdcEightKHalf}{0}
+\newcommand{\DbAllocKibFastcdcEightKM}{288}
+\newcommand{\DbAllocKibFixedEightK}{373 (339--408)}
+\newcommand{\DbAllocKibFixedEightKHalf}{35}
+\newcommand{\DbAllocKibFixedEightKM}{373}
+\newcommand{\DbAllocKibFixedFourK}{629 (571--688)}
+\newcommand{\DbAllocKibFixedFourKHalf}{59}
+\newcommand{\DbAllocKibFixedFourKM}{629}
+\newcommand{\DbAllocKibFixedSixteenK}{222 (197--248)}
+\newcommand{\DbAllocKibFixedSixteenKHalf}{25}
+\newcommand{\DbAllocKibFixedSixteenKM}{222}
+\newcommand{\DbAllocKibFixedSixtyFourK}{105 (102--109)}
+\newcommand{\DbAllocKibFixedSixtyFourKHalf}{3}
+\newcommand{\DbAllocKibFixedSixtyFourKM}{105}
+\newcommand{\DbAllocKibNone}{0 (0--0)}
+\newcommand{\DbAllocKibNoneHalf}{0}
+\newcommand{\DbAllocKibNoneM}{0}
+\newcommand{\DbAllocKibRabinEightK}{288 (288--288)}
+\newcommand{\DbAllocKibRabinEightKHalf}{0}
+\newcommand{\DbAllocKibRabinEightKM}{288}
+\newcommand{\DbAllocKibWhole}{60 (60--60)}
+\newcommand{\DbAllocKibWholeHalf}{0}
+\newcommand{\DbAllocKibWholeM}{60}
+\newcommand{\DuprateCdcEightKZeroPEight}{3.73 (3.60--3.86)}
+\newcommand{\DuprateCdcEightKZeroPEightHalf}{0.13}
+\newcommand{\DuprateCdcEightKZeroPEightM}{3.73}
+\newcommand{\DuprateCdcEightKZeroPFour}{2.96 (2.66--3.25)}
+\newcommand{\DuprateCdcEightKZeroPFourHalf}{0.29}
+\newcommand{\DuprateCdcEightKZeroPFourM}{2.96}
+\newcommand{\DuprateCdcEightKZeroPSix}{3.39 (3.16--3.61)}
+\newcommand{\DuprateCdcEightKZeroPSixHalf}{0.23}
+\newcommand{\DuprateCdcEightKZeroPSixM}{3.39}
+\newcommand{\DuprateCdcEightKZeroPTwo}{2.66 (2.49--2.84)}
+\newcommand{\DuprateCdcEightKZeroPTwoHalf}{0.18}
+\newcommand{\DuprateCdcEightKZeroPTwoM}{2.66}
+\newcommand{\DuprateCdcEightKZeroPZero}{2.47 (2.36--2.59)}
+\newcommand{\DuprateCdcEightKZeroPZeroHalf}{0.12}
+\newcommand{\DuprateCdcEightKZeroPZeroM}{2.47}
+\newcommand{\DuprateCdcmEightKZeroPEight}{3.75 (3.62--3.89)}
+\newcommand{\DuprateCdcmEightKZeroPEightHalf}{0.13}
+\newcommand{\DuprateCdcmEightKZeroPEightM}{3.75}
+\newcommand{\DuprateCdcmEightKZeroPFour}{3.01 (2.70--3.31)}
+\newcommand{\DuprateCdcmEightKZeroPFourHalf}{0.31}
+\newcommand{\DuprateCdcmEightKZeroPFourM}{3.01}
+\newcommand{\DuprateCdcmEightKZeroPSix}{3.42 (3.19--3.64)}
+\newcommand{\DuprateCdcmEightKZeroPSixHalf}{0.23}
+\newcommand{\DuprateCdcmEightKZeroPSixM}{3.42}
+\newcommand{\DuprateCdcmEightKZeroPTwo}{2.72 (2.54--2.90)}
+\newcommand{\DuprateCdcmEightKZeroPTwoHalf}{0.18}
+\newcommand{\DuprateCdcmEightKZeroPTwoM}{2.72}
+\newcommand{\DuprateCdcmEightKZeroPZero}{2.53 (2.41--2.66)}
+\newcommand{\DuprateCdcmEightKZeroPZeroHalf}{0.13}
+\newcommand{\DuprateCdcmEightKZeroPZeroM}{2.53}
+\newcommand{\DuprateFixedEightKZeroPEight}{3.42 (3.17--3.66)}
+\newcommand{\DuprateFixedEightKZeroPEightHalf}{0.24}
+\newcommand{\DuprateFixedEightKZeroPEightM}{3.42}
+\newcommand{\DuprateFixedEightKZeroPFour}{2.41 (2.20--2.61)}
+\newcommand{\DuprateFixedEightKZeroPFourHalf}{0.20}
+\newcommand{\DuprateFixedEightKZeroPFourM}{2.41}
+\newcommand{\DuprateFixedEightKZeroPSix}{2.95 (2.72--3.18)}
+\newcommand{\DuprateFixedEightKZeroPSixHalf}{0.23}
+\newcommand{\DuprateFixedEightKZeroPSixM}{2.95}
+\newcommand{\DuprateFixedEightKZeroPTwo}{2.04 (1.90--2.18)}
+\newcommand{\DuprateFixedEightKZeroPTwoHalf}{0.14}
+\newcommand{\DuprateFixedEightKZeroPTwoM}{2.04}
+\newcommand{\DuprateFixedEightKZeroPZero}{1.84 (1.76--1.92)}
+\newcommand{\DuprateFixedEightKZeroPZeroHalf}{0.08}
+\newcommand{\DuprateFixedEightKZeroPZeroM}{1.84}
+\newcommand{\DuprateWholeZeroPEight}{2.78 (2.43--3.13)}
+\newcommand{\DuprateWholeZeroPEightHalf}{0.35}
+\newcommand{\DuprateWholeZeroPEightM}{2.78}
+\newcommand{\DuprateWholeZeroPFour}{1.57 (1.45--1.69)}
+\newcommand{\DuprateWholeZeroPFourHalf}{0.12}
+\newcommand{\DuprateWholeZeroPFourM}{1.57}
+\newcommand{\DuprateWholeZeroPSix}{2.02 (1.90--2.14)}
+\newcommand{\DuprateWholeZeroPSixHalf}{0.12}
+\newcommand{\DuprateWholeZeroPSixM}{2.02}
+\newcommand{\DuprateWholeZeroPTwo}{1.23 (1.19--1.26)}
+\newcommand{\DuprateWholeZeroPTwoHalf}{0.03}
+\newcommand{\DuprateWholeZeroPTwoM}{1.23}
+\newcommand{\DuprateWholeZeroPZero}{1.03 (1.02--1.05)}
+\newcommand{\DuprateWholeZeroPZeroHalf}{0.02}
+\newcommand{\DuprateWholeZeroPZeroM}{1.03}
+\newcommand{\EditAppendCdcEightK}{1.4 (1.3--1.5)}
+\newcommand{\EditAppendCdcEightKHalf}{0.1}
+\newcommand{\EditAppendCdcEightKM}{1.4}
+\newcommand{\EditAppendCdcSixtyFourK}{3.8 (3.2--4.4)}
+\newcommand{\EditAppendCdcSixtyFourKHalf}{0.6}
+\newcommand{\EditAppendCdcSixtyFourKM}{3.8}
+\newcommand{\EditAppendCdcTwoK}{1.1 (1.1--1.1)}
+\newcommand{\EditAppendCdcTwoKHalf}{0.0}
+\newcommand{\EditAppendCdcTwoKM}{1.1}
+\newcommand{\EditAppendCdcmEightK}{1.3 (1.3--1.4)}
+\newcommand{\EditAppendCdcmEightKHalf}{0.0}
+\newcommand{\EditAppendCdcmEightKM}{1.3}
+\newcommand{\EditAppendCdcmSixtyFourK}{3.4 (2.8--4.0)}
+\newcommand{\EditAppendCdcmSixtyFourKHalf}{0.6}
+\newcommand{\EditAppendCdcmSixtyFourKM}{3.4}
+\newcommand{\EditAppendFastcdcEightK}{1.3 (1.2--1.3)}
+\newcommand{\EditAppendFastcdcEightKHalf}{0.0}
+\newcommand{\EditAppendFastcdcEightKM}{1.3}
+\newcommand{\EditAppendFastcdcSixtyFourK}{2.7 (2.4--3.0)}
+\newcommand{\EditAppendFastcdcSixtyFourKHalf}{0.3}
+\newcommand{\EditAppendFastcdcSixtyFourKM}{2.7}
+\newcommand{\EditAppendFixedEightK}{1.1 (1.0--1.1)}
+\newcommand{\EditAppendFixedEightKHalf}{0.0}
+\newcommand{\EditAppendFixedEightKM}{1.1}
+\newcommand{\EditAppendFixedSixtyFourK}{2.3 (2.2--2.4)}
+\newcommand{\EditAppendFixedSixtyFourKHalf}{0.1}
+\newcommand{\EditAppendFixedSixtyFourKM}{2.3}
+\newcommand{\EditAppendFixedTwoK}{1.0 (1.0--1.0)}
+\newcommand{\EditAppendFixedTwoKHalf}{0.0}
+\newcommand{\EditAppendFixedTwoKM}{1.0}
+\newcommand{\EditAppendRabinEightK}{1.3 (1.2--1.4)}
+\newcommand{\EditAppendRabinEightKHalf}{0.1}
+\newcommand{\EditAppendRabinEightKM}{1.3}
+\newcommand{\EditAppendRabinSixtyFourK}{2.6 (2.3--3.0)}
+\newcommand{\EditAppendRabinSixtyFourKHalf}{0.3}
+\newcommand{\EditAppendRabinSixtyFourKM}{2.6}
+\newcommand{\EditAppendWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditAppendWholeHalf}{0.0}
+\newcommand{\EditAppendWholeM}{100.0}
+\newcommand{\EditDeleteCdcEightK}{0.9 (0.7--1.0)}
+\newcommand{\EditDeleteCdcEightKHalf}{0.1}
+\newcommand{\EditDeleteCdcEightKM}{0.9}
+\newcommand{\EditDeleteCdcSixtyFourK}{7.1 (6.3--7.8)}
+\newcommand{\EditDeleteCdcSixtyFourKHalf}{0.7}
+\newcommand{\EditDeleteCdcSixtyFourKM}{7.1}
+\newcommand{\EditDeleteCdcTwoK}{0.2 (0.2--0.2)}
+\newcommand{\EditDeleteCdcTwoKHalf}{0.0}
+\newcommand{\EditDeleteCdcTwoKM}{0.2}
+\newcommand{\EditDeleteCdcmEightK}{0.7 (0.6--0.9)}
+\newcommand{\EditDeleteCdcmEightKHalf}{0.1}
+\newcommand{\EditDeleteCdcmEightKM}{0.7}
+\newcommand{\EditDeleteCdcmSixtyFourK}{6.0 (5.2--6.7)}
+\newcommand{\EditDeleteCdcmSixtyFourKHalf}{0.8}
+\newcommand{\EditDeleteCdcmSixtyFourKM}{6.0}
+\newcommand{\EditDeleteFastcdcEightK}{1.0 (0.8--1.2)}
+\newcommand{\EditDeleteFastcdcEightKHalf}{0.2}
+\newcommand{\EditDeleteFastcdcEightKM}{1.0}
+\newcommand{\EditDeleteFastcdcSixtyFourK}{4.4 (3.4--5.3)}
+\newcommand{\EditDeleteFastcdcSixtyFourKHalf}{1.0}
+\newcommand{\EditDeleteFastcdcSixtyFourKM}{4.4}
+\newcommand{\EditDeleteFixedEightK}{51.3 (45.3--57.3)}
+\newcommand{\EditDeleteFixedEightKHalf}{6.0}
+\newcommand{\EditDeleteFixedEightKM}{51.3}
+\newcommand{\EditDeleteFixedSixtyFourK}{52.8 (46.8--58.8)}
+\newcommand{\EditDeleteFixedSixtyFourKHalf}{6.0}
+\newcommand{\EditDeleteFixedSixtyFourKM}{52.8}
+\newcommand{\EditDeleteFixedTwoK}{51.1 (45.1--57.1)}
+\newcommand{\EditDeleteFixedTwoKHalf}{6.0}
+\newcommand{\EditDeleteFixedTwoKM}{51.1}
+\newcommand{\EditDeleteRabinEightK}{0.7 (0.6--0.8)}
+\newcommand{\EditDeleteRabinEightKHalf}{0.1}
+\newcommand{\EditDeleteRabinEightKM}{0.7}
+\newcommand{\EditDeleteRabinSixtyFourK}{4.7 (3.8--5.6)}
+\newcommand{\EditDeleteRabinSixtyFourKHalf}{0.9}
+\newcommand{\EditDeleteRabinSixtyFourKM}{4.7}
+\newcommand{\EditDeleteWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditDeleteWholeHalf}{0.0}
+\newcommand{\EditDeleteWholeM}{100.0}
+\newcommand{\EditExactCdcEightK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactCdcEightKHalf}{0.0}
+\newcommand{\EditExactCdcEightKM}{0.0}
+\newcommand{\EditExactCdcSixtyFourK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactCdcSixtyFourKHalf}{0.0}
+\newcommand{\EditExactCdcSixtyFourKM}{0.0}
+\newcommand{\EditExactCdcTwoK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactCdcTwoKHalf}{0.0}
+\newcommand{\EditExactCdcTwoKM}{0.0}
+\newcommand{\EditExactCdcmEightK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactCdcmEightKHalf}{0.0}
+\newcommand{\EditExactCdcmEightKM}{0.0}
+\newcommand{\EditExactCdcmSixtyFourK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactCdcmSixtyFourKHalf}{0.0}
+\newcommand{\EditExactCdcmSixtyFourKM}{0.0}
+\newcommand{\EditExactFastcdcEightK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactFastcdcEightKHalf}{0.0}
+\newcommand{\EditExactFastcdcEightKM}{0.0}
+\newcommand{\EditExactFastcdcSixtyFourK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactFastcdcSixtyFourKHalf}{0.0}
+\newcommand{\EditExactFastcdcSixtyFourKM}{0.0}
+\newcommand{\EditExactFixedEightK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactFixedEightKHalf}{0.0}
+\newcommand{\EditExactFixedEightKM}{0.0}
+\newcommand{\EditExactFixedSixtyFourK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactFixedSixtyFourKHalf}{0.0}
+\newcommand{\EditExactFixedSixtyFourKM}{0.0}
+\newcommand{\EditExactFixedTwoK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactFixedTwoKHalf}{0.0}
+\newcommand{\EditExactFixedTwoKM}{0.0}
+\newcommand{\EditExactRabinEightK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactRabinEightKHalf}{0.0}
+\newcommand{\EditExactRabinEightKM}{0.0}
+\newcommand{\EditExactRabinSixtyFourK}{0.0 (0.0--0.0)}
+\newcommand{\EditExactRabinSixtyFourKHalf}{0.0}
+\newcommand{\EditExactRabinSixtyFourKM}{0.0}
+\newcommand{\EditExactWhole}{0.0 (0.0--0.0)}
+\newcommand{\EditExactWholeHalf}{0.0}
+\newcommand{\EditExactWholeM}{0.0}
+\newcommand{\EditHeaderCdcEightK}{0.5 (0.4--0.6)}
+\newcommand{\EditHeaderCdcEightKHalf}{0.1}
+\newcommand{\EditHeaderCdcEightKM}{0.5}
+\newcommand{\EditHeaderCdcSixtyFourK}{3.7 (3.1--4.2)}
+\newcommand{\EditHeaderCdcSixtyFourKHalf}{0.6}
+\newcommand{\EditHeaderCdcSixtyFourKM}{3.7}
+\newcommand{\EditHeaderCdcTwoK}{0.1 (0.1--0.1)}
+\newcommand{\EditHeaderCdcTwoKHalf}{0.0}
+\newcommand{\EditHeaderCdcTwoKM}{0.1}
+\newcommand{\EditHeaderCdcmEightK}{0.4 (0.4--0.5)}
+\newcommand{\EditHeaderCdcmEightKHalf}{0.1}
+\newcommand{\EditHeaderCdcmEightKM}{0.4}
+\newcommand{\EditHeaderCdcmSixtyFourK}{3.1 (2.6--3.6)}
+\newcommand{\EditHeaderCdcmSixtyFourKHalf}{0.5}
+\newcommand{\EditHeaderCdcmSixtyFourKM}{3.1}
+\newcommand{\EditHeaderFastcdcEightK}{0.4 (0.3--0.4)}
+\newcommand{\EditHeaderFastcdcEightKHalf}{0.0}
+\newcommand{\EditHeaderFastcdcEightKM}{0.4}
+\newcommand{\EditHeaderFastcdcSixtyFourK}{3.2 (3.0--3.4)}
+\newcommand{\EditHeaderFastcdcSixtyFourKHalf}{0.2}
+\newcommand{\EditHeaderFastcdcSixtyFourKM}{3.2}
+\newcommand{\EditHeaderFixedEightK}{0.4 (0.4--0.4)}
+\newcommand{\EditHeaderFixedEightKHalf}{0.0}
+\newcommand{\EditHeaderFixedEightKM}{0.4}
+\newcommand{\EditHeaderFixedSixtyFourK}{3.3 (3.3--3.3)}
+\newcommand{\EditHeaderFixedSixtyFourKHalf}{0.0}
+\newcommand{\EditHeaderFixedSixtyFourKM}{3.3}
+\newcommand{\EditHeaderFixedTwoK}{0.1 (0.1--0.1)}
+\newcommand{\EditHeaderFixedTwoKHalf}{0.0}
+\newcommand{\EditHeaderFixedTwoKM}{0.1}
+\newcommand{\EditHeaderRabinEightK}{0.4 (0.4--0.5)}
+\newcommand{\EditHeaderRabinEightKHalf}{0.1}
+\newcommand{\EditHeaderRabinEightKM}{0.4}
+\newcommand{\EditHeaderRabinSixtyFourK}{3.1 (2.6--3.6)}
+\newcommand{\EditHeaderRabinSixtyFourKHalf}{0.5}
+\newcommand{\EditHeaderRabinSixtyFourKM}{3.1}
+\newcommand{\EditHeaderWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditHeaderWholeHalf}{0.0}
+\newcommand{\EditHeaderWholeM}{100.0}
+\newcommand{\EditInplaceCdcEightK}{6.2 (5.8--6.5)}
+\newcommand{\EditInplaceCdcEightKHalf}{0.3}
+\newcommand{\EditInplaceCdcEightKM}{6.2}
+\newcommand{\EditInplaceCdcSixtyFourK}{36.6 (34.4--38.7)}
+\newcommand{\EditInplaceCdcSixtyFourKHalf}{2.2}
+\newcommand{\EditInplaceCdcSixtyFourKM}{36.6}
+\newcommand{\EditInplaceCdcTwoK}{1.7 (1.6--1.8)}
+\newcommand{\EditInplaceCdcTwoKHalf}{0.1}
+\newcommand{\EditInplaceCdcTwoKM}{1.7}
+\newcommand{\EditInplaceCdcmEightK}{4.9 (4.6--5.2)}
+\newcommand{\EditInplaceCdcmEightKHalf}{0.3}
+\newcommand{\EditInplaceCdcmEightKM}{4.9}
+\newcommand{\EditInplaceCdcmSixtyFourK}{30.7 (29.0--32.4)}
+\newcommand{\EditInplaceCdcmSixtyFourKHalf}{1.7}
+\newcommand{\EditInplaceCdcmSixtyFourKM}{30.7}
+\newcommand{\EditInplaceFastcdcEightK}{3.9 (3.8--4.1)}
+\newcommand{\EditInplaceFastcdcEightKHalf}{0.2}
+\newcommand{\EditInplaceFastcdcEightKM}{3.9}
+\newcommand{\EditInplaceFastcdcSixtyFourK}{24.7 (23.9--25.4)}
+\newcommand{\EditInplaceFastcdcSixtyFourKHalf}{0.8}
+\newcommand{\EditInplaceFastcdcSixtyFourKM}{24.7}
+\newcommand{\EditInplaceFixedEightK}{3.3 (3.2--3.3)}
+\newcommand{\EditInplaceFixedEightKHalf}{0.0}
+\newcommand{\EditInplaceFixedEightKM}{3.3}
+\newcommand{\EditInplaceFixedSixtyFourK}{22.8 (22.3--23.3)}
+\newcommand{\EditInplaceFixedSixtyFourKHalf}{0.5}
+\newcommand{\EditInplaceFixedSixtyFourKM}{22.8}
+\newcommand{\EditInplaceFixedTwoK}{0.9 (0.9--0.9)}
+\newcommand{\EditInplaceFixedTwoKHalf}{0.0}
+\newcommand{\EditInplaceFixedTwoKM}{0.9}
+\newcommand{\EditInplacePairedCdcEightKVsFixedEightK}{2.9 (2.6--3.2)}
+\newcommand{\EditInplacePairedCdcEightKVsFixedEightKHalf}{0.3}
+\newcommand{\EditInplacePairedCdcEightKVsFixedEightKM}{2.9}
+\newcommand{\EditInplacePairedCdcmEightKVsFixedEightK}{1.7 (1.4--2.0)}
+\newcommand{\EditInplacePairedCdcmEightKVsFixedEightKHalf}{0.3}
+\newcommand{\EditInplacePairedCdcmEightKVsFixedEightKM}{1.7}
+\newcommand{\EditInplacePairedCdcmSixtyFourKVsFixedSixtyFourK}{7.9 (6.1--9.6)}
+\newcommand{\EditInplacePairedCdcmSixtyFourKVsFixedSixtyFourKHalf}{1.8}
+\newcommand{\EditInplacePairedCdcmSixtyFourKVsFixedSixtyFourKM}{7.9}
+\newcommand{\EditInplacePairedFastcdcEightKVsFixedEightK}{0.7 (0.5--0.8)}
+\newcommand{\EditInplacePairedFastcdcEightKVsFixedEightKHalf}{0.2}
+\newcommand{\EditInplacePairedFastcdcEightKVsFixedEightKM}{0.7}
+\newcommand{\EditInplacePairedRabinEightKVsFixedEightK}{1.6 (1.3--1.9)}
+\newcommand{\EditInplacePairedRabinEightKVsFixedEightKHalf}{0.3}
+\newcommand{\EditInplacePairedRabinEightKVsFixedEightKM}{1.6}
+\newcommand{\EditInplaceRabinEightK}{4.9 (4.6--5.2)}
+\newcommand{\EditInplaceRabinEightKHalf}{0.3}
+\newcommand{\EditInplaceRabinEightKM}{4.9}
+\newcommand{\EditInplaceRabinSixtyFourK}{29.5 (28.1--30.9)}
+\newcommand{\EditInplaceRabinSixtyFourKHalf}{1.4}
+\newcommand{\EditInplaceRabinSixtyFourKM}{29.5}
+\newcommand{\EditInplaceWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditInplaceWholeHalf}{0.0}
+\newcommand{\EditInplaceWholeM}{100.0}
+\newcommand{\EditInsertCdcEightK}{1.0 (0.9--1.1)}
+\newcommand{\EditInsertCdcEightKHalf}{0.1}
+\newcommand{\EditInsertCdcEightKM}{1.0}
+\newcommand{\EditInsertCdcSixtyFourK}{6.7 (5.8--7.7)}
+\newcommand{\EditInsertCdcSixtyFourKHalf}{1.0}
+\newcommand{\EditInsertCdcSixtyFourKM}{6.7}
+\newcommand{\EditInsertCdcTwoK}{0.3 (0.3--0.3)}
+\newcommand{\EditInsertCdcTwoKHalf}{0.0}
+\newcommand{\EditInsertCdcTwoKM}{0.3}
+\newcommand{\EditInsertCdcmEightK}{0.8 (0.7--0.9)}
+\newcommand{\EditInsertCdcmEightKHalf}{0.1}
+\newcommand{\EditInsertCdcmEightKM}{0.8}
+\newcommand{\EditInsertCdcmSixtyFourK}{5.4 (4.7--6.1)}
+\newcommand{\EditInsertCdcmSixtyFourKHalf}{0.7}
+\newcommand{\EditInsertCdcmSixtyFourKM}{5.4}
+\newcommand{\EditInsertFastcdcEightK}{0.9 (0.8--1.0)}
+\newcommand{\EditInsertFastcdcEightKHalf}{0.1}
+\newcommand{\EditInsertFastcdcEightKM}{0.9}
+\newcommand{\EditInsertFastcdcSixtyFourK}{3.8 (3.6--4.0)}
+\newcommand{\EditInsertFastcdcSixtyFourKHalf}{0.2}
+\newcommand{\EditInsertFastcdcSixtyFourKM}{3.8}
+\newcommand{\EditInsertFixedEightK}{51.7 (46.9--56.5)}
+\newcommand{\EditInsertFixedEightKHalf}{4.8}
+\newcommand{\EditInsertFixedEightKM}{51.7}
+\newcommand{\EditInsertFixedSixtyFourK}{53.0 (48.1--57.9)}
+\newcommand{\EditInsertFixedSixtyFourKHalf}{4.9}
+\newcommand{\EditInsertFixedSixtyFourKM}{53.0}
+\newcommand{\EditInsertFixedTwoK}{51.5 (46.7--56.3)}
+\newcommand{\EditInsertFixedTwoKHalf}{4.8}
+\newcommand{\EditInsertFixedTwoKM}{51.5}
+\newcommand{\EditInsertRabinEightK}{0.6 (0.5--0.7)}
+\newcommand{\EditInsertRabinEightKHalf}{0.1}
+\newcommand{\EditInsertRabinEightKM}{0.6}
+\newcommand{\EditInsertRabinSixtyFourK}{5.4 (4.6--6.1)}
+\newcommand{\EditInsertRabinSixtyFourKHalf}{0.7}
+\newcommand{\EditInsertRabinSixtyFourKM}{5.4}
+\newcommand{\EditInsertWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditInsertWholeHalf}{0.0}
+\newcommand{\EditInsertWholeM}{100.0}
+\newcommand{\EditReorderCdcEightK}{16.8 (16.2--17.5)}
+\newcommand{\EditReorderCdcEightKHalf}{0.6}
+\newcommand{\EditReorderCdcEightKM}{16.8}
+\newcommand{\EditReorderCdcSixtyFourK}{83.2 (82.1--84.3)}
+\newcommand{\EditReorderCdcSixtyFourKHalf}{1.1}
+\newcommand{\EditReorderCdcSixtyFourKM}{83.2}
+\newcommand{\EditReorderCdcTwoK}{4.2 (4.0--4.4)}
+\newcommand{\EditReorderCdcTwoKHalf}{0.2}
+\newcommand{\EditReorderCdcTwoKM}{4.2}
+\newcommand{\EditReorderCdcmEightK}{13.5 (13.1--13.9)}
+\newcommand{\EditReorderCdcmEightKHalf}{0.4}
+\newcommand{\EditReorderCdcmEightKM}{13.5}
+\newcommand{\EditReorderCdcmSixtyFourK}{75.9 (74.3--77.5)}
+\newcommand{\EditReorderCdcmSixtyFourKHalf}{1.6}
+\newcommand{\EditReorderCdcmSixtyFourKM}{75.9}
+\newcommand{\EditReorderFastcdcEightK}{20.8 (20.0--21.7)}
+\newcommand{\EditReorderFastcdcEightKHalf}{0.9}
+\newcommand{\EditReorderFastcdcEightKM}{20.8}
+\newcommand{\EditReorderFastcdcSixtyFourK}{87.9 (86.5--89.3)}
+\newcommand{\EditReorderFastcdcSixtyFourKHalf}{1.4}
+\newcommand{\EditReorderFastcdcSixtyFourKM}{87.9}
+\newcommand{\EditReorderFixedEightK}{97.7 (96.7--98.6)}
+\newcommand{\EditReorderFixedEightKHalf}{1.0}
+\newcommand{\EditReorderFixedEightKM}{97.7}
+\newcommand{\EditReorderFixedSixtyFourK}{99.3 (98.9--99.6)}
+\newcommand{\EditReorderFixedSixtyFourKHalf}{0.3}
+\newcommand{\EditReorderFixedSixtyFourKM}{99.3}
+\newcommand{\EditReorderFixedTwoK}{97.5 (96.5--98.5)}
+\newcommand{\EditReorderFixedTwoKHalf}{1.0}
+\newcommand{\EditReorderFixedTwoKM}{97.5}
+\newcommand{\EditReorderRabinEightK}{13.2 (12.9--13.5)}
+\newcommand{\EditReorderRabinEightKHalf}{0.3}
+\newcommand{\EditReorderRabinEightKM}{13.2}
+\newcommand{\EditReorderRabinSixtyFourK}{73.5 (72.3--74.7)}
+\newcommand{\EditReorderRabinSixtyFourKHalf}{1.2}
+\newcommand{\EditReorderRabinSixtyFourKM}{73.5}
+\newcommand{\EditReorderWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditReorderWholeHalf}{0.0}
+\newcommand{\EditReorderWholeM}{100.0}
+\newcommand{\EditSeeds}{16}
+\newcommand{\EditTransformCdcEightK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformCdcEightKHalf}{0.0}
+\newcommand{\EditTransformCdcEightKM}{100.0}
+\newcommand{\EditTransformCdcSixtyFourK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformCdcSixtyFourKHalf}{0.0}
+\newcommand{\EditTransformCdcSixtyFourKM}{100.0}
+\newcommand{\EditTransformCdcTwoK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformCdcTwoKHalf}{0.0}
+\newcommand{\EditTransformCdcTwoKM}{100.0}
+\newcommand{\EditTransformCdcmEightK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformCdcmEightKHalf}{0.0}
+\newcommand{\EditTransformCdcmEightKM}{100.0}
+\newcommand{\EditTransformCdcmSixtyFourK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformCdcmSixtyFourKHalf}{0.0}
+\newcommand{\EditTransformCdcmSixtyFourKM}{100.0}
+\newcommand{\EditTransformFastcdcEightK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformFastcdcEightKHalf}{0.0}
+\newcommand{\EditTransformFastcdcEightKM}{100.0}
+\newcommand{\EditTransformFastcdcSixtyFourK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformFastcdcSixtyFourKHalf}{0.0}
+\newcommand{\EditTransformFastcdcSixtyFourKM}{100.0}
+\newcommand{\EditTransformFixedEightK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformFixedEightKHalf}{0.0}
+\newcommand{\EditTransformFixedEightKM}{100.0}
+\newcommand{\EditTransformFixedSixtyFourK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformFixedSixtyFourKHalf}{0.0}
+\newcommand{\EditTransformFixedSixtyFourKM}{100.0}
+\newcommand{\EditTransformFixedTwoK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformFixedTwoKHalf}{0.0}
+\newcommand{\EditTransformFixedTwoKM}{100.0}
+\newcommand{\EditTransformRabinEightK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformRabinEightKHalf}{0.0}
+\newcommand{\EditTransformRabinEightKM}{100.0}
+\newcommand{\EditTransformRabinSixtyFourK}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformRabinSixtyFourKHalf}{0.0}
+\newcommand{\EditTransformRabinSixtyFourKM}{100.0}
+\newcommand{\EditTransformWhole}{100.0 (100.0--100.0)}
+\newcommand{\EditTransformWholeHalf}{0.0}
+\newcommand{\EditTransformWholeM}{100.0}
+\newcommand{\ExtDemCdcmEightAlloc}{1.835}
+\newcommand{\ExtDemCdcmEightMeanChunk}{8.0}
+\newcommand{\ExtDemCdcmEightNet}{2.253}
+\newcommand{\ExtDemCdcmEightPack}{2.241}
+\newcommand{\ExtDemFastcdcEightAlloc}{1.697}
+\newcommand{\ExtDemFastcdcEightMeanChunk}{8.0}
+\newcommand{\ExtDemFastcdcEightNet}{2.242}
+\newcommand{\ExtDemFastcdcEightPack}{2.231}
+\newcommand{\ExtDemFiles}{16}
+\newcommand{\ExtDemFixedEightAlloc}{1.079}
+\newcommand{\ExtDemFixedEightMeanChunk}{8.0}
+\newcommand{\ExtDemFixedEightNet}{1.079}
+\newcommand{\ExtDemFixedEightPack}{1.074}
+\newcommand{\ExtDemLaterCdcmEightMax}{100.0}
+\newcommand{\ExtDemLaterCdcmEightMed}{16.7}
+\newcommand{\ExtDemLaterCdcmEightMin}{0.3}
+\newcommand{\ExtDemLaterCdcmSixtyFourMax}{100.0}
+\newcommand{\ExtDemLaterCdcmSixtyFourMed}{21.9}
+\newcommand{\ExtDemLaterCdcmSixtyFourMin}{0.9}
+\newcommand{\ExtDemLaterFixedEightMax}{100.0}
+\newcommand{\ExtDemLaterFixedEightMed}{100.0}
+\newcommand{\ExtDemLaterFixedEightMin}{0.3}
+\newcommand{\ExtDemLaterFixedSixtyFourMax}{100.0}
+\newcommand{\ExtDemLaterFixedSixtyFourMed}{100.0}
+\newcommand{\ExtDemLaterFixedSixtyFourMin}{0.8}
+\newcommand{\ExtDemLaterN}{14}
+\newcommand{\ExtDemLaterWholeMax}{100.0}
+\newcommand{\ExtDemLaterWholeMed}{100.0}
+\newcommand{\ExtDemLaterWholeMin}{100.0}
+\newcommand{\ExtDemMiB}{612}
+\newcommand{\ExtDemTiles}{2}
+\newcommand{\ExtDemWholeAlloc}{1.000}
+\newcommand{\ExtDemWholeNet}{1.000}
+\newcommand{\ExtDemWholePack}{1.000}
+\newcommand{\ExtLpcCdcmEightAlloc}{0.804}
+\newcommand{\ExtLpcCdcmEightMeanChunk}{8.0}
+\newcommand{\ExtLpcCdcmEightNet}{0.991}
+\newcommand{\ExtLpcCdcmEightPack}{0.986}
+\newcommand{\ExtLpcFastcdcEightAlloc}{0.749}
+\newcommand{\ExtLpcFastcdcEightMeanChunk}{8.0}
+\newcommand{\ExtLpcFastcdcEightNet}{0.991}
+\newcommand{\ExtLpcFastcdcEightPack}{0.986}
+\newcommand{\ExtLpcFiles}{3}
+\newcommand{\ExtLpcFixedEightAlloc}{0.991}
+\newcommand{\ExtLpcFixedEightMeanChunk}{8.0}
+\newcommand{\ExtLpcFixedEightNet}{0.991}
+\newcommand{\ExtLpcFixedEightPack}{0.986}
+\newcommand{\ExtLpcMiB}{363}
+\newcommand{\ExtLpcWholeAlloc}{1.000}
+\newcommand{\ExtLpcWholeNet}{1.000}
+\newcommand{\ExtLpcWholePack}{1.000}
+\newcommand{\ExtNistextCdcmEightAlloc}{0.887}
+\newcommand{\ExtNistextCdcmEightMeanChunk}{8.9}
+\newcommand{\ExtNistextCdcmEightNet}{1.068}
+\newcommand{\ExtNistextCdcmEightPack}{1.063}
+\newcommand{\ExtNistextFastcdcEightAlloc}{0.824}
+\newcommand{\ExtNistextFastcdcEightMeanChunk}{8.6}
+\newcommand{\ExtNistextFastcdcEightNet}{1.067}
+\newcommand{\ExtNistextFastcdcEightPack}{1.062}
+\newcommand{\ExtNistextFiles}{219}
+\newcommand{\ExtNistextFixedEightAlloc}{1.003}
+\newcommand{\ExtNistextFixedEightMeanChunk}{8.0}
+\newcommand{\ExtNistextFixedEightNet}{1.006}
+\newcommand{\ExtNistextFixedEightPack}{1.000}
+\newcommand{\ExtNistextMiB}{276}
+\newcommand{\ExtNistextWholeAlloc}{0.998}
+\newcommand{\ExtNistextWholeNet}{1.002}
+\newcommand{\ExtNistextWholePack}{1.002}
+\newcommand{\ExtNistzipCdcmEightAlloc}{0.820}
+\newcommand{\ExtNistzipCdcmEightMeanChunk}{8.0}
+\newcommand{\ExtNistzipCdcmEightNet}{1.011}
+\newcommand{\ExtNistzipCdcmEightPack}{1.005}
+\newcommand{\ExtNistzipFastcdcEightAlloc}{0.762}
+\newcommand{\ExtNistzipFastcdcEightMeanChunk}{8.0}
+\newcommand{\ExtNistzipFastcdcEightNet}{1.009}
+\newcommand{\ExtNistzipFastcdcEightPack}{1.004}
+\newcommand{\ExtNistzipFiles}{5}
+\newcommand{\ExtNistzipFixedEightAlloc}{0.991}
+\newcommand{\ExtNistzipFixedEightMeanChunk}{8.0}
+\newcommand{\ExtNistzipFixedEightNet}{0.991}
+\newcommand{\ExtNistzipFixedEightPack}{0.986}
+\newcommand{\ExtNistzipMiB}{140}
+\newcommand{\ExtNistzipWholeAlloc}{1.000}
+\newcommand{\ExtNistzipWholeNet}{1.000}
+\newcommand{\ExtNistzipWholePack}{1.000}
+\newcommand{\ExtTotalMiB}{1251}
+\newcommand{\FilesPerCorpus}{64}
+\newcommand{\FuzzBinAccept}{1541}
+\newcommand{\FuzzBinChunkDigest}{1506}
+\newcommand{\FuzzBinChunker}{35}
+\newcommand{\FuzzBinDigestAccept}{0}
+\newcommand{\FuzzBinEqual}{0}
+\newcommand{\FuzzBinN}{2000}
+\newcommand{\FuzzBinReject}{459}
+\newcommand{\FuzzJsonAccept}{121}
+\newcommand{\FuzzJsonChunkDigest}{107}
+\newcommand{\FuzzJsonChunker}{14}
+\newcommand{\FuzzJsonDigestAccept}{0}
+\newcommand{\FuzzJsonEqual}{0}
+\newcommand{\FuzzJsonN}{2000}
+\newcommand{\FuzzJsonReject}{1879}
+\newcommand{\IndexKibCdcEightK}{87 (78--96)}
+\newcommand{\IndexKibCdcEightKBin}{87 (78--96)}
+\newcommand{\IndexKibCdcEightKBinHalf}{9}
+\newcommand{\IndexKibCdcEightKBinM}{87}
+\newcommand{\IndexKibCdcEightKHalf}{9}
+\newcommand{\IndexKibCdcEightKM}{87}
+\newcommand{\IndexKibCdcFourK}{166 (148--184)}
+\newcommand{\IndexKibCdcFourKHalf}{18}
+\newcommand{\IndexKibCdcFourKM}{166}
+\newcommand{\IndexKibCdcSixteenK}{49 (42--55)}
+\newcommand{\IndexKibCdcSixteenKHalf}{6}
+\newcommand{\IndexKibCdcSixteenKM}{49}
+\newcommand{\IndexKibCdcSixtyFourK}{19 (16--21)}
+\newcommand{\IndexKibCdcSixtyFourKHalf}{2}
+\newcommand{\IndexKibCdcSixtyFourKM}{19}
+\newcommand{\IndexKibCdcmEightK}{103 (89--118)}
+\newcommand{\IndexKibCdcmEightKHalf}{14}
+\newcommand{\IndexKibCdcmEightKM}{103}
+\newcommand{\IndexKibFastcdcEightK}{104 (94--114)}
+\newcommand{\IndexKibFastcdcEightKHalf}{10}
+\newcommand{\IndexKibFastcdcEightKM}{104}
+\newcommand{\IndexKibFixedEightK}{140 (126--154)}
+\newcommand{\IndexKibFixedEightKHalf}{14}
+\newcommand{\IndexKibFixedEightKM}{140}
+\newcommand{\IndexKibFixedFourK}{279 (249--309)}
+\newcommand{\IndexKibFixedFourKHalf}{30}
+\newcommand{\IndexKibFixedFourKM}{279}
+\newcommand{\IndexKibFixedSixteenK}{77 (70--83)}
+\newcommand{\IndexKibFixedSixteenKHalf}{7}
+\newcommand{\IndexKibFixedSixteenKM}{77}
+\newcommand{\IndexKibFixedSixtyFourK}{27 (26--29)}
+\newcommand{\IndexKibFixedSixtyFourKHalf}{2}
+\newcommand{\IndexKibFixedSixtyFourKM}{27}
+\newcommand{\IndexKibRabinEightK}{107 (93--120)}
+\newcommand{\IndexKibRabinEightKHalf}{13}
+\newcommand{\IndexKibRabinEightKM}{107}
+\newcommand{\IndexKibWhole}{4 (4--4)}
+\newcommand{\IndexKibWholeHalf}{0}
+\newcommand{\IndexKibWholeM}{4}
+\newcommand{\IndexPFiveZeroCdcEightK}{3.6 (3.5--3.8)}
+\newcommand{\IndexPFiveZeroCdcEightKBin}{3.6 (3.5--3.7)}
+\newcommand{\IndexPFiveZeroCdcEightKBinHalf}{0.1}
+\newcommand{\IndexPFiveZeroCdcEightKBinM}{3.6}
+\newcommand{\IndexPFiveZeroCdcEightKHalf}{0.1}
+\newcommand{\IndexPFiveZeroCdcEightKM}{3.6}
+\newcommand{\IndexPFiveZeroCdcFourK}{4.0 (3.9--4.2)}
+\newcommand{\IndexPFiveZeroCdcFourKHalf}{0.1}
+\newcommand{\IndexPFiveZeroCdcFourKM}{4.0}
+\newcommand{\IndexPFiveZeroCdcSixteenK}{3.4 (3.3--3.5)}
+\newcommand{\IndexPFiveZeroCdcSixteenKHalf}{0.1}
+\newcommand{\IndexPFiveZeroCdcSixteenKM}{3.4}
+\newcommand{\IndexPFiveZeroCdcSixtyFourK}{3.4 (3.3--3.4)}
+\newcommand{\IndexPFiveZeroCdcSixtyFourKHalf}{0.1}
+\newcommand{\IndexPFiveZeroCdcSixtyFourKM}{3.4}
+\newcommand{\IndexPFiveZeroCdcmEightK}{3.9 (3.7--4.1)}
+\newcommand{\IndexPFiveZeroCdcmEightKHalf}{0.2}
+\newcommand{\IndexPFiveZeroCdcmEightKM}{3.9}
+\newcommand{\IndexPFiveZeroFastcdcEightK}{3.8 (3.6--4.0)}
+\newcommand{\IndexPFiveZeroFastcdcEightKHalf}{0.2}
+\newcommand{\IndexPFiveZeroFastcdcEightKM}{3.8}
+\newcommand{\IndexPFiveZeroFixedEightK}{4.0 (3.9--4.1)}
+\newcommand{\IndexPFiveZeroFixedEightKHalf}{0.1}
+\newcommand{\IndexPFiveZeroFixedEightKM}{4.0}
+\newcommand{\IndexPFiveZeroFixedFourK}{4.1 (4.1--4.1)}
+\newcommand{\IndexPFiveZeroFixedFourKHalf}{0.0}
+\newcommand{\IndexPFiveZeroFixedFourKM}{4.1}
+\newcommand{\IndexPFiveZeroFixedSixteenK}{3.5 (3.5--3.6)}
+\newcommand{\IndexPFiveZeroFixedSixteenKHalf}{0.1}
+\newcommand{\IndexPFiveZeroFixedSixteenKM}{3.5}
+\newcommand{\IndexPFiveZeroFixedSixtyFourK}{3.4 (3.3--3.5)}
+\newcommand{\IndexPFiveZeroFixedSixtyFourKHalf}{0.1}
+\newcommand{\IndexPFiveZeroFixedSixtyFourKM}{3.4}
+\newcommand{\IndexPFiveZeroRabinEightK}{3.9 (3.7--4.0)}
+\newcommand{\IndexPFiveZeroRabinEightKHalf}{0.2}
+\newcommand{\IndexPFiveZeroRabinEightKM}{3.9}
+\newcommand{\IndexPFiveZeroWhole}{3.2 (3.2--3.3)}
+\newcommand{\IndexPFiveZeroWholeHalf}{0.1}
+\newcommand{\IndexPFiveZeroWholeM}{3.2}
+\newcommand{\IntAfterCommitVisible}{1}
+\newcommand{\IntCases}{71}
+\newcommand{\IntFinalOk}{71}
+\newcommand{\IntInject}{64}
+\newcommand{\IntKill}{7}
+\newcommand{\IntMaxOrphans}{61}
+\newcommand{\IntRemaining}{0}
+\newcommand{\IntVisible}{0}
+\newcommand{\KindArchiveCdcEightK}{2.67 (2.24--3.11)}
+\newcommand{\KindArchiveCdcEightKHalf}{0.44}
+\newcommand{\KindArchiveCdcEightKM}{2.67}
+\newcommand{\KindArchiveCdcmEightK}{2.72 (2.25--3.19)}
+\newcommand{\KindArchiveCdcmEightKHalf}{0.47}
+\newcommand{\KindArchiveCdcmEightKM}{2.72}
+\newcommand{\KindArchiveFixedEightK}{2.09 (1.68--2.51)}
+\newcommand{\KindArchiveFixedEightKHalf}{0.41}
+\newcommand{\KindArchiveFixedEightKM}{2.09}
+\newcommand{\KindArchiveWhole}{1.19 (1.07--1.32)}
+\newcommand{\KindArchiveWholeHalf}{0.13}
+\newcommand{\KindArchiveWholeM}{1.19}
+\newcommand{\KindBinaryCdcEightK}{2.93 (2.38--3.47)}
+\newcommand{\KindBinaryCdcEightKHalf}{0.54}
+\newcommand{\KindBinaryCdcEightKM}{2.93}
+\newcommand{\KindBinaryCdcmEightK}{3.02 (2.43--3.61)}
+\newcommand{\KindBinaryCdcmEightKHalf}{0.59}
+\newcommand{\KindBinaryCdcmEightKM}{3.02}
+\newcommand{\KindBinaryFixedEightK}{2.50 (1.92--3.07)}
+\newcommand{\KindBinaryFixedEightKHalf}{0.58}
+\newcommand{\KindBinaryFixedEightKM}{2.50}
+\newcommand{\KindBinaryWhole}{1.15 (1.04--1.26)}
+\newcommand{\KindBinaryWholeHalf}{0.11}
+\newcommand{\KindBinaryWholeM}{1.15}
+\newcommand{\KindMeshCdcEightK}{2.76 (2.25--3.28)}
+\newcommand{\KindMeshCdcEightKHalf}{0.52}
+\newcommand{\KindMeshCdcEightKM}{2.76}
+\newcommand{\KindMeshCdcmEightK}{2.79 (2.27--3.31)}
+\newcommand{\KindMeshCdcmEightKHalf}{0.52}
+\newcommand{\KindMeshCdcmEightKM}{2.79}
+\newcommand{\KindMeshFixedEightK}{1.96 (1.63--2.29)}
+\newcommand{\KindMeshFixedEightKHalf}{0.33}
+\newcommand{\KindMeshFixedEightKM}{1.96}
+\newcommand{\KindMeshWhole}{1.19 (1.09--1.28)}
+\newcommand{\KindMeshWholeHalf}{0.09}
+\newcommand{\KindMeshWholeM}{1.19}
+\newcommand{\KindPairedArchive}{0.63 (0.35--0.91)}
+\newcommand{\KindPairedArchiveHalf}{0.28}
+\newcommand{\KindPairedArchiveM}{0.63}
+\newcommand{\KindPairedBinary}{0.52 (-0.12--1.17)}
+\newcommand{\KindPairedBinaryHalf}{0.64}
+\newcommand{\KindPairedBinaryM}{0.52}
+\newcommand{\KindPairedMesh}{0.83 (0.47--1.19)}
+\newcommand{\KindPairedMeshHalf}{0.36}
+\newcommand{\KindPairedMeshM}{0.83}
+\newcommand{\KindPairedPointcloud}{0.85 (0.31--1.39)}
+\newcommand{\KindPairedPointcloudHalf}{0.54}
+\newcommand{\KindPairedPointcloudM}{0.85}
+\newcommand{\KindPairedRaster}{0.96 (0.55--1.37)}
+\newcommand{\KindPairedRasterHalf}{0.41}
+\newcommand{\KindPairedRasterM}{0.96}
+\newcommand{\KindPointcloudCdcEightK}{2.87 (2.46--3.28)}
+\newcommand{\KindPointcloudCdcEightKHalf}{0.41}
+\newcommand{\KindPointcloudCdcEightKM}{2.87}
+\newcommand{\KindPointcloudCdcmEightK}{2.93 (2.48--3.38)}
+\newcommand{\KindPointcloudCdcmEightKHalf}{0.45}
+\newcommand{\KindPointcloudCdcmEightKM}{2.93}
+\newcommand{\KindPointcloudFixedEightK}{2.08 (1.87--2.28)}
+\newcommand{\KindPointcloudFixedEightKHalf}{0.21}
+\newcommand{\KindPointcloudFixedEightKM}{2.08}
+\newcommand{\KindPointcloudWhole}{1.19 (0.98--1.41)}
+\newcommand{\KindPointcloudWholeHalf}{0.21}
+\newcommand{\KindPointcloudWholeM}{1.19}
+\newcommand{\KindRasterCdcEightK}{2.95 (2.37--3.52)}
+\newcommand{\KindRasterCdcEightKHalf}{0.58}
+\newcommand{\KindRasterCdcEightKM}{2.95}
+\newcommand{\KindRasterCdcmEightK}{3.01 (2.42--3.60)}
+\newcommand{\KindRasterCdcmEightKHalf}{0.59}
+\newcommand{\KindRasterCdcmEightKM}{3.01}
+\newcommand{\KindRasterFixedEightK}{2.05 (1.69--2.40)}
+\newcommand{\KindRasterFixedEightKHalf}{0.35}
+\newcommand{\KindRasterFixedEightKM}{2.05}
+\newcommand{\KindRasterWhole}{1.13 (1.04--1.22)}
+\newcommand{\KindRasterWholeHalf}{0.09}
+\newcommand{\KindRasterWholeM}{1.13}
+\newcommand{\LayDemCdcmEightFileAlloc}{1.835}
+\newcommand{\LayDemCdcmEightFileAllocCat}{1.812}
+\newcommand{\LayDemCdcmEightFileFiles}{33890}
+\newcommand{\LayDemCdcmEightFileIngest}{26}
+\newcommand{\LayDemCdcmEightFileMeta}{49}
+\newcommand{\LayDemCdcmEightFileRangeUs}{14520}
+\newcommand{\LayDemCdcmEightFileRead}{39}
+\newcommand{\LayDemCdcmEightFileScrub}{39}
+\newcommand{\LayDemCdcmEightFileStored}{2.253}
+\newcommand{\LayDemCdcmEightPackAlloc}{2.220}
+\newcommand{\LayDemCdcmEightPackAllocCat}{2.179}
+\newcommand{\LayDemCdcmEightPackFiles}{9}
+\newcommand{\LayDemCdcmEightPackIngest}{97}
+\newcommand{\LayDemCdcmEightPackMeta}{104}
+\newcommand{\LayDemCdcmEightPackRangeUs}{8826}
+\newcommand{\LayDemCdcmEightPackRead}{323}
+\newcommand{\LayDemCdcmEightPackScrub}{374}
+\newcommand{\LayDemCdcmEightPackStored}{2.241}
+\newcommand{\LayDemFixedEightFileAlloc}{1.079}
+\newcommand{\LayDemFixedEightFileAllocCat}{1.066}
+\newcommand{\LayDemFixedEightFileFiles}{71882}
+\newcommand{\LayDemFixedEightFileIngest}{16}
+\newcommand{\LayDemFixedEightFileMeta}{48}
+\newcommand{\LayDemFixedEightFileRangeUs}{14578}
+\newcommand{\LayDemFixedEightFileRead}{38}
+\newcommand{\LayDemFixedEightFileScrub}{39}
+\newcommand{\LayDemFixedEightFileStored}{1.079}
+\newcommand{\LayDemFixedEightPackAlloc}{1.073}
+\newcommand{\LayDemFixedEightPackAllocCat}{1.052}
+\newcommand{\LayDemFixedEightPackFiles}{13}
+\newcommand{\LayDemFixedEightPackIngest}{264}
+\newcommand{\LayDemFixedEightPackMeta}{104}
+\newcommand{\LayDemFixedEightPackRangeUs}{8945}
+\newcommand{\LayDemFixedEightPackRead}{314}
+\newcommand{\LayDemFixedEightPackScrub}{407}
+\newcommand{\LayDemFixedEightPackStored}{1.074}
+\newcommand{\LayLpcCdcmEightFileAlloc}{0.804}
+\newcommand{\LayLpcCdcmEightFileAllocCat}{0.795}
+\newcommand{\LayLpcCdcmEightFileFiles}{46418}
+\newcommand{\LayLpcCdcmEightFileIngest}{14}
+\newcommand{\LayLpcCdcmEightFileMeta}{48}
+\newcommand{\LayLpcCdcmEightFileRangeUs}{36449}
+\newcommand{\LayLpcCdcmEightFileRead}{36}
+\newcommand{\LayLpcCdcmEightFileScrub}{38}
+\newcommand{\LayLpcCdcmEightFileStored}{0.991}
+\newcommand{\LayLpcCdcmEightPackAlloc}{0.983}
+\newcommand{\LayLpcCdcmEightPackAllocCat}{0.964}
+\newcommand{\LayLpcCdcmEightPackFiles}{10}
+\newcommand{\LayLpcCdcmEightPackIngest}{93}
+\newcommand{\LayLpcCdcmEightPackMeta}{104}
+\newcommand{\LayLpcCdcmEightPackRangeUs}{27143}
+\newcommand{\LayLpcCdcmEightPackRead}{313}
+\newcommand{\LayLpcCdcmEightPackScrub}{410}
+\newcommand{\LayLpcCdcmEightPackStored}{0.986}
+\newcommand{\LayLpcFixedEightFileAlloc}{0.991}
+\newcommand{\LayLpcFixedEightFileAllocCat}{0.977}
+\newcommand{\LayLpcFixedEightFileFiles}{46456}
+\newcommand{\LayLpcFixedEightFileIngest}{15}
+\newcommand{\LayLpcFixedEightFileMeta}{48}
+\newcommand{\LayLpcFixedEightFileRangeUs}{35498}
+\newcommand{\LayLpcFixedEightFileRead}{36}
+\newcommand{\LayLpcFixedEightFileScrub}{39}
+\newcommand{\LayLpcFixedEightFileStored}{0.991}
+\newcommand{\LayLpcFixedEightPackAlloc}{0.986}
+\newcommand{\LayLpcFixedEightPackAllocCat}{0.967}
+\newcommand{\LayLpcFixedEightPackFiles}{10}
+\newcommand{\LayLpcFixedEightPackIngest}{273}
+\newcommand{\LayLpcFixedEightPackMeta}{104}
+\newcommand{\LayLpcFixedEightPackRangeUs}{27318}
+\newcommand{\LayLpcFixedEightPackRead}{321}
+\newcommand{\LayLpcFixedEightPackScrub}{408}
+\newcommand{\LayLpcFixedEightPackStored}{0.986}
+\newcommand{\LayNistCdcmEightFileAlloc}{0.887}
+\newcommand{\LayNistCdcmEightFileAllocCat}{0.878}
+\newcommand{\LayNistCdcmEightFileFiles}{29651}
+\newcommand{\LayNistCdcmEightFileIngest}{14}
+\newcommand{\LayNistCdcmEightFileMeta}{49}
+\newcommand{\LayNistCdcmEightFileRangeUs}{2125}
+\newcommand{\LayNistCdcmEightFileRead}{41}
+\newcommand{\LayNistCdcmEightFileScrub}{43}
+\newcommand{\LayNistCdcmEightFileStored}{1.068}
+\newcommand{\LayNistCdcmEightPackAlloc}{1.060}
+\newcommand{\LayNistCdcmEightPackAllocCat}{1.039}
+\newcommand{\LayNistCdcmEightPackFiles}{9}
+\newcommand{\LayNistCdcmEightPackIngest}{81}
+\newcommand{\LayNistCdcmEightPackMeta}{105}
+\newcommand{\LayNistCdcmEightPackRangeUs}{405}
+\newcommand{\LayNistCdcmEightPackRead}{353}
+\newcommand{\LayNistCdcmEightPackScrub}{437}
+\newcommand{\LayNistCdcmEightPackStored}{1.063}
+\newcommand{\LayNistFixedEightFileAlloc}{1.003}
+\newcommand{\LayNistFixedEightFileAllocCat}{0.988}
+\newcommand{\LayNistFixedEightFileFiles}{35103}
+\newcommand{\LayNistFixedEightFileIngest}{14}
+\newcommand{\LayNistFixedEightFileMeta}{48}
+\newcommand{\LayNistFixedEightFileRangeUs}{2160}
+\newcommand{\LayNistFixedEightFileRead}{38}
+\newcommand{\LayNistFixedEightFileScrub}{39}
+\newcommand{\LayNistFixedEightFileStored}{1.006}
+\newcommand{\LayNistFixedEightPackAlloc}{1.000}
+\newcommand{\LayNistFixedEightPackAllocCat}{0.979}
+\newcommand{\LayNistFixedEightPackFiles}{9}
+\newcommand{\LayNistFixedEightPackIngest}{192}
+\newcommand{\LayNistFixedEightPackMeta}{105}
+\newcommand{\LayNistFixedEightPackRangeUs}{402}
+\newcommand{\LayNistFixedEightPackRead}{322}
+\newcommand{\LayNistFixedEightPackScrub}{406}
+\newcommand{\LayNistFixedEightPackStored}{1.001}
+\newcommand{\LaySynCdcmEightFileAlloc}{2.204}
+\newcommand{\LaySynCdcmEightFileAllocCat}{2.175}
+\newcommand{\LaySynCdcmEightFileFiles}{2206}
+\newcommand{\LaySynCdcmEightFileIngest}{30}
+\newcommand{\LaySynCdcmEightFileMeta}{49}
+\newcommand{\LaySynCdcmEightFileRangeUs}{2149}
+\newcommand{\LaySynCdcmEightFileRead}{39}
+\newcommand{\LaySynCdcmEightFileScrub}{38}
+\newcommand{\LaySynCdcmEightFileStored}{2.717}
+\newcommand{\LaySynCdcmEightPackAlloc}{2.703}
+\newcommand{\LaySynCdcmEightPackAllocCat}{2.645}
+\newcommand{\LaySynCdcmEightPackFiles}{5}
+\newcommand{\LaySynCdcmEightPackIngest}{96}
+\newcommand{\LaySynCdcmEightPackMeta}{108}
+\newcommand{\LaySynCdcmEightPackRangeUs}{400}
+\newcommand{\LaySynCdcmEightPackRead}{344}
+\newcommand{\LaySynCdcmEightPackScrub}{337}
+\newcommand{\LaySynCdcmEightPackStored}{2.703}
+\newcommand{\LaySynCdcmSixtyFourFileAlloc}{2.003}
+\newcommand{\LaySynCdcmSixtyFourFileAllocCat}{1.994}
+\newcommand{\LaySynCdcmSixtyFourFileFiles}{406}
+\newcommand{\LaySynCdcmSixtyFourFileIngest}{60}
+\newcommand{\LaySynCdcmSixtyFourFileMeta}{67}
+\newcommand{\LaySynCdcmSixtyFourFileRangeUs}{690}
+\newcommand{\LaySynCdcmSixtyFourFileRead}{238}
+\newcommand{\LaySynCdcmSixtyFourFileScrub}{196}
+\newcommand{\LaySynCdcmSixtyFourFileStored}{2.078}
+\newcommand{\LaySynCdcmSixtyFourPackAlloc}{2.076}
+\newcommand{\LaySynCdcmSixtyFourPackAllocCat}{2.065}
+\newcommand{\LaySynCdcmSixtyFourPackFiles}{5}
+\newcommand{\LaySynCdcmSixtyFourPackIngest}{102}
+\newcommand{\LaySynCdcmSixtyFourPackMeta}{147}
+\newcommand{\LaySynCdcmSixtyFourPackRangeUs}{167}
+\newcommand{\LaySynCdcmSixtyFourPackRead}{1148}
+\newcommand{\LaySynCdcmSixtyFourPackScrub}{1013}
+\newcommand{\LaySynCdcmSixtyFourPackStored}{2.077}
+\newcommand{\LaySynFixedEightFileAlloc}{2.009}
+\newcommand{\LaySynFixedEightFileAllocCat}{1.980}
+\newcommand{\LaySynFixedEightFileFiles}{2996}
+\newcommand{\LaySynFixedEightFileIngest}{30}
+\newcommand{\LaySynFixedEightFileMeta}{48}
+\newcommand{\LaySynFixedEightFileRangeUs}{2107}
+\newcommand{\LaySynFixedEightFileRead}{38}
+\newcommand{\LaySynFixedEightFileScrub}{38}
+\newcommand{\LaySynFixedEightFileStored}{2.032}
+\newcommand{\LaySynFixedEightPackAlloc}{2.021}
+\newcommand{\LaySynFixedEightPackAllocCat}{1.979}
+\newcommand{\LaySynFixedEightPackFiles}{5}
+\newcommand{\LaySynFixedEightPackIngest}{315}
+\newcommand{\LaySynFixedEightPackMeta}{105}
+\newcommand{\LaySynFixedEightPackRangeUs}{393}
+\newcommand{\LaySynFixedEightPackRead}{343}
+\newcommand{\LaySynFixedEightPackScrub}{362}
+\newcommand{\LaySynFixedEightPackStored}{2.021}
+\newcommand{\LaySynFixedSixtyFourFileAlloc}{1.804}
+\newcommand{\LaySynFixedSixtyFourFileAllocCat}{1.797}
+\newcommand{\LaySynFixedSixtyFourFileFiles}{498}
+\newcommand{\LaySynFixedSixtyFourFileIngest}{141}
+\newcommand{\LaySynFixedSixtyFourFileMeta}{64}
+\newcommand{\LaySynFixedSixtyFourFileRangeUs}{668}
+\newcommand{\LaySynFixedSixtyFourFileRead}{240}
+\newcommand{\LaySynFixedSixtyFourFileScrub}{188}
+\newcommand{\LaySynFixedSixtyFourFileStored}{1.823}
+\newcommand{\LaySynFixedSixtyFourPackAlloc}{1.822}
+\newcommand{\LaySynFixedSixtyFourPackAllocCat}{1.813}
+\newcommand{\LaySynFixedSixtyFourPackFiles}{5}
+\newcommand{\LaySynFixedSixtyFourPackIngest}{996}
+\newcommand{\LaySynFixedSixtyFourPackMeta}{136}
+\newcommand{\LaySynFixedSixtyFourPackRangeUs}{158}
+\newcommand{\LaySynFixedSixtyFourPackRead}{1133}
+\newcommand{\LaySynFixedSixtyFourPackScrub}{1051}
+\newcommand{\LaySynFixedSixtyFourPackStored}{1.822}
+\newcommand{\LeakAccStats}{1.00}
+\newcommand{\LeakAdvConstant}{0.59}
+\newcommand{\LeakAdvConstantHi}{0.63}
+\newcommand{\LeakAdvConstantLo}{0.53}
+\newcommand{\LeakAdvConstantSecond}{0.51}
+\newcommand{\LeakAdvConstantSecondHi}{0.56}
+\newcommand{\LeakAdvConstantSecondLo}{0.50}
+\newcommand{\LeakAdvConstantSizeOneZeroTwoFourK}{0.66}
+\newcommand{\LeakAdvConstantSizeSixtyFourK}{0.52}
+\newcommand{\LeakAdvConstantSizeTwoFiveSixK}{0.58}
+\newcommand{\LeakAdvHidden}{0.99}
+\newcommand{\LeakAdvHiddenHi}{1.00}
+\newcommand{\LeakAdvHiddenLo}{0.99}
+\newcommand{\LeakAdvHiddenSecond}{0.71}
+\newcommand{\LeakAdvHiddenSecondHi}{0.75}
+\newcommand{\LeakAdvHiddenSecondLo}{0.66}
+\newcommand{\LeakAdvHiddenSizeOneZeroTwoFourK}{1.00}
+\newcommand{\LeakAdvHiddenSizeSixtyFourK}{0.98}
+\newcommand{\LeakAdvHiddenSizeTwoFiveSixK}{1.00}
+\newcommand{\LeakAdvNullConstant}{0.52}
+\newcommand{\LeakAdvNullConstantSecond}{0.52}
+\newcommand{\LeakAdvNullHidden}{0.52}
+\newcommand{\LeakAdvNullHiddenSecond}{0.52}
+\newcommand{\LeakAdvNullRandom}{0.52}
+\newcommand{\LeakAdvNullRandomSecond}{0.52}
+\newcommand{\LeakAdvNullStats}{0.52}
+\newcommand{\LeakAdvNullStatsSecond}{0.52}
+\newcommand{\LeakAdvNullTenant}{0.52}
+\newcommand{\LeakAdvNullTenantSecond}{0.52}
+\newcommand{\LeakAdvRandom}{0.64}
+\newcommand{\LeakAdvRandomHi}{0.67}
+\newcommand{\LeakAdvRandomLo}{0.61}
+\newcommand{\LeakAdvRandomSecond}{0.87}
+\newcommand{\LeakAdvRandomSecondHi}{0.90}
+\newcommand{\LeakAdvRandomSecondLo}{0.83}
+\newcommand{\LeakAdvRandomSizeOneZeroTwoFourK}{0.73}
+\newcommand{\LeakAdvRandomSizeSixtyFourK}{0.53}
+\newcommand{\LeakAdvRandomSizeTwoFiveSixK}{0.66}
+\newcommand{\LeakAdvStats}{0.99}
+\newcommand{\LeakAdvStatsHi}{1.00}
+\newcommand{\LeakAdvStatsLo}{0.98}
+\newcommand{\LeakAdvStatsSecond}{0.69}
+\newcommand{\LeakAdvStatsSecondHi}{0.72}
+\newcommand{\LeakAdvStatsSecondLo}{0.67}
+\newcommand{\LeakAdvStatsSizeOneZeroTwoFourK}{0.99}
+\newcommand{\LeakAdvStatsSizeSixtyFourK}{0.99}
+\newcommand{\LeakAdvStatsSizeTwoFiveSixK}{1.00}
+\newcommand{\LeakAdvTenant}{0.50}
+\newcommand{\LeakAdvTenantHi}{0.54}
+\newcommand{\LeakAdvTenantLo}{0.50}
+\newcommand{\LeakAdvTenantSecond}{0.51}
+\newcommand{\LeakAdvTenantSecondHi}{0.53}
+\newcommand{\LeakAdvTenantSecondLo}{0.50}
+\newcommand{\LeakAdvTenantSizeOneZeroTwoFourK}{0.58}
+\newcommand{\LeakAdvTenantSizeSixtyFourK}{0.56}
+\newcommand{\LeakAdvTenantSizeTwoFiveSixK}{0.51}
+\newcommand{\LeakAucConstant}{0.41}
+\newcommand{\LeakAucConstantHi}{0.47}
+\newcommand{\LeakAucConstantLo}{0.37}
+\newcommand{\LeakAucConstantSecond}{0.51}
+\newcommand{\LeakAucConstantSecondHi}{0.56}
+\newcommand{\LeakAucConstantSecondLo}{0.47}
+\newcommand{\LeakAucConstantSizeOneZeroTwoFourK}{0.34}
+\newcommand{\LeakAucConstantSizeSixtyFourK}{0.48}
+\newcommand{\LeakAucConstantSizeTwoFiveSixK}{0.42}
+\newcommand{\LeakAucHidden}{0.99}
+\newcommand{\LeakAucHiddenHi}{1.00}
+\newcommand{\LeakAucHiddenLo}{0.99}
+\newcommand{\LeakAucHiddenSecond}{0.71}
+\newcommand{\LeakAucHiddenSecondHi}{0.75}
+\newcommand{\LeakAucHiddenSecondLo}{0.66}
+\newcommand{\LeakAucHiddenSizeOneZeroTwoFourK}{1.00}
+\newcommand{\LeakAucHiddenSizeSixtyFourK}{0.98}
+\newcommand{\LeakAucHiddenSizeTwoFiveSixK}{1.00}
+\newcommand{\LeakAucRandom}{0.36}
+\newcommand{\LeakAucRandomHi}{0.39}
+\newcommand{\LeakAucRandomLo}{0.33}
+\newcommand{\LeakAucRandomSecond}{0.87}
+\newcommand{\LeakAucRandomSecondHi}{0.90}
+\newcommand{\LeakAucRandomSecondLo}{0.83}
+\newcommand{\LeakAucRandomSizeOneZeroTwoFourK}{0.27}
+\newcommand{\LeakAucRandomSizeSixtyFourK}{0.47}
+\newcommand{\LeakAucRandomSizeTwoFiveSixK}{0.34}
+\newcommand{\LeakAucStats}{0.99}
+\newcommand{\LeakAucStatsHi}{1.00}
+\newcommand{\LeakAucStatsLo}{0.98}
+\newcommand{\LeakAucStatsSecond}{0.69}
+\newcommand{\LeakAucStatsSecondHi}{0.72}
+\newcommand{\LeakAucStatsSecondLo}{0.67}
+\newcommand{\LeakAucStatsSizeOneZeroTwoFourK}{0.99}
+\newcommand{\LeakAucStatsSizeSixtyFourK}{0.99}
+\newcommand{\LeakAucStatsSizeTwoFiveSixK}{1.00}
+\newcommand{\LeakAucTenant}{0.50}
+\newcommand{\LeakAucTenantHi}{0.53}
+\newcommand{\LeakAucTenantLo}{0.46}
+\newcommand{\LeakAucTenantSecond}{0.51}
+\newcommand{\LeakAucTenantSecondHi}{0.53}
+\newcommand{\LeakAucTenantSecondLo}{0.49}
+\newcommand{\LeakAucTenantSizeOneZeroTwoFourK}{0.42}
+\newcommand{\LeakAucTenantSizeSixtyFourK}{0.56}
+\newcommand{\LeakAucTenantSizeTwoFiveSixK}{0.51}
+\newcommand{\LeakHitMsConstant}{19.1}
+\newcommand{\LeakHitMsHidden}{2.5}
+\newcommand{\LeakHitMsRandom}{19.6}
+\newcommand{\LeakHitMsStats}{2.5}
+\newcommand{\LeakHitMsTenant}{18.1}
+\newcommand{\LeakLoadMax}{19}
+\newcommand{\LeakLoadMed}{12}
+\newcommand{\LeakLoadMin}{5}
+\newcommand{\LeakMissMsConstant}{18.8}
+\newcommand{\LeakMissMsHidden}{18.7}
+\newcommand{\LeakMissMsRandom}{18.0}
+\newcommand{\LeakMissMsStats}{18.8}
+\newcommand{\LeakMissMsTenant}{18.2}
+\newcommand{\LeakNHitConstant}{300}
+\newcommand{\LeakNHitHidden}{300}
+\newcommand{\LeakNHitRandom}{300}
+\newcommand{\LeakNHitStats}{300}
+\newcommand{\LeakNHitTenant}{300}
+\newcommand{\LeakNMissConstant}{300}
+\newcommand{\LeakNMissHidden}{300}
+\newcommand{\LeakNMissRandom}{300}
+\newcommand{\LeakNMissStats}{300}
+\newcommand{\LeakNMissTenant}{300}
+\newcommand{\LeakNRunsConstant}{5}
+\newcommand{\LeakNRunsHidden}{5}
+\newcommand{\LeakNRunsRandom}{5}
+\newcommand{\LeakNRunsStats}{5}
+\newcommand{\LeakNRunsTenant}{5}
+\newcommand{\LeakNullConstant}{0.53}
+\newcommand{\LeakNullHidden}{0.53}
+\newcommand{\LeakNullNinetyFiveConstant}{0.56}
+\newcommand{\LeakNullNinetyFiveConstantSecond}{0.56}
+\newcommand{\LeakNullNinetyFiveHidden}{0.55}
+\newcommand{\LeakNullNinetyFiveHiddenSecond}{0.56}
+\newcommand{\LeakNullNinetyFiveRandom}{0.56}
+\newcommand{\LeakNullNinetyFiveRandomSecond}{0.56}
+\newcommand{\LeakNullNinetyFiveStats}{0.56}
+\newcommand{\LeakNullNinetyFiveStatsSecond}{0.56}
+\newcommand{\LeakNullNinetyFiveTenant}{0.56}
+\newcommand{\LeakNullNinetyFiveTenantSecond}{0.56}
+\newcommand{\LeakNullRandom}{0.53}
+\newcommand{\LeakNullStats}{0.53}
+\newcommand{\LeakNullTenant}{0.53}
+\newcommand{\LeakPConstant}{0.001}
+\newcommand{\LeakPConstantSecond}{0.688}
+\newcommand{\LeakPConstantSizeOneZeroTwoFourK}{0.000}
+\newcommand{\LeakPConstantSizeSixtyFourK}{0.616}
+\newcommand{\LeakPConstantSizeTwoFiveSixK}{0.050}
+\newcommand{\LeakPHidden}{0.000}
+\newcommand{\LeakPHiddenSecond}{0.000}
+\newcommand{\LeakPHiddenSizeOneZeroTwoFourK}{0.000}
+\newcommand{\LeakPHiddenSizeSixtyFourK}{0.000}
+\newcommand{\LeakPHiddenSizeTwoFiveSixK}{0.000}
+\newcommand{\LeakPRandom}{0.000}
+\newcommand{\LeakPRandomSecond}{0.000}
+\newcommand{\LeakPRandomSizeOneZeroTwoFourK}{0.000}
+\newcommand{\LeakPRandomSizeSixtyFourK}{0.534}
+\newcommand{\LeakPRandomSizeTwoFiveSixK}{0.000}
+\newcommand{\LeakPStats}{0.000}
+\newcommand{\LeakPStatsSecond}{0.000}
+\newcommand{\LeakPStatsSizeOneZeroTwoFourK}{0.000}
+\newcommand{\LeakPStatsSizeSixtyFourK}{0.000}
+\newcommand{\LeakPStatsSizeTwoFiveSixK}{0.000}
+\newcommand{\LeakPTenant}{0.875}
+\newcommand{\LeakPTenantSecond}{0.598}
+\newcommand{\LeakPTenantSizeOneZeroTwoFourK}{0.039}
+\newcommand{\LeakPTenantSizeSixtyFourK}{0.148}
+\newcommand{\LeakPTenantSizeTwoFiveSixK}{0.792}
+\newcommand{\LeakPartialAdvConstantHalf}{0.53}
+\newcommand{\LeakPartialAdvConstantQuarter}{0.51}
+\newcommand{\LeakPartialAdvConstantThreeQuarter}{0.56}
+\newcommand{\LeakPartialAdvHiddenHalf}{0.94}
+\newcommand{\LeakPartialAdvHiddenQuarter}{0.78}
+\newcommand{\LeakPartialAdvHiddenThreeQuarter}{0.99}
+\newcommand{\LeakPartialAdvRandomHalf}{0.55}
+\newcommand{\LeakPartialAdvRandomQuarter}{0.55}
+\newcommand{\LeakPartialAdvRandomThreeQuarter}{0.63}
+\newcommand{\LeakPartialAdvStatsHalf}{0.93}
+\newcommand{\LeakPartialAdvStatsQuarter}{0.78}
+\newcommand{\LeakPartialAdvStatsThreeQuarter}{0.98}
+\newcommand{\LeakPartialAdvTenantHalf}{0.51}
+\newcommand{\LeakPartialAdvTenantQuarter}{0.55}
+\newcommand{\LeakPartialAdvTenantThreeQuarter}{0.53}
+\newcommand{\LeakPartialConstantHalf}{0.47}
+\newcommand{\LeakPartialConstantQuarter}{0.49}
+\newcommand{\LeakPartialConstantThreeQuarter}{0.44}
+\newcommand{\LeakPartialHiddenHalf}{0.94}
+\newcommand{\LeakPartialHiddenQuarter}{0.78}
+\newcommand{\LeakPartialHiddenThreeQuarter}{0.99}
+\newcommand{\LeakPartialRandomHalf}{0.45}
+\newcommand{\LeakPartialRandomQuarter}{0.45}
+\newcommand{\LeakPartialRandomThreeQuarter}{0.37}
+\newcommand{\LeakPartialStatsHalf}{0.93}
+\newcommand{\LeakPartialStatsQuarter}{0.78}
+\newcommand{\LeakPartialStatsThreeQuarter}{0.98}
+\newcommand{\LeakPartialTenantHalf}{0.51}
+\newcommand{\LeakPartialTenantQuarter}{0.55}
+\newcommand{\LeakPartialTenantThreeQuarter}{0.47}
+\newcommand{\LeakPhysConstant}{0.51}
+\newcommand{\LeakPhysHidden}{0.51}
+\newcommand{\LeakPhysRandom}{0.51}
+\newcommand{\LeakPhysStats}{0.51}
+\newcommand{\LeakPhysTenant}{1.00}
+\newcommand{\LeakProbes}{1500}
+\newcommand{\LeakRunMaxConstant}{0.57}
+\newcommand{\LeakRunMaxHidden}{1.00}
+\newcommand{\LeakRunMaxRandom}{0.55}
+\newcommand{\LeakRunMaxStats}{1.00}
+\newcommand{\LeakRunMaxTenant}{0.66}
+\newcommand{\LeakRunMinConstant}{0.26}
+\newcommand{\LeakRunMinHidden}{0.95}
+\newcommand{\LeakRunMinRandom}{0.14}
+\newcommand{\LeakRunMinStats}{0.95}
+\newcommand{\LeakRunMinTenant}{0.29}
+\newcommand{\LeakSepConstant}{0.59}
+\newcommand{\LeakSepConstantHi}{0.63}
+\newcommand{\LeakSepConstantLo}{0.53}
+\newcommand{\LeakSepConstantSecond}{0.53}
+\newcommand{\LeakSepConstantSizeOneZeroTwoFourK}{0.66}
+\newcommand{\LeakSepConstantSizeSixtyFourK}{0.52}
+\newcommand{\LeakSepConstantSizeTwoFiveSixK}{0.58}
+\newcommand{\LeakSepHidden}{0.99}
+\newcommand{\LeakSepHiddenHi}{1.00}
+\newcommand{\LeakSepHiddenLo}{0.99}
+\newcommand{\LeakSepHiddenSecond}{0.71}
+\newcommand{\LeakSepHiddenSizeOneZeroTwoFourK}{1.00}
+\newcommand{\LeakSepHiddenSizeSixtyFourK}{0.98}
+\newcommand{\LeakSepHiddenSizeTwoFiveSixK}{1.00}
+\newcommand{\LeakSepRandom}{0.64}
+\newcommand{\LeakSepRandomHi}{0.67}
+\newcommand{\LeakSepRandomLo}{0.61}
+\newcommand{\LeakSepRandomSecond}{0.87}
+\newcommand{\LeakSepRandomSizeOneZeroTwoFourK}{0.73}
+\newcommand{\LeakSepRandomSizeSixtyFourK}{0.53}
+\newcommand{\LeakSepRandomSizeTwoFiveSixK}{0.66}
+\newcommand{\LeakSepStats}{0.99}
+\newcommand{\LeakSepStatsHi}{1.00}
+\newcommand{\LeakSepStatsLo}{0.98}
+\newcommand{\LeakSepStatsSecond}{0.70}
+\newcommand{\LeakSepStatsSizeOneZeroTwoFourK}{0.99}
+\newcommand{\LeakSepStatsSizeSixtyFourK}{0.99}
+\newcommand{\LeakSepStatsSizeTwoFiveSixK}{1.00}
+\newcommand{\LeakSepTenant}{0.55}
+\newcommand{\LeakSepTenantHi}{0.59}
+\newcommand{\LeakSepTenantLo}{0.53}
+\newcommand{\LeakSepTenantSecond}{0.52}
+\newcommand{\LeakSepTenantSizeOneZeroTwoFourK}{0.58}
+\newcommand{\LeakSepTenantSizeSixtyFourK}{0.56}
+\newcommand{\LeakSepTenantSizeTwoFiveSixK}{0.51}
+\newcommand{\LoadLimit}{20}
+\newcommand{\LoadMax}{26}
+\newcommand{\LoadMed}{10}
+\newcommand{\LoadMin}{5}
+\newcommand{\LogicalMiB}{46.9}
+\newcommand{\LogicalMibPerCorpusMean}{46.9}
+\newcommand{\ManBytesPerRef}{65}
+\newcommand{\ManBytesPerRefBin}{30}
+\newcommand{\ManifestKibCdcEightK}{317.5 (296.6--338.5)}
+\newcommand{\ManifestKibCdcEightKBin}{146.6 (136.9--156.3)}
+\newcommand{\ManifestKibCdcEightKBinHalf}{9.7}
+\newcommand{\ManifestKibCdcEightKBinM}{146.6}
+\newcommand{\ManifestKibCdcEightKHalf}{21.0}
+\newcommand{\ManifestKibCdcEightKM}{317.5}
+\newcommand{\MeanchunkCdcEightK}{9.9 (9.7--10.2)}
+\newcommand{\MeanchunkCdcEightKBin}{9.9 (9.7--10.2)}
+\newcommand{\MeanchunkCdcEightKBinHalf}{0.2}
+\newcommand{\MeanchunkCdcEightKBinM}{9.9}
+\newcommand{\MeanchunkCdcEightKHalf}{0.2}
+\newcommand{\MeanchunkCdcEightKM}{9.9}
+\newcommand{\MeanchunkCdcFourK}{5.0 (4.9--5.0)}
+\newcommand{\MeanchunkCdcFourKHalf}{0.1}
+\newcommand{\MeanchunkCdcFourKM}{5.0}
+\newcommand{\MeanchunkCdcSixteenK}{20.4 (20.0--20.9)}
+\newcommand{\MeanchunkCdcSixteenKHalf}{0.5}
+\newcommand{\MeanchunkCdcSixteenKM}{20.4}
+\newcommand{\MeanchunkCdcSixtyFourK}{82.1 (76.1--88.0)}
+\newcommand{\MeanchunkCdcSixtyFourKHalf}{5.9}
+\newcommand{\MeanchunkCdcSixtyFourKM}{82.1}
+\newcommand{\MeanchunkCdcmEightK}{8.1 (8.0--8.2)}
+\newcommand{\MeanchunkCdcmEightKHalf}{0.1}
+\newcommand{\MeanchunkCdcmEightKM}{8.1}
+\newcommand{\MeanchunkFastcdcEightK}{8.0 (8.0--8.0)}
+\newcommand{\MeanchunkFastcdcEightKHalf}{0.0}
+\newcommand{\MeanchunkFastcdcEightKM}{8.0}
+\newcommand{\MeanchunkFixedEightK}{7.9 (7.9--7.9)}
+\newcommand{\MeanchunkFixedEightKHalf}{0.0}
+\newcommand{\MeanchunkFixedEightKM}{7.9}
+\newcommand{\MeanchunkFixedFourK}{4.0 (4.0--4.0)}
+\newcommand{\MeanchunkFixedFourKHalf}{0.0}
+\newcommand{\MeanchunkFixedFourKM}{4.0}
+\newcommand{\MeanchunkFixedSixteenK}{15.8 (15.7--15.8)}
+\newcommand{\MeanchunkFixedSixteenKHalf}{0.0}
+\newcommand{\MeanchunkFixedSixteenKM}{15.8}
+\newcommand{\MeanchunkFixedSixtyFourK}{60.0 (59.7--60.3)}
+\newcommand{\MeanchunkFixedSixtyFourKHalf}{0.3}
+\newcommand{\MeanchunkFixedSixtyFourKM}{60.0}
+\newcommand{\MeanchunkNone}{nan (nan--nan)}
+\newcommand{\MeanchunkNoneHalf}{nan}
+\newcommand{\MeanchunkNoneM}{nan}
+\newcommand{\MeanchunkRabinEightK}{8.0 (7.9--8.2)}
+\newcommand{\MeanchunkRabinEightKHalf}{0.1}
+\newcommand{\MeanchunkRabinEightKM}{8.0}
+\newcommand{\MeanchunkWhole}{751.4 (739.7--763.1)}
+\newcommand{\MeanchunkWholeHalf}{11.7}
+\newcommand{\MeanchunkWholeM}{751.4}
+\newcommand{\MetaFracCdcEightK}{2.29 (2.17--2.40)}
+\newcommand{\MetaFracCdcEightKBin}{1.33 (1.27--1.40)}
+\newcommand{\MetaFracCdcEightKBinHalf}{0.07}
+\newcommand{\MetaFracCdcEightKBinM}{1.33}
+\newcommand{\MetaFracCdcEightKHalf}{0.12}
+\newcommand{\MetaFracCdcEightKM}{2.29}
+\newcommand{\MetaFracCdcFourK}{4.53 (4.36--4.70)}
+\newcommand{\MetaFracCdcFourKHalf}{0.17}
+\newcommand{\MetaFracCdcFourKM}{4.53}
+\newcommand{\MetaFracCdcSixteenK}{1.11 (1.07--1.15)}
+\newcommand{\MetaFracCdcSixteenKHalf}{0.04}
+\newcommand{\MetaFracCdcSixteenKM}{1.11}
+\newcommand{\MetaFracCdcSixtyFourK}{0.27 (0.25--0.30)}
+\newcommand{\MetaFracCdcSixtyFourKHalf}{0.02}
+\newcommand{\MetaFracCdcSixtyFourKM}{0.27}
+\newcommand{\MetaFracCdcmEightK}{2.81 (2.69--2.92)}
+\newcommand{\MetaFracCdcmEightKHalf}{0.12}
+\newcommand{\MetaFracCdcmEightKM}{2.81}
+\newcommand{\MetaFracFastcdcEightK}{2.77 (2.66--2.89)}
+\newcommand{\MetaFracFastcdcEightKHalf}{0.12}
+\newcommand{\MetaFracFastcdcEightKM}{2.77}
+\newcommand{\MetaFracFixedEightK}{2.17 (2.03--2.31)}
+\newcommand{\MetaFracFixedEightKHalf}{0.14}
+\newcommand{\MetaFracFixedEightKM}{2.17}
+\newcommand{\MetaFracFixedFourK}{4.26 (3.99--4.52)}
+\newcommand{\MetaFracFixedFourKHalf}{0.27}
+\newcommand{\MetaFracFixedFourKM}{4.26}
+\newcommand{\MetaFracFixedSixteenK}{1.13 (1.06--1.20)}
+\newcommand{\MetaFracFixedSixteenKHalf}{0.07}
+\newcommand{\MetaFracFixedSixteenKM}{1.13}
+\newcommand{\MetaFracFixedSixtyFourK}{0.31 (0.30--0.33)}
+\newcommand{\MetaFracFixedSixtyFourKHalf}{0.02}
+\newcommand{\MetaFracFixedSixtyFourKM}{0.31}
+\newcommand{\MetaFracRabinEightK}{2.86 (2.75--2.96)}
+\newcommand{\MetaFracRabinEightKHalf}{0.11}
+\newcommand{\MetaFracRabinEightKM}{2.86}
+\newcommand{\MetaFracWhole}{0.03 (0.03--0.03)}
+\newcommand{\MetaFracWholeHalf}{0.00}
+\newcommand{\MetaFracWholeM}{0.03}
+\newcommand{\MigDual}{2.00}
+\newcommand{\MigLogicalMiB}{19.5}
+\newcommand{\MigRate}{21}
+\newcommand{\MigSeconds}{0.9}
+\newcommand{\MigVersions}{64}
+\newcommand{\NCpu}{10}
+\newcommand{\NRepeats}{2}
+\newcommand{\NRepeatsMain}{2}
+\newcommand{\NSeeds}{6}
+\newcommand{\NSeedsMain}{6}
+\newcommand{\NTrials}{168}
+\newcommand{\NTrialsMain}{168}
+\newcommand{\PCorrFilePayloadN}{600}
+\newcommand{\PCorrFilePayloadRead}{600}
+\newcommand{\PCorrFilePayloadReadOk}{0}
+\newcommand{\PCorrFilePayloadScrub}{600}
+\newcommand{\PCorrFilePayloadSilent}{600}
+\newcommand{\PCorrHeaderAfterMean}{69}
+\newcommand{\PCorrPackHeaderN}{600}
+\newcommand{\PCorrPackHeaderRead}{0}
+\newcommand{\PCorrPackHeaderReadOk}{600}
+\newcommand{\PCorrPackHeaderScrub}{600}
+\newcommand{\PCorrPackHeaderSilent}{0}
+\newcommand{\PCorrPackPayloadN}{600}
+\newcommand{\PCorrPackPayloadRead}{600}
+\newcommand{\PCorrPackPayloadReadOk}{0}
+\newcommand{\PCorrPackPayloadScrub}{600}
+\newcommand{\PCorrPackPayloadSilent}{600}
+\newcommand{\PIntFileCases}{71}
+\newcommand{\PIntFileKills}{7}
+\newcommand{\PIntFileOk}{71}
+\newcommand{\PIntFileResidual}{0}
+\newcommand{\PIntFileVisible}{0}
+\newcommand{\PIntPackCases}{72}
+\newcommand{\PIntPackKills}{7}
+\newcommand{\PIntPackMaxTruncKiB}{66.9}
+\newcommand{\PIntPackOk}{72}
+\newcommand{\PIntPackResidual}{0}
+\newcommand{\PIntPackVisible}{0}
+\newcommand{\PIntTornOk}{correct}
+\newcommand{\PIntTornTrunc}{342}
+\newcommand{\PLeakConstantFileAdv}{0.60}
+\newcommand{\PLeakConstantFileAdvNull}{0.52}
+\newcommand{\PLeakConstantFileAdvNullSecond}{0.52}
+\newcommand{\PLeakConstantFileAdvSecond}{0.50}
+\newcommand{\PLeakConstantFileAuc}{0.40}
+\newcommand{\PLeakConstantFileAucSecond}{0.50}
+\newcommand{\PLeakConstantFileHitMs}{19.7}
+\newcommand{\PLeakConstantFileMissMs}{18.6}
+\newcommand{\PLeakConstantFileN}{300}
+\newcommand{\PLeakConstantFileP}{0.000}
+\newcommand{\PLeakConstantFilePEq}{<0.0002}
+\newcommand{\PLeakConstantFilePSecond}{0.877}
+\newcommand{\PLeakConstantFilePSecondEq}{=0.877}
+\newcommand{\PLeakConstantFilePhys}{0.51}
+\newcommand{\PLeakConstantPackAdv}{0.61}
+\newcommand{\PLeakConstantPackAdvNull}{0.52}
+\newcommand{\PLeakConstantPackAdvNullSecond}{0.52}
+\newcommand{\PLeakConstantPackAdvSecond}{0.52}
+\newcommand{\PLeakConstantPackAuc}{0.61}
+\newcommand{\PLeakConstantPackAucSecond}{0.52}
+\newcommand{\PLeakConstantPackHitMs}{2.7}
+\newcommand{\PLeakConstantPackMissMs}{2.9}
+\newcommand{\PLeakConstantPackN}{300}
+\newcommand{\PLeakConstantPackP}{0.000}
+\newcommand{\PLeakConstantPackPEq}{<0.0002}
+\newcommand{\PLeakConstantPackPSecond}{0.406}
+\newcommand{\PLeakConstantPackPSecondEq}{=0.406}
+\newcommand{\PLeakConstantPackPhys}{1.01}
+\newcommand{\PLeakHiddenFileAdv}{0.99}
+\newcommand{\PLeakHiddenFileAdvNull}{0.52}
+\newcommand{\PLeakHiddenFileAdvNullSecond}{0.52}
+\newcommand{\PLeakHiddenFileAdvSecond}{0.73}
+\newcommand{\PLeakHiddenFileAuc}{0.99}
+\newcommand{\PLeakHiddenFileAucSecond}{0.73}
+\newcommand{\PLeakHiddenFileHitMs}{2.5}
+\newcommand{\PLeakHiddenFileMissMs}{18.6}
+\newcommand{\PLeakHiddenFileN}{300}
+\newcommand{\PLeakHiddenFileP}{0.000}
+\newcommand{\PLeakHiddenFilePEq}{<0.0002}
+\newcommand{\PLeakHiddenFilePSecond}{0.000}
+\newcommand{\PLeakHiddenFilePSecondEq}{<0.0002}
+\newcommand{\PLeakHiddenFilePhys}{0.51}
+\newcommand{\PLeakHiddenPackAdv}{0.85}
+\newcommand{\PLeakHiddenPackAdvNull}{0.52}
+\newcommand{\PLeakHiddenPackAdvNullSecond}{0.52}
+\newcommand{\PLeakHiddenPackAdvSecond}{0.54}
+\newcommand{\PLeakHiddenPackAuc}{0.85}
+\newcommand{\PLeakHiddenPackAucSecond}{0.54}
+\newcommand{\PLeakHiddenPackHitMs}{2.3}
+\newcommand{\PLeakHiddenPackMissMs}{2.8}
+\newcommand{\PLeakHiddenPackN}{300}
+\newcommand{\PLeakHiddenPackP}{0.000}
+\newcommand{\PLeakHiddenPackPEq}{<0.0002}
+\newcommand{\PLeakHiddenPackPSecond}{0.076}
+\newcommand{\PLeakHiddenPackPSecondEq}{=0.076}
+\newcommand{\PLeakHiddenPackPhys}{0.51}
+\newcommand{\PLeakTenantFileAdv}{0.53}
+\newcommand{\PLeakTenantFileAdvNull}{0.52}
+\newcommand{\PLeakTenantFileAdvNullSecond}{0.52}
+\newcommand{\PLeakTenantFileAdvSecond}{0.51}
+\newcommand{\PLeakTenantFileAuc}{0.47}
+\newcommand{\PLeakTenantFileAucSecond}{0.49}
+\newcommand{\PLeakTenantFileHitMs}{18.4}
+\newcommand{\PLeakTenantFileMissMs}{18.1}
+\newcommand{\PLeakTenantFileN}{300}
+\newcommand{\PLeakTenantFileP}{0.176}
+\newcommand{\PLeakTenantFilePEq}{=0.176}
+\newcommand{\PLeakTenantFilePSecond}{0.555}
+\newcommand{\PLeakTenantFilePSecondEq}{=0.555}
+\newcommand{\PLeakTenantFilePhys}{1.00}
+\newcommand{\PLeakTenantPackAdv}{0.54}
+\newcommand{\PLeakTenantPackAdvNull}{0.52}
+\newcommand{\PLeakTenantPackAdvNullSecond}{0.52}
+\newcommand{\PLeakTenantPackAdvSecond}{0.54}
+\newcommand{\PLeakTenantPackAuc}{0.54}
+\newcommand{\PLeakTenantPackAucSecond}{0.54}
+\newcommand{\PLeakTenantPackHitMs}{2.5}
+\newcommand{\PLeakTenantPackMissMs}{2.6}
+\newcommand{\PLeakTenantPackN}{300}
+\newcommand{\PLeakTenantPackP}{0.090}
+\newcommand{\PLeakTenantPackPEq}{=0.090}
+\newcommand{\PLeakTenantPackPSecond}{0.107}
+\newcommand{\PLeakTenantPackPSecondEq}{=0.107}
+\newcommand{\PLeakTenantPackPhys}{1.01}
+\newcommand{\PackAllocExcessMax}{0.0}
+\newcommand{\PackAllocExcessMin}{0.0}
+\newcommand{\PackLeakLoadMax}{16}
+\newcommand{\PackLeakLoadMin}{7}
+\newcommand{\PackLoadMax}{11}
+\newcommand{\PackLoadMed}{5}
+\newcommand{\PackLoadMin}{4}
+\newcommand{\PackModelCases}{12}
+\newcommand{\PackModelEqual}{all}
+\newcommand{\PackPairedCdcmEightAlloc}{$+$0.515}
+\newcommand{\PackPairedCdcmEightIngest}{$+$212}
+\newcommand{\PackPairedCdcmEightIngestHi}{$+$231}
+\newcommand{\PackPairedCdcmEightIngestLo}{$+$193}
+\newcommand{\PackPairedCdcmEightRead}{$+$788}
+\newcommand{\PackPairedCdcmEightReadHi}{$+$803}
+\newcommand{\PackPairedCdcmEightReadLo}{$+$773}
+\newcommand{\PackPairedCdcmEightScrub}{$+$797}
+\newcommand{\PackPairedCdcmEightScrubHi}{$+$812}
+\newcommand{\PackPairedCdcmEightScrubLo}{$+$782}
+\newcommand{\PackPairedCdcmSixtyFourAlloc}{$+$0.074}
+\newcommand{\PackPairedCdcmSixtyFourIngest}{$+$73}
+\newcommand{\PackPairedCdcmSixtyFourIngestHi}{$+$86}
+\newcommand{\PackPairedCdcmSixtyFourIngestLo}{$+$59}
+\newcommand{\PackPairedCdcmSixtyFourRead}{$+$377}
+\newcommand{\PackPairedCdcmSixtyFourReadHi}{$+$389}
+\newcommand{\PackPairedCdcmSixtyFourReadLo}{$+$364}
+\newcommand{\PackPairedCdcmSixtyFourScrub}{$+$425}
+\newcommand{\PackPairedCdcmSixtyFourScrubHi}{$+$466}
+\newcommand{\PackPairedCdcmSixtyFourScrubLo}{$+$383}
+\newcommand{\PackPairedFixedEightAlloc}{$+$0.011}
+\newcommand{\PackPairedFixedEightIngest}{$+$941}
+\newcommand{\PackPairedFixedEightIngestHi}{$+$1004}
+\newcommand{\PackPairedFixedEightIngestLo}{$+$879}
+\newcommand{\PackPairedFixedEightRead}{$+$796}
+\newcommand{\PackPairedFixedEightReadHi}{$+$832}
+\newcommand{\PackPairedFixedEightReadLo}{$+$760}
+\newcommand{\PackPairedFixedEightScrub}{$+$873}
+\newcommand{\PackPairedFixedEightScrubHi}{$+$948}
+\newcommand{\PackPairedFixedEightScrubLo}{$+$798}
+\newcommand{\PackPairedFixedSixtyFourAlloc}{$+$0.018}
+\newcommand{\PackPairedFixedSixtyFourIngest}{$+$632}
+\newcommand{\PackPairedFixedSixtyFourIngestHi}{$+$756}
+\newcommand{\PackPairedFixedSixtyFourIngestLo}{$+$507}
+\newcommand{\PackPairedFixedSixtyFourRead}{$+$373}
+\newcommand{\PackPairedFixedSixtyFourReadHi}{$+$388}
+\newcommand{\PackPairedFixedSixtyFourReadLo}{$+$357}
+\newcommand{\PackPairedFixedSixtyFourScrub}{$+$456}
+\newcommand{\PackPairedFixedSixtyFourScrubHi}{$+$480}
+\newcommand{\PackPairedFixedSixtyFourScrubLo}{$+$433}
+\newcommand{\PackQuietTrials}{120}
+\newcommand{\PackRealLoadMax}{11}
+\newcommand{\PackRealLoadMin}{4}
+\newcommand{\PackRealQuiet}{24}
+\newcommand{\PackRealTrials}{24}
+\newcommand{\PackSynLoadMax}{11}
+\newcommand{\PackSynLoadMin}{4}
+\newcommand{\PackSynQuiet}{96}
+\newcommand{\PackSynTrials}{96}
+\newcommand{\PackTrials}{120}
+\newcommand{\PairedAllocCdcEightKVsFixedEightK}{0.31 (0.15--0.47)}
+\newcommand{\PairedAllocCdcEightKVsFixedEightKHalf}{0.16}
+\newcommand{\PairedAllocCdcEightKVsFixedEightKM}{0.31}
+\newcommand{\PairedAllocCdcEightKVsWhole}{1.15 (0.99--1.31)}
+\newcommand{\PairedAllocCdcEightKVsWholeHalf}{0.16}
+\newcommand{\PairedAllocCdcEightKVsWholeM}{1.15}
+\newcommand{\PairedAllocCdcFourKVsFixedFourK}{0.05 (-0.12--0.22)}
+\newcommand{\PairedAllocCdcFourKVsFixedFourKHalf}{0.17}
+\newcommand{\PairedAllocCdcFourKVsFixedFourKM}{0.05}
+\newcommand{\PairedAllocCdcSixteenKVsFixedSixteenK}{0.34 (0.21--0.47)}
+\newcommand{\PairedAllocCdcSixteenKVsFixedSixteenKHalf}{0.13}
+\newcommand{\PairedAllocCdcSixteenKVsFixedSixteenKM}{0.34}
+\newcommand{\PairedAllocCdcSixtyFourKVsFixedSixtyFourK}{0.12 (0.03--0.20)}
+\newcommand{\PairedAllocCdcSixtyFourKVsFixedSixtyFourKHalf}{0.08}
+\newcommand{\PairedAllocCdcSixtyFourKVsFixedSixtyFourKM}{0.12}
+\newcommand{\PairedAllocCdcmEightKVsCdcEightK}{-0.06 (-0.08---0.04)}
+\newcommand{\PairedAllocCdcmEightKVsCdcEightKHalf}{0.02}
+\newcommand{\PairedAllocCdcmEightKVsCdcEightKM}{-0.06}
+\newcommand{\PairedAllocCdcmEightKVsFixedEightK}{0.25 (0.08--0.42)}
+\newcommand{\PairedAllocCdcmEightKVsFixedEightKHalf}{0.17}
+\newcommand{\PairedAllocCdcmEightKVsFixedEightKM}{0.25}
+\newcommand{\PairedAllocFastcdcEightKVsCdcmEightK}{-0.17 (-0.20---0.14)}
+\newcommand{\PairedAllocFastcdcEightKVsCdcmEightKHalf}{0.03}
+\newcommand{\PairedAllocFastcdcEightKVsCdcmEightKM}{-0.17}
+\newcommand{\PairedAllocFastcdcEightKVsFixedEightK}{0.08 (-0.07--0.22)}
+\newcommand{\PairedAllocFastcdcEightKVsFixedEightKHalf}{0.14}
+\newcommand{\PairedAllocFastcdcEightKVsFixedEightKM}{0.08}
+\newcommand{\PairedAllocFixedEightKVsWhole}{0.84 (0.67--1.01)}
+\newcommand{\PairedAllocFixedEightKVsWholeHalf}{0.17}
+\newcommand{\PairedAllocFixedEightKVsWholeM}{0.84}
+\newcommand{\PairedAllocRabinEightKVsFixedEightK}{0.25 (0.09--0.42)}
+\newcommand{\PairedAllocRabinEightKVsFixedEightKHalf}{0.16}
+\newcommand{\PairedAllocRabinEightKVsFixedEightKM}{0.25}
+\newcommand{\PairedRatioCdcEightKVsFixedEightK}{0.72 (0.54--0.90)}
+\newcommand{\PairedRatioCdcEightKVsFixedEightKHalf}{0.18}
+\newcommand{\PairedRatioCdcEightKVsFixedEightKM}{0.72}
+\newcommand{\PairedRatioCdcEightKVsWhole}{1.57 (1.37--1.78)}
+\newcommand{\PairedRatioCdcEightKVsWholeHalf}{0.20}
+\newcommand{\PairedRatioCdcEightKVsWholeM}{1.57}
+\newcommand{\PairedRatioCdcFourKVsFixedFourK}{0.80 (0.59--1.02)}
+\newcommand{\PairedRatioCdcFourKVsFixedFourKHalf}{0.21}
+\newcommand{\PairedRatioCdcFourKVsFixedFourKM}{0.80}
+\newcommand{\PairedRatioCdcSixteenKVsFixedSixteenK}{0.56 (0.41--0.70)}
+\newcommand{\PairedRatioCdcSixteenKVsFixedSixteenKHalf}{0.14}
+\newcommand{\PairedRatioCdcSixteenKVsFixedSixteenKM}{0.56}
+\newcommand{\PairedRatioCdcSixtyFourKVsFixedSixtyFourK}{0.16 (0.07--0.25)}
+\newcommand{\PairedRatioCdcSixtyFourKVsFixedSixtyFourKHalf}{0.09}
+\newcommand{\PairedRatioCdcSixtyFourKVsFixedSixtyFourKM}{0.16}
+\newcommand{\PairedRatioCdcmEightKVsCdcEightK}{0.04 (0.01--0.06)}
+\newcommand{\PairedRatioCdcmEightKVsCdcEightKHalf}{0.02}
+\newcommand{\PairedRatioCdcmEightKVsCdcEightKM}{0.04}
+\newcommand{\PairedRatioCdcmEightKVsFixedEightK}{0.76 (0.56--0.95)}
+\newcommand{\PairedRatioCdcmEightKVsFixedEightKHalf}{0.20}
+\newcommand{\PairedRatioCdcmEightKVsFixedEightKM}{0.76}
+\newcommand{\PairedRatioFastcdcEightKVsCdcmEightK}{-0.02 (-0.04--0.00)}
+\newcommand{\PairedRatioFastcdcEightKVsCdcmEightKHalf}{0.02}
+\newcommand{\PairedRatioFastcdcEightKVsCdcmEightKM}{-0.02}
+\newcommand{\PairedRatioFastcdcEightKVsFixedEightK}{0.74 (0.56--0.92)}
+\newcommand{\PairedRatioFastcdcEightKVsFixedEightKHalf}{0.18}
+\newcommand{\PairedRatioFastcdcEightKVsFixedEightKM}{0.74}
+\newcommand{\PairedRatioFixedEightKVsWhole}{0.85 (0.68--1.03)}
+\newcommand{\PairedRatioFixedEightKVsWholeHalf}{0.18}
+\newcommand{\PairedRatioFixedEightKVsWholeM}{0.85}
+\newcommand{\PairedRatioRabinEightKVsFixedEightK}{0.76 (0.58--0.95)}
+\newcommand{\PairedRatioRabinEightKVsFixedEightKHalf}{0.19}
+\newcommand{\PairedRatioRabinEightKVsFixedEightKM}{0.76}
+\newcommand{\PairedThrCdcEightKVsFixedEightK}{3.5 (0.8--6.3)}
+\newcommand{\PairedThrCdcEightKVsFixedEightKHalf}{2.7}
+\newcommand{\PairedThrCdcEightKVsFixedEightKM}{3.5}
+\newcommand{\PairedThrCdcFourKVsFixedFourK}{6.2 (3.6--8.8)}
+\newcommand{\PairedThrCdcFourKVsFixedFourKHalf}{2.6}
+\newcommand{\PairedThrCdcFourKVsFixedFourKM}{6.2}
+\newcommand{\PairedThrCdcSixteenKVsFixedSixteenK}{-0.3 (-3.4--2.9)}
+\newcommand{\PairedThrCdcSixteenKVsFixedSixteenKHalf}{3.2}
+\newcommand{\PairedThrCdcSixteenKVsFixedSixteenKM}{-0.3}
+\newcommand{\PairedThrCdcSixtyFourKVsFixedSixtyFourK}{-76.1 (-88.5---63.6)}
+\newcommand{\PairedThrCdcSixtyFourKVsFixedSixtyFourKHalf}{12.4}
+\newcommand{\PairedThrCdcSixtyFourKVsFixedSixtyFourKM}{-76.1}
+\newcommand{\PairedThrCdcmEightKVsFixedEightK}{-0.7 (-3.0--1.5)}
+\newcommand{\PairedThrCdcmEightKVsFixedEightKHalf}{2.2}
+\newcommand{\PairedThrCdcmEightKVsFixedEightKM}{-0.7}
+\newcommand{\QuietPct}{90}
+\newcommand{\QuietTrials}{151}
+\newcommand{\RangeAmpCdcEightK}{1.24 (1.23--1.25)}
+\newcommand{\RangeAmpCdcEightKBin}{1.24 (1.23--1.25)}
+\newcommand{\RangeAmpCdcEightKBinHalf}{0.01}
+\newcommand{\RangeAmpCdcEightKBinM}{1.24}
+\newcommand{\RangeAmpCdcEightKHalf}{0.01}
+\newcommand{\RangeAmpCdcEightKM}{1.24}
+\newcommand{\RangeAmpCdcFourK}{1.12 (1.11--1.13)}
+\newcommand{\RangeAmpCdcFourKHalf}{0.01}
+\newcommand{\RangeAmpCdcFourKM}{1.12}
+\newcommand{\RangeAmpCdcSixteenK}{1.47 (1.45--1.49)}
+\newcommand{\RangeAmpCdcSixteenKHalf}{0.02}
+\newcommand{\RangeAmpCdcSixteenKM}{1.47}
+\newcommand{\RangeAmpCdcSixtyFourK}{2.80 (2.71--2.90)}
+\newcommand{\RangeAmpCdcSixtyFourKHalf}{0.09}
+\newcommand{\RangeAmpCdcSixtyFourKM}{2.80}
+\newcommand{\RangeAmpCdcmEightK}{1.19 (1.18--1.20)}
+\newcommand{\RangeAmpCdcmEightKHalf}{0.01}
+\newcommand{\RangeAmpCdcmEightKM}{1.19}
+\newcommand{\RangeAmpFastcdcEightK}{1.14 (1.13--1.14)}
+\newcommand{\RangeAmpFastcdcEightKHalf}{0.00}
+\newcommand{\RangeAmpFastcdcEightKM}{1.14}
+\newcommand{\RangeAmpFixedEightK}{1.12 (1.12--1.12)}
+\newcommand{\RangeAmpFixedEightKHalf}{0.00}
+\newcommand{\RangeAmpFixedEightKM}{1.12}
+\newcommand{\RangeAmpFixedFourK}{1.06 (1.06--1.06)}
+\newcommand{\RangeAmpFixedFourKHalf}{0.00}
+\newcommand{\RangeAmpFixedFourKM}{1.06}
+\newcommand{\RangeAmpFixedSixteenK}{1.25 (1.25--1.25)}
+\newcommand{\RangeAmpFixedSixteenKHalf}{0.00}
+\newcommand{\RangeAmpFixedSixteenKM}{1.25}
+\newcommand{\RangeAmpFixedSixtyFourK}{1.98 (1.98--1.99)}
+\newcommand{\RangeAmpFixedSixtyFourKHalf}{0.00}
+\newcommand{\RangeAmpFixedSixtyFourKM}{1.98}
+\newcommand{\RangeAmpNone}{1.00 (1.00--1.00)}
+\newcommand{\RangeAmpNoneHalf}{0.00}
+\newcommand{\RangeAmpNoneM}{1.00}
+\newcommand{\RangeAmpRabinEightK}{1.19 (1.18--1.20)}
+\newcommand{\RangeAmpRabinEightKHalf}{0.01}
+\newcommand{\RangeAmpRabinEightKM}{1.19}
+\newcommand{\RangeAmpWhole}{11.80 (11.72--11.89)}
+\newcommand{\RangeAmpWholeHalf}{0.08}
+\newcommand{\RangeAmpWholeM}{11.80}
+\newcommand{\RangePFiveZeroNoverifyCdcEightK}{1768 (1594--1943)}
+\newcommand{\RangePFiveZeroNoverifyCdcEightKBin}{1866 (1666--2065)}
+\newcommand{\RangePFiveZeroNoverifyCdcEightKBinHalf}{200}
+\newcommand{\RangePFiveZeroNoverifyCdcEightKBinM}{1866}
+\newcommand{\RangePFiveZeroNoverifyCdcEightKHalf}{175}
+\newcommand{\RangePFiveZeroNoverifyCdcEightKM}{1768}
+\newcommand{\RangePFiveZeroNoverifyCdcFourK}{3337 (3027--3646)}
+\newcommand{\RangePFiveZeroNoverifyCdcFourKHalf}{310}
+\newcommand{\RangePFiveZeroNoverifyCdcFourKM}{3337}
+\newcommand{\RangePFiveZeroNoverifyCdcSixteenK}{1174 (991--1357)}
+\newcommand{\RangePFiveZeroNoverifyCdcSixteenKHalf}{183}
+\newcommand{\RangePFiveZeroNoverifyCdcSixteenKM}{1174}
+\newcommand{\RangePFiveZeroNoverifyCdcSixtyFourK}{613 (575--651)}
+\newcommand{\RangePFiveZeroNoverifyCdcSixtyFourKHalf}{38}
+\newcommand{\RangePFiveZeroNoverifyCdcSixtyFourKM}{613}
+\newcommand{\RangePFiveZeroNoverifyCdcmEightK}{2245 (2057--2433)}
+\newcommand{\RangePFiveZeroNoverifyCdcmEightKHalf}{188}
+\newcommand{\RangePFiveZeroNoverifyCdcmEightKM}{2245}
+\newcommand{\RangePFiveZeroNoverifyFastcdcEightK}{2114 (1936--2292)}
+\newcommand{\RangePFiveZeroNoverifyFastcdcEightKHalf}{178}
+\newcommand{\RangePFiveZeroNoverifyFastcdcEightKM}{2114}
+\newcommand{\RangePFiveZeroNoverifyFixedEightK}{2748 (1599--3897)}
+\newcommand{\RangePFiveZeroNoverifyFixedEightKHalf}{1149}
+\newcommand{\RangePFiveZeroNoverifyFixedEightKM}{2748}
+\newcommand{\RangePFiveZeroNoverifyFixedFourK}{4775 (2629--6921)}
+\newcommand{\RangePFiveZeroNoverifyFixedFourKHalf}{2146}
+\newcommand{\RangePFiveZeroNoverifyFixedFourKM}{4775}
+\newcommand{\RangePFiveZeroNoverifyFixedSixteenK}{1306 (1193--1420)}
+\newcommand{\RangePFiveZeroNoverifyFixedSixteenKHalf}{114}
+\newcommand{\RangePFiveZeroNoverifyFixedSixteenKM}{1306}
+\newcommand{\RangePFiveZeroNoverifyFixedSixtyFourK}{652 (605--699)}
+\newcommand{\RangePFiveZeroNoverifyFixedSixtyFourKHalf}{47}
+\newcommand{\RangePFiveZeroNoverifyFixedSixtyFourKM}{652}
+\newcommand{\RangePFiveZeroNoverifyNone}{181 (169--193)}
+\newcommand{\RangePFiveZeroNoverifyNoneHalf}{12}
+\newcommand{\RangePFiveZeroNoverifyNoneM}{181}
+\newcommand{\RangePFiveZeroNoverifyRabinEightK}{2178 (2019--2337)}
+\newcommand{\RangePFiveZeroNoverifyRabinEightKHalf}{159}
+\newcommand{\RangePFiveZeroNoverifyRabinEightKM}{2178}
+\newcommand{\RangePFiveZeroNoverifyWhole}{500 (350--649)}
+\newcommand{\RangePFiveZeroNoverifyWholeHalf}{149}
+\newcommand{\RangePFiveZeroNoverifyWholeM}{500}
+\newcommand{\RangePFiveZeroVerifyCdcEightK}{1938 (1769--2108)}
+\newcommand{\RangePFiveZeroVerifyCdcEightKBin}{2002 (1815--2190)}
+\newcommand{\RangePFiveZeroVerifyCdcEightKBinHalf}{187}
+\newcommand{\RangePFiveZeroVerifyCdcEightKBinM}{2002}
+\newcommand{\RangePFiveZeroVerifyCdcEightKHalf}{170}
+\newcommand{\RangePFiveZeroVerifyCdcEightKM}{1938}
+\newcommand{\RangePFiveZeroVerifyCdcFourK}{3592 (3343--3842)}
+\newcommand{\RangePFiveZeroVerifyCdcFourKHalf}{250}
+\newcommand{\RangePFiveZeroVerifyCdcFourKM}{3592}
+\newcommand{\RangePFiveZeroVerifyCdcSixteenK}{1283 (1089--1477)}
+\newcommand{\RangePFiveZeroVerifyCdcSixteenKHalf}{194}
+\newcommand{\RangePFiveZeroVerifyCdcSixteenKM}{1283}
+\newcommand{\RangePFiveZeroVerifyCdcSixtyFourK}{730 (707--753)}
+\newcommand{\RangePFiveZeroVerifyCdcSixtyFourKHalf}{23}
+\newcommand{\RangePFiveZeroVerifyCdcSixtyFourKM}{730}
+\newcommand{\RangePFiveZeroVerifyCdcmEightK}{2563 (2284--2842)}
+\newcommand{\RangePFiveZeroVerifyCdcmEightKHalf}{279}
+\newcommand{\RangePFiveZeroVerifyCdcmEightKM}{2563}
+\newcommand{\RangePFiveZeroVerifyFastcdcEightK}{2312 (2145--2478)}
+\newcommand{\RangePFiveZeroVerifyFastcdcEightKHalf}{166}
+\newcommand{\RangePFiveZeroVerifyFastcdcEightKM}{2312}
+\newcommand{\RangePFiveZeroVerifyFixedEightK}{2690 (1829--3550)}
+\newcommand{\RangePFiveZeroVerifyFixedEightKHalf}{860}
+\newcommand{\RangePFiveZeroVerifyFixedEightKM}{2690}
+\newcommand{\RangePFiveZeroVerifyFixedFourK}{4313 (3945--4681)}
+\newcommand{\RangePFiveZeroVerifyFixedFourKHalf}{368}
+\newcommand{\RangePFiveZeroVerifyFixedFourKM}{4313}
+\newcommand{\RangePFiveZeroVerifyFixedSixteenK}{1448 (1303--1592)}
+\newcommand{\RangePFiveZeroVerifyFixedSixteenKHalf}{145}
+\newcommand{\RangePFiveZeroVerifyFixedSixteenKM}{1448}
+\newcommand{\RangePFiveZeroVerifyFixedSixtyFourK}{810 (686--933)}
+\newcommand{\RangePFiveZeroVerifyFixedSixtyFourKHalf}{123}
+\newcommand{\RangePFiveZeroVerifyFixedSixtyFourKM}{810}
+\newcommand{\RangePFiveZeroVerifyRabinEightK}{2375 (2211--2538)}
+\newcommand{\RangePFiveZeroVerifyRabinEightKHalf}{164}
+\newcommand{\RangePFiveZeroVerifyRabinEightKM}{2375}
+\newcommand{\RangePFiveZeroVerifyWhole}{1075 (603--1547)}
+\newcommand{\RangePFiveZeroVerifyWholeHalf}{472}
+\newcommand{\RangePFiveZeroVerifyWholeM}{1075}
+\newcommand{\RatioAllocCdcEightK}{2.31 (2.08--2.53)}
+\newcommand{\RatioAllocCdcEightKBin}{2.33 (2.10--2.55)}
+\newcommand{\RatioAllocCdcEightKBinHalf}{0.22}
+\newcommand{\RatioAllocCdcEightKBinM}{2.33}
+\newcommand{\RatioAllocCdcEightKHalf}{0.22}
+\newcommand{\RatioAllocCdcEightKM}{2.31}
+\newcommand{\RatioAllocCdcFourK}{2.04 (1.84--2.24)}
+\newcommand{\RatioAllocCdcFourKHalf}{0.20}
+\newcommand{\RatioAllocCdcFourKM}{2.04}
+\newcommand{\RatioAllocCdcSixteenK}{2.32 (2.11--2.53)}
+\newcommand{\RatioAllocCdcSixteenKHalf}{0.21}
+\newcommand{\RatioAllocCdcSixteenKM}{2.32}
+\newcommand{\RatioAllocCdcSixtyFourK}{1.94 (1.77--2.10)}
+\newcommand{\RatioAllocCdcSixtyFourKHalf}{0.17}
+\newcommand{\RatioAllocCdcSixtyFourKM}{1.94}
+\newcommand{\RatioAllocCdcmEightK}{2.25 (2.03--2.46)}
+\newcommand{\RatioAllocCdcmEightKHalf}{0.22}
+\newcommand{\RatioAllocCdcmEightKM}{2.25}
+\newcommand{\RatioAllocDbCdcEightK}{2.28 (2.06--2.50)}
+\newcommand{\RatioAllocDbCdcEightKBin}{2.30 (2.08--2.52)}
+\newcommand{\RatioAllocDbCdcEightKBinHalf}{0.22}
+\newcommand{\RatioAllocDbCdcEightKBinM}{2.30}
+\newcommand{\RatioAllocDbCdcEightKHalf}{0.22}
+\newcommand{\RatioAllocDbCdcEightKM}{2.28}
+\newcommand{\RatioAllocDbCdcFourK}{2.00 (1.81--2.20)}
+\newcommand{\RatioAllocDbCdcFourKHalf}{0.19}
+\newcommand{\RatioAllocDbCdcFourKM}{2.00}
+\newcommand{\RatioAllocDbCdcSixteenK}{2.30 (2.09--2.51)}
+\newcommand{\RatioAllocDbCdcSixteenKHalf}{0.21}
+\newcommand{\RatioAllocDbCdcSixteenKM}{2.30}
+\newcommand{\RatioAllocDbCdcSixtyFourK}{1.93 (1.76--2.10)}
+\newcommand{\RatioAllocDbCdcSixtyFourKHalf}{0.17}
+\newcommand{\RatioAllocDbCdcSixtyFourKM}{1.93}
+\newcommand{\RatioAllocDbCdcmEightK}{2.22 (2.00--2.43)}
+\newcommand{\RatioAllocDbCdcmEightKHalf}{0.22}
+\newcommand{\RatioAllocDbCdcmEightKM}{2.22}
+\newcommand{\RatioAllocDbFastcdcEightK}{2.05 (1.86--2.24)}
+\newcommand{\RatioAllocDbFastcdcEightKHalf}{0.19}
+\newcommand{\RatioAllocDbFastcdcEightKM}{2.05}
+\newcommand{\RatioAllocDbFixedEightK}{1.97 (1.78--2.15)}
+\newcommand{\RatioAllocDbFixedEightKHalf}{0.19}
+\newcommand{\RatioAllocDbFixedEightKM}{1.97}
+\newcommand{\RatioAllocDbFixedFourK}{1.94 (1.75--2.12)}
+\newcommand{\RatioAllocDbFixedFourKHalf}{0.19}
+\newcommand{\RatioAllocDbFixedFourKM}{1.94}
+\newcommand{\RatioAllocDbFixedSixteenK}{1.96 (1.77--2.14)}
+\newcommand{\RatioAllocDbFixedSixteenKHalf}{0.19}
+\newcommand{\RatioAllocDbFixedSixteenKM}{1.96}
+\newcommand{\RatioAllocDbFixedSixtyFourK}{1.81 (1.66--1.96)}
+\newcommand{\RatioAllocDbFixedSixtyFourKHalf}{0.15}
+\newcommand{\RatioAllocDbFixedSixtyFourKM}{1.81}
+\newcommand{\RatioAllocDbNone}{1.00 (1.00--1.00)}
+\newcommand{\RatioAllocDbNoneHalf}{0.00}
+\newcommand{\RatioAllocDbNoneM}{1.00}
+\newcommand{\RatioAllocDbRabinEightK}{2.22 (2.01--2.43)}
+\newcommand{\RatioAllocDbRabinEightKHalf}{0.21}
+\newcommand{\RatioAllocDbRabinEightKM}{2.22}
+\newcommand{\RatioAllocDbWhole}{1.15 (1.08--1.23)}
+\newcommand{\RatioAllocDbWholeHalf}{0.08}
+\newcommand{\RatioAllocDbWholeM}{1.15}
+\newcommand{\RatioAllocFastcdcEightK}{2.08 (1.88--2.27)}
+\newcommand{\RatioAllocFastcdcEightKHalf}{0.20}
+\newcommand{\RatioAllocFastcdcEightKM}{2.08}
+\newcommand{\RatioAllocFixedEightK}{2.00 (1.80--2.19)}
+\newcommand{\RatioAllocFixedEightKHalf}{0.19}
+\newcommand{\RatioAllocFixedEightKM}{2.00}
+\newcommand{\RatioAllocFixedFourK}{1.99 (1.80--2.18)}
+\newcommand{\RatioAllocFixedFourKHalf}{0.19}
+\newcommand{\RatioAllocFixedFourKM}{1.99}
+\newcommand{\RatioAllocFixedSixteenK}{1.98 (1.79--2.16)}
+\newcommand{\RatioAllocFixedSixteenKHalf}{0.19}
+\newcommand{\RatioAllocFixedSixteenKM}{1.98}
+\newcommand{\RatioAllocFixedSixtyFourK}{1.82 (1.66--1.97)}
+\newcommand{\RatioAllocFixedSixtyFourKHalf}{0.15}
+\newcommand{\RatioAllocFixedSixtyFourKM}{1.82}
+\newcommand{\RatioAllocNone}{1.00 (1.00--1.00)}
+\newcommand{\RatioAllocNoneHalf}{0.00}
+\newcommand{\RatioAllocNoneM}{1.00}
+\newcommand{\RatioAllocRabinEightK}{2.25 (2.04--2.47)}
+\newcommand{\RatioAllocRabinEightKHalf}{0.21}
+\newcommand{\RatioAllocRabinEightKM}{2.25}
+\newcommand{\RatioAllocWhole}{1.16 (1.08--1.23)}
+\newcommand{\RatioAllocWholeHalf}{0.08}
+\newcommand{\RatioAllocWholeM}{1.16}
+\newcommand{\RatioCdcEightK}{2.74 (2.48--3.00)}
+\newcommand{\RatioCdcEightKBin}{2.77 (2.50--3.03)}
+\newcommand{\RatioCdcEightKBinHalf}{0.27}
+\newcommand{\RatioCdcEightKBinM}{2.77}
+\newcommand{\RatioCdcEightKHalf}{0.26}
+\newcommand{\RatioCdcEightKM}{2.74}
+\newcommand{\RatioCdcFourK}{2.81 (2.54--3.09)}
+\newcommand{\RatioCdcFourKHalf}{0.27}
+\newcommand{\RatioCdcFourKM}{2.81}
+\newcommand{\RatioCdcSixteenK}{2.55 (2.33--2.78)}
+\newcommand{\RatioCdcSixteenKHalf}{0.22}
+\newcommand{\RatioCdcSixteenKM}{2.55}
+\newcommand{\RatioCdcSixtyFourK}{2.00 (1.82--2.17)}
+\newcommand{\RatioCdcSixtyFourKHalf}{0.17}
+\newcommand{\RatioCdcSixtyFourKM}{2.00}
+\newcommand{\RatioCdcmEightK}{2.78 (2.50--3.05)}
+\newcommand{\RatioCdcmEightKHalf}{0.27}
+\newcommand{\RatioCdcmEightKM}{2.78}
+\newcommand{\RatioFastcdcEightK}{2.76 (2.50--3.02)}
+\newcommand{\RatioFastcdcEightKHalf}{0.26}
+\newcommand{\RatioFastcdcEightKM}{2.76}
+\newcommand{\RatioFixedEightK}{2.02 (1.82--2.21)}
+\newcommand{\RatioFixedEightKHalf}{0.20}
+\newcommand{\RatioFixedEightKM}{2.02}
+\newcommand{\RatioFixedFourK}{2.01 (1.82--2.20)}
+\newcommand{\RatioFixedFourKHalf}{0.19}
+\newcommand{\RatioFixedFourKM}{2.01}
+\newcommand{\RatioFixedSixteenK}{1.99 (1.80--2.19)}
+\newcommand{\RatioFixedSixteenKHalf}{0.19}
+\newcommand{\RatioFixedSixteenKM}{1.99}
+\newcommand{\RatioFixedSixtyFourK}{1.84 (1.68--1.99)}
+\newcommand{\RatioFixedSixtyFourKHalf}{0.15}
+\newcommand{\RatioFixedSixtyFourKM}{1.84}
+\newcommand{\RatioNone}{1.00 (1.00--1.00)}
+\newcommand{\RatioNoneHalf}{0.00}
+\newcommand{\RatioNoneM}{1.00}
+\newcommand{\RatioRabinEightK}{2.78 (2.53--3.04)}
+\newcommand{\RatioRabinEightKHalf}{0.26}
+\newcommand{\RatioRabinEightKM}{2.78}
+\newcommand{\RatioTotalCdcEightK}{2.73 (2.47--2.99)}
+\newcommand{\RatioTotalCdcEightKBin}{2.75 (2.49--3.02)}
+\newcommand{\RatioTotalCdcEightKBinHalf}{0.27}
+\newcommand{\RatioTotalCdcEightKBinM}{2.75}
+\newcommand{\RatioTotalCdcEightKHalf}{0.26}
+\newcommand{\RatioTotalCdcEightKM}{2.73}
+\newcommand{\RatioTotalCdcFourK}{2.79 (2.51--3.06)}
+\newcommand{\RatioTotalCdcFourKHalf}{0.27}
+\newcommand{\RatioTotalCdcFourKM}{2.79}
+\newcommand{\RatioTotalCdcSixteenK}{2.55 (2.32--2.77)}
+\newcommand{\RatioTotalCdcSixteenKHalf}{0.22}
+\newcommand{\RatioTotalCdcSixteenKM}{2.55}
+\newcommand{\RatioTotalCdcSixtyFourK}{2.00 (1.82--2.17)}
+\newcommand{\RatioTotalCdcSixtyFourKHalf}{0.17}
+\newcommand{\RatioTotalCdcSixtyFourKM}{2.00}
+\newcommand{\RatioTotalCdcmEightK}{2.76 (2.49--3.03)}
+\newcommand{\RatioTotalCdcmEightKHalf}{0.27}
+\newcommand{\RatioTotalCdcmEightKM}{2.76}
+\newcommand{\RatioTotalFastcdcEightK}{2.74 (2.48--3.00)}
+\newcommand{\RatioTotalFastcdcEightKHalf}{0.26}
+\newcommand{\RatioTotalFastcdcEightKM}{2.74}
+\newcommand{\RatioTotalFixedEightK}{2.01 (1.81--2.20)}
+\newcommand{\RatioTotalFixedEightKHalf}{0.19}
+\newcommand{\RatioTotalFixedEightKM}{2.01}
+\newcommand{\RatioTotalFixedFourK}{1.99 (1.79--2.18)}
+\newcommand{\RatioTotalFixedFourKHalf}{0.19}
+\newcommand{\RatioTotalFixedFourKM}{1.99}
+\newcommand{\RatioTotalFixedSixteenK}{1.99 (1.80--2.18)}
+\newcommand{\RatioTotalFixedSixteenKHalf}{0.19}
+\newcommand{\RatioTotalFixedSixteenKM}{1.99}
+\newcommand{\RatioTotalFixedSixtyFourK}{1.83 (1.68--1.99)}
+\newcommand{\RatioTotalFixedSixtyFourKHalf}{0.15}
+\newcommand{\RatioTotalFixedSixtyFourKM}{1.83}
+\newcommand{\RatioTotalNone}{1.00 (1.00--1.00)}
+\newcommand{\RatioTotalNoneHalf}{0.00}
+\newcommand{\RatioTotalNoneM}{1.00}
+\newcommand{\RatioTotalRabinEightK}{2.77 (2.51--3.02)}
+\newcommand{\RatioTotalRabinEightKHalf}{0.26}
+\newcommand{\RatioTotalRabinEightKM}{2.77}
+\newcommand{\RatioTotalWhole}{1.17 (1.09--1.24)}
+\newcommand{\RatioTotalWholeHalf}{0.08}
+\newcommand{\RatioTotalWholeM}{1.17}
+\newcommand{\RatioWhole}{1.17 (1.09--1.24)}
+\newcommand{\RatioWholeHalf}{0.08}
+\newcommand{\RatioWholeM}{1.17}
+\newcommand{\RealBootFileCdcmEightK}{2.91 (2.05--5.04)}
+\newcommand{\RealBootFileCdcmEightKHalf}{1.50}
+\newcommand{\RealBootFileCdcmEightKM}{2.91}
+\newcommand{\RealBootFileFastcdcEightK}{2.92 (2.05--5.06)}
+\newcommand{\RealBootFileFastcdcEightKHalf}{1.50}
+\newcommand{\RealBootFileFastcdcEightKM}{2.92}
+\newcommand{\RealBootFileFixedEightK}{2.61 (1.91--4.23)}
+\newcommand{\RealBootFileFixedEightKHalf}{1.16}
+\newcommand{\RealBootFileFixedEightKM}{2.61}
+\newcommand{\RealBootFileGroups}{108}
+\newcommand{\RealBootFilePairedCdcmEightKVsFixedEightK}{0.30 (0.08--0.97)}
+\newcommand{\RealBootFilePairedCdcmEightKVsFixedEightKHalf}{0.44}
+\newcommand{\RealBootFilePairedCdcmEightKVsFixedEightKM}{0.30}
+\newcommand{\RealBootFileRabinEightK}{2.92 (2.06--5.07)}
+\newcommand{\RealBootFileRabinEightKHalf}{1.50}
+\newcommand{\RealBootFileRabinEightKM}{2.92}
+\newcommand{\RealBootFileShareCdcmBetter}{100}
+\newcommand{\RealBootFileWhole}{2.02 (1.54--2.97)}
+\newcommand{\RealBootFileWholeHalf}{0.71}
+\newcommand{\RealBootFileWholeM}{2.02}
+\newcommand{\RealBootLayerCdcmEightK}{2.91 (2.09--4.87)}
+\newcommand{\RealBootLayerCdcmEightKHalf}{1.39}
+\newcommand{\RealBootLayerCdcmEightKM}{2.91}
+\newcommand{\RealBootLayerFastcdcEightK}{2.92 (2.09--4.88)}
+\newcommand{\RealBootLayerFastcdcEightKHalf}{1.40}
+\newcommand{\RealBootLayerFastcdcEightKM}{2.92}
+\newcommand{\RealBootLayerFixedEightK}{2.61 (1.94--3.92)}
+\newcommand{\RealBootLayerFixedEightKHalf}{0.99}
+\newcommand{\RealBootLayerFixedEightKM}{2.61}
+\newcommand{\RealBootLayerGroups}{6}
+\newcommand{\RealBootLayerPairedCdcmEightKVsFixedEightK}{0.30 (0.07--1.12)}
+\newcommand{\RealBootLayerPairedCdcmEightKVsFixedEightKHalf}{0.53}
+\newcommand{\RealBootLayerPairedCdcmEightKVsFixedEightKM}{0.30}
+\newcommand{\RealBootLayerRabinEightK}{2.92 (2.10--4.84)}
+\newcommand{\RealBootLayerRabinEightKHalf}{1.37}
+\newcommand{\RealBootLayerRabinEightKM}{2.92}
+\newcommand{\RealBootLayerShareCdcmBetter}{100}
+\newcommand{\RealBootLayerWhole}{2.02 (1.39--3.35)}
+\newcommand{\RealBootLayerWholeHalf}{0.98}
+\newcommand{\RealBootLayerWholeM}{2.02}
+\newcommand{\RealCdcEightKAlloc}{2.62}
+\newcommand{\RealCdcEightKData}{2.90}
+\newcommand{\RealCdcEightKMeanChunk}{14.9}
+\newcommand{\RealCdcEightKNet}{2.88}
+\newcommand{\RealCdcEightKNetBin}{2.89}
+\newcommand{\RealCdcFourKAlloc}{2.45}
+\newcommand{\RealCdcFourKData}{2.96}
+\newcommand{\RealCdcFourKMeanChunk}{7.9}
+\newcommand{\RealCdcFourKNet}{2.92}
+\newcommand{\RealCdcFourKNetBin}{2.94}
+\newcommand{\RealCdcSixteenKAlloc}{2.69}
+\newcommand{\RealCdcSixteenKData}{2.85}
+\newcommand{\RealCdcSixteenKMeanChunk}{29.0}
+\newcommand{\RealCdcSixteenKNet}{2.84}
+\newcommand{\RealCdcSixteenKNetBin}{2.85}
+\newcommand{\RealCdcSixtyFourKAlloc}{2.69}
+\newcommand{\RealCdcSixtyFourKData}{2.73}
+\newcommand{\RealCdcSixtyFourKMeanChunk}{110.6}
+\newcommand{\RealCdcSixtyFourKNet}{2.73}
+\newcommand{\RealCdcSixtyFourKNetBin}{2.73}
+\newcommand{\RealCdcmEightKAlloc}{2.57}
+\newcommand{\RealCdcmEightKData}{2.91}
+\newcommand{\RealCdcmEightKMeanChunk}{12.9}
+\newcommand{\RealCdcmEightKNet}{2.89}
+\newcommand{\RealCdcmEightKNetBin}{2.90}
+\newcommand{\RealCdcmFiveKAlloc}{2.45}
+\newcommand{\RealCdcmFiveKData}{2.96}
+\newcommand{\RealCdcmFiveKMeanChunk}{8.4}
+\newcommand{\RealCdcmFiveKNet}{2.92}
+\newcommand{\RealCdcmFiveKNetBin}{2.94}
+\newcommand{\RealCdcmFourKAlloc}{2.37}
+\newcommand{\RealCdcmFourKData}{2.99}
+\newcommand{\RealCdcmFourKMeanChunk}{6.8}
+\newcommand{\RealCdcmFourKNet}{2.94}
+\newcommand{\RealCdcmFourKNetBin}{2.96}
+\newcommand{\RealCdcmOneTwoKAlloc}{2.64}
+\newcommand{\RealCdcmOneTwoKData}{2.89}
+\newcommand{\RealCdcmOneTwoKMeanChunk}{19.0}
+\newcommand{\RealCdcmOneTwoKNet}{2.87}
+\newcommand{\RealCdcmOneTwoKNetBin}{2.88}
+\newcommand{\RealCdcmOneZeroKAlloc}{2.61}
+\newcommand{\RealCdcmOneZeroKData}{2.90}
+\newcommand{\RealCdcmOneZeroKMeanChunk}{15.8}
+\newcommand{\RealCdcmOneZeroKNet}{2.88}
+\newcommand{\RealCdcmOneZeroKNetBin}{2.89}
+\newcommand{\RealCdcmSixKAlloc}{2.51}
+\newcommand{\RealCdcmSixKData}{2.94}
+\newcommand{\RealCdcmSixKMeanChunk}{9.8}
+\newcommand{\RealCdcmSixKNet}{2.91}
+\newcommand{\RealCdcmSixKNetBin}{2.93}
+\newcommand{\RealCdcmSixteenKAlloc}{2.67}
+\newcommand{\RealCdcmSixteenKData}{2.86}
+\newcommand{\RealCdcmSixteenKMeanChunk}{25.1}
+\newcommand{\RealCdcmSixteenKNet}{2.85}
+\newcommand{\RealCdcmSixteenKNetBin}{2.86}
+\newcommand{\RealCdcmSixtyFourKAlloc}{2.70}
+\newcommand{\RealCdcmSixtyFourKData}{2.75}
+\newcommand{\RealCdcmSixtyFourKMeanChunk}{97.8}
+\newcommand{\RealCdcmSixtyFourKNet}{2.75}
+\newcommand{\RealCdcmSixtyFourKNetBin}{2.75}
+\newcommand{\RealCdcmThreeKAlloc}{2.24}
+\newcommand{\RealCdcmThreeKData}{3.03}
+\newcommand{\RealCdcmThreeKMeanChunk}{5.2}
+\newcommand{\RealCdcmThreeKNet}{2.96}
+\newcommand{\RealCdcmThreeKNetBin}{3.00}
+\newcommand{\RealFastcdcEightKAlloc}{2.33}
+\newcommand{\RealFastcdcEightKData}{2.92}
+\newcommand{\RealFastcdcEightKMeanChunk}{10.0}
+\newcommand{\RealFastcdcEightKNet}{2.89}
+\newcommand{\RealFastcdcEightKNetBin}{2.90}
+\newcommand{\RealFastcdcFiveKAlloc}{2.24}
+\newcommand{\RealFastcdcFiveKData}{3.00}
+\newcommand{\RealFastcdcFiveKMeanChunk}{6.3}
+\newcommand{\RealFastcdcFiveKNet}{2.95}
+\newcommand{\RealFastcdcFiveKNetBin}{2.98}
+\newcommand{\RealFastcdcFourKAlloc}{2.01}
+\newcommand{\RealFastcdcFourKData}{3.05}
+\newcommand{\RealFastcdcFourKMeanChunk}{5.2}
+\newcommand{\RealFastcdcFourKNet}{2.98}
+\newcommand{\RealFastcdcFourKNetBin}{3.02}
+\newcommand{\RealFastcdcOneTwoKAlloc}{2.50}
+\newcommand{\RealFastcdcOneTwoKData}{2.89}
+\newcommand{\RealFastcdcOneTwoKMeanChunk}{15.2}
+\newcommand{\RealFastcdcOneTwoKNet}{2.87}
+\newcommand{\RealFastcdcOneTwoKNetBin}{2.88}
+\newcommand{\RealFastcdcOneZeroKAlloc}{2.53}
+\newcommand{\RealFastcdcOneZeroKData}{2.90}
+\newcommand{\RealFastcdcOneZeroKMeanChunk}{12.8}
+\newcommand{\RealFastcdcOneZeroKNet}{2.88}
+\newcommand{\RealFastcdcOneZeroKNetBin}{2.89}
+\newcommand{\RealFastcdcSixKAlloc}{2.37}
+\newcommand{\RealFastcdcSixKData}{2.96}
+\newcommand{\RealFastcdcSixKMeanChunk}{7.2}
+\newcommand{\RealFastcdcSixKNet}{2.92}
+\newcommand{\RealFastcdcSixKNetBin}{2.94}
+\newcommand{\RealFastcdcSixteenKAlloc}{2.59}
+\newcommand{\RealFastcdcSixteenKData}{2.87}
+\newcommand{\RealFastcdcSixteenKMeanChunk}{20.4}
+\newcommand{\RealFastcdcSixteenKNet}{2.85}
+\newcommand{\RealFastcdcSixteenKNetBin}{2.86}
+\newcommand{\RealFastcdcSixtyFourKAlloc}{2.70}
+\newcommand{\RealFastcdcSixtyFourKData}{2.77}
+\newcommand{\RealFastcdcSixtyFourKMeanChunk}{85.4}
+\newcommand{\RealFastcdcSixtyFourKNet}{2.77}
+\newcommand{\RealFastcdcSixtyFourKNetBin}{2.77}
+\newcommand{\RealFastcdcThreeKAlloc}{2.26}
+\newcommand{\RealFastcdcThreeKData}{3.13}
+\newcommand{\RealFastcdcThreeKMeanChunk}{3.8}
+\newcommand{\RealFastcdcThreeKNet}{3.04}
+\newcommand{\RealFastcdcThreeKNetBin}{3.08}
+\newcommand{\RealFiles}{108}
+\newcommand{\RealFixedEightKAlloc}{2.58}
+\newcommand{\RealFixedEightKData}{2.61}
+\newcommand{\RealFixedEightKMeanChunk}{8.0}
+\newcommand{\RealFixedEightKNet}{2.58}
+\newcommand{\RealFixedEightKNetBin}{2.60}
+\newcommand{\RealFixedFourKAlloc}{2.56}
+\newcommand{\RealFixedFourKData}{2.62}
+\newcommand{\RealFixedFourKMeanChunk}{4.0}
+\newcommand{\RealFixedFourKNet}{2.56}
+\newcommand{\RealFixedFourKNetBin}{2.60}
+\newcommand{\RealFixedSixteenKAlloc}{2.59}
+\newcommand{\RealFixedSixteenKData}{2.61}
+\newcommand{\RealFixedSixteenKMeanChunk}{16.0}
+\newcommand{\RealFixedSixteenKNet}{2.59}
+\newcommand{\RealFixedSixteenKNetBin}{2.60}
+\newcommand{\RealFixedSixtyFourKAlloc}{2.58}
+\newcommand{\RealFixedSixtyFourKData}{2.58}
+\newcommand{\RealFixedSixtyFourKMeanChunk}{63.8}
+\newcommand{\RealFixedSixtyFourKNet}{2.58}
+\newcommand{\RealFixedSixtyFourKNetBin}{2.58}
+\newcommand{\RealLogicalMib}{1239.2}
+\newcommand{\RealMatchedCenextCdcmAllocDiff}{$-$0.10}
+\newcommand{\RealMatchedCenextCdcmBracketHi}{8.4}
+\newcommand{\RealMatchedCenextCdcmBracketLo}{6.4}
+\newcommand{\RealMatchedCenextCdcmDiff}{$+$0.12}
+\newcommand{\RealMatchedCenextCdcmFixed}{1.00}
+\newcommand{\RealMatchedCenextCdcmGroups}{14}
+\newcommand{\RealMatchedCenextCdcmHi}{$+$0.21}
+\newcommand{\RealMatchedCenextCdcmLo}{$+$0.00}
+\newcommand{\RealMatchedCenextCdcmMatched}{1.12}
+\newcommand{\RealMatchedCenextCdcmNetDiff}{$+$0.11}
+\newcommand{\RealMatchedCenextCdcmPackDiff}{$+$0.11}
+\newcommand{\RealMatchedCenextFastcdcAllocDiff}{$-$0.17}
+\newcommand{\RealMatchedCenextFastcdcBracketHi}{8.1}
+\newcommand{\RealMatchedCenextFastcdcBracketLo}{6.1}
+\newcommand{\RealMatchedCenextFastcdcDiff}{$+$0.10}
+\newcommand{\RealMatchedCenextFastcdcFixed}{1.00}
+\newcommand{\RealMatchedCenextFastcdcGroups}{14}
+\newcommand{\RealMatchedCenextFastcdcHi}{$+$0.20}
+\newcommand{\RealMatchedCenextFastcdcLo}{$+$0.00}
+\newcommand{\RealMatchedCenextFastcdcMatched}{1.10}
+\newcommand{\RealMatchedCenextFastcdcNetDiff}{$+$0.09}
+\newcommand{\RealMatchedCenextFastcdcPackDiff}{$+$0.09}
+\newcommand{\RealMatchedCenextRabinAllocDiff}{$-$0.10}
+\newcommand{\RealMatchedCenextRabinBracketHi}{8.7}
+\newcommand{\RealMatchedCenextRabinBracketLo}{6.5}
+\newcommand{\RealMatchedCenextRabinDiff}{$+$0.11}
+\newcommand{\RealMatchedCenextRabinFixed}{1.00}
+\newcommand{\RealMatchedCenextRabinGroups}{14}
+\newcommand{\RealMatchedCenextRabinHi}{$+$0.20}
+\newcommand{\RealMatchedCenextRabinLo}{$+$0.00}
+\newcommand{\RealMatchedCenextRabinMatched}{1.12}
+\newcommand{\RealMatchedCenextRabinNetDiff}{$+$0.11}
+\newcommand{\RealMatchedCenextRabinPackDiff}{$+$0.11}
+\newcommand{\RealMatchedCenzipCdcmAllocDiff}{$-$0.19}
+\newcommand{\RealMatchedCenzipCdcmBracketHi}{8.1}
+\newcommand{\RealMatchedCenzipCdcmBracketLo}{6.1}
+\newcommand{\RealMatchedCenzipCdcmDiff}{$+$0.00}
+\newcommand{\RealMatchedCenzipCdcmFixed}{1.00}
+\newcommand{\RealMatchedCenzipCdcmMatched}{1.00}
+\newcommand{\RealMatchedCenzipCdcmNetDiff}{$-$0.00}
+\newcommand{\RealMatchedCenzipCdcmPackDiff}{$-$0.00}
+\newcommand{\RealMatchedCenzipFastcdcAllocDiff}{$-$0.24}
+\newcommand{\RealMatchedCenzipFastcdcBracketHi}{8.0}
+\newcommand{\RealMatchedCenzipFastcdcBracketLo}{6.0}
+\newcommand{\RealMatchedCenzipFastcdcDiff}{$+$0.00}
+\newcommand{\RealMatchedCenzipFastcdcFixed}{1.00}
+\newcommand{\RealMatchedCenzipFastcdcMatched}{1.00}
+\newcommand{\RealMatchedCenzipFastcdcNetDiff}{$-$0.00}
+\newcommand{\RealMatchedCenzipFastcdcPackDiff}{$-$0.00}
+\newcommand{\RealMatchedCenzipRabinAllocDiff}{$-$0.19}
+\newcommand{\RealMatchedCenzipRabinBracketHi}{8.0}
+\newcommand{\RealMatchedCenzipRabinBracketLo}{6.0}
+\newcommand{\RealMatchedCenzipRabinDiff}{$+$0.00}
+\newcommand{\RealMatchedCenzipRabinFixed}{1.00}
+\newcommand{\RealMatchedCenzipRabinMatched}{1.00}
+\newcommand{\RealMatchedCenzipRabinNetDiff}{$-$0.00}
+\newcommand{\RealMatchedCenzipRabinPackDiff}{$-$0.00}
+\newcommand{\RealMatchedDemCdcmAllocDiff}{$+$0.75}
+\newcommand{\RealMatchedDemCdcmBracketHi}{8.0}
+\newcommand{\RealMatchedDemCdcmBracketLo}{6.0}
+\newcommand{\RealMatchedDemCdcmDiff}{$+$1.21}
+\newcommand{\RealMatchedDemCdcmFixed}{1.09}
+\newcommand{\RealMatchedDemCdcmMatched}{2.30}
+\newcommand{\RealMatchedDemCdcmNetDiff}{$+$1.17}
+\newcommand{\RealMatchedDemCdcmPackDiff}{$+$1.17}
+\newcommand{\RealMatchedDemFastcdcAllocDiff}{$+$0.62}
+\newcommand{\RealMatchedDemFastcdcBracketHi}{12.0}
+\newcommand{\RealMatchedDemFastcdcBracketLo}{8.0}
+\newcommand{\RealMatchedDemFastcdcDiff}{$+$1.20}
+\newcommand{\RealMatchedDemFastcdcFixed}{1.09}
+\newcommand{\RealMatchedDemFastcdcMatched}{2.29}
+\newcommand{\RealMatchedDemFastcdcNetDiff}{$+$1.16}
+\newcommand{\RealMatchedDemFastcdcPackDiff}{$+$1.16}
+\newcommand{\RealMatchedLpcCdcmAllocDiff}{$-$0.19}
+\newcommand{\RealMatchedLpcCdcmBracketHi}{8.0}
+\newcommand{\RealMatchedLpcCdcmBracketLo}{6.0}
+\newcommand{\RealMatchedLpcCdcmDiff}{$+$0.00}
+\newcommand{\RealMatchedLpcCdcmFixed}{1.00}
+\newcommand{\RealMatchedLpcCdcmMatched}{1.00}
+\newcommand{\RealMatchedLpcCdcmNetDiff}{$-$0.00}
+\newcommand{\RealMatchedLpcCdcmPackDiff}{$-$0.00}
+\newcommand{\RealMatchedLpcFastcdcAllocDiff}{$-$0.24}
+\newcommand{\RealMatchedLpcFastcdcBracketHi}{12.0}
+\newcommand{\RealMatchedLpcFastcdcBracketLo}{8.0}
+\newcommand{\RealMatchedLpcFastcdcDiff}{$+$0.00}
+\newcommand{\RealMatchedLpcFastcdcFixed}{1.00}
+\newcommand{\RealMatchedLpcFastcdcMatched}{1.00}
+\newcommand{\RealMatchedLpcFastcdcNetDiff}{$-$0.00}
+\newcommand{\RealMatchedLpcFastcdcPackDiff}{$-$0.00}
+\newcommand{\RealMatchedNeCdcmAllocDiff}{$-$0.14}
+\newcommand{\RealMatchedNeCdcmBracketHi}{8.4}
+\newcommand{\RealMatchedNeCdcmBracketLo}{6.8}
+\newcommand{\RealMatchedNeCdcmDiff}{$+$0.36}
+\newcommand{\RealMatchedNeCdcmFixed}{2.61}
+\newcommand{\RealMatchedNeCdcmGroups}{6}
+\newcommand{\RealMatchedNeCdcmHi}{$+$1.16}
+\newcommand{\RealMatchedNeCdcmLo}{$+$0.09}
+\newcommand{\RealMatchedNeCdcmMatched}{2.97}
+\newcommand{\RealMatchedNeCdcmNetDiff}{$+$0.35}
+\newcommand{\RealMatchedNeCdcmPackDiff}{$+$0.34}
+\newcommand{\RealMatchedNeFastcdcAllocDiff}{$-$0.22}
+\newcommand{\RealMatchedNeFastcdcBracketHi}{10.0}
+\newcommand{\RealMatchedNeFastcdcBracketLo}{7.2}
+\newcommand{\RealMatchedNeFastcdcDiff}{$+$0.34}
+\newcommand{\RealMatchedNeFastcdcFixed}{2.61}
+\newcommand{\RealMatchedNeFastcdcGroups}{6}
+\newcommand{\RealMatchedNeFastcdcHi}{$+$1.16}
+\newcommand{\RealMatchedNeFastcdcLo}{$+$0.08}
+\newcommand{\RealMatchedNeFastcdcMatched}{2.95}
+\newcommand{\RealMatchedNeFastcdcNetDiff}{$+$0.33}
+\newcommand{\RealMatchedNeFastcdcPackDiff}{$+$0.32}
+\newcommand{\RealMatchedNeRabinAllocDiff}{$-$0.19}
+\newcommand{\RealMatchedNeRabinBracketHi}{9.3}
+\newcommand{\RealMatchedNeRabinBracketLo}{7.5}
+\newcommand{\RealMatchedNeRabinDiff}{$+$0.30}
+\newcommand{\RealMatchedNeRabinFixed}{2.61}
+\newcommand{\RealMatchedNeRabinGroups}{6}
+\newcommand{\RealMatchedNeRabinHi}{$+$1.07}
+\newcommand{\RealMatchedNeRabinLo}{$+$0.06}
+\newcommand{\RealMatchedNeRabinMatched}{2.91}
+\newcommand{\RealMatchedNeRabinNetDiff}{$+$0.30}
+\newcommand{\RealMatchedNeRabinPackDiff}{$+$0.29}
+\newcommand{\RealMatchedNistextCdcmAllocDiff}{$-$0.13}
+\newcommand{\RealMatchedNistextCdcmBracketHi}{8.9}
+\newcommand{\RealMatchedNistextCdcmBracketLo}{6.7}
+\newcommand{\RealMatchedNistextCdcmDiff}{$+$0.06}
+\newcommand{\RealMatchedNistextCdcmFixed}{1.01}
+\newcommand{\RealMatchedNistextCdcmGroups}{5}
+\newcommand{\RealMatchedNistextCdcmHi}{$+$0.10}
+\newcommand{\RealMatchedNistextCdcmLo}{$+$0.00}
+\newcommand{\RealMatchedNistextCdcmMatched}{1.08}
+\newcommand{\RealMatchedNistextCdcmNetDiff}{$+$0.06}
+\newcommand{\RealMatchedNistextCdcmPackDiff}{$+$0.06}
+\newcommand{\RealMatchedNistextFastcdcAllocDiff}{$-$0.17}
+\newcommand{\RealMatchedNistextFastcdcBracketHi}{8.6}
+\newcommand{\RealMatchedNistextFastcdcBracketLo}{6.5}
+\newcommand{\RealMatchedNistextFastcdcDiff}{$+$0.06}
+\newcommand{\RealMatchedNistextFastcdcFixed}{1.01}
+\newcommand{\RealMatchedNistextFastcdcGroups}{5}
+\newcommand{\RealMatchedNistextFastcdcHi}{$+$0.09}
+\newcommand{\RealMatchedNistextFastcdcLo}{$+$0.01}
+\newcommand{\RealMatchedNistextFastcdcMatched}{1.08}
+\newcommand{\RealMatchedNistextFastcdcNetDiff}{$+$0.06}
+\newcommand{\RealMatchedNistextFastcdcPackDiff}{$+$0.06}
+\newcommand{\RealMatchedNistzipCdcmAllocDiff}{$-$0.17}
+\newcommand{\RealMatchedNistzipCdcmBracketHi}{10.0}
+\newcommand{\RealMatchedNistzipCdcmBracketLo}{8.0}
+\newcommand{\RealMatchedNistzipCdcmDiff}{$+$0.02}
+\newcommand{\RealMatchedNistzipCdcmFixed}{1.00}
+\newcommand{\RealMatchedNistzipCdcmMatched}{1.02}
+\newcommand{\RealMatchedNistzipCdcmNetDiff}{$+$0.02}
+\newcommand{\RealMatchedNistzipCdcmPackDiff}{$+$0.02}
+\newcommand{\RealMatchedNistzipFastcdcAllocDiff}{$-$0.23}
+\newcommand{\RealMatchedNistzipFastcdcBracketHi}{8.0}
+\newcommand{\RealMatchedNistzipFastcdcBracketLo}{6.0}
+\newcommand{\RealMatchedNistzipFastcdcDiff}{$+$0.02}
+\newcommand{\RealMatchedNistzipFastcdcFixed}{1.00}
+\newcommand{\RealMatchedNistzipFastcdcMatched}{1.02}
+\newcommand{\RealMatchedNistzipFastcdcNetDiff}{$+$0.02}
+\newcommand{\RealMatchedNistzipFastcdcPackDiff}{$+$0.02}
+\newcommand{\RealMultiCenextCdcEightKAlloc}{0.92}
+\newcommand{\RealMultiCenextCdcEightKLastNew}{84.9}
+\newcommand{\RealMultiCenextCdcEightKMeanChunk}{10.4}
+\newcommand{\RealMultiCenextCdcEightKNet}{1.09}
+\newcommand{\RealMultiCenextCdcmEightKAlloc}{0.90}
+\newcommand{\RealMultiCenextCdcmEightKLastNew}{82.6}
+\newcommand{\RealMultiCenextCdcmEightKMeanChunk}{8.4}
+\newcommand{\RealMultiCenextCdcmEightKNet}{1.10}
+\newcommand{\RealMultiCenextFastcdcEightKAlloc}{0.82}
+\newcommand{\RealMultiCenextFastcdcEightKLastNew}{83.8}
+\newcommand{\RealMultiCenextFastcdcEightKMeanChunk}{8.1}
+\newcommand{\RealMultiCenextFastcdcEightKNet}{1.08}
+\newcommand{\RealMultiCenextFiles}{84}
+\newcommand{\RealMultiCenextFixedEightKAlloc}{0.99}
+\newcommand{\RealMultiCenextFixedEightKLastNew}{99.6}
+\newcommand{\RealMultiCenextFixedEightKMeanChunk}{8.0}
+\newcommand{\RealMultiCenextFixedEightKNet}{0.99}
+\newcommand{\RealMultiCenextLogicalMiB}{131}
+\newcommand{\RealMultiCenextRabinEightKAlloc}{0.90}
+\newcommand{\RealMultiCenextRabinEightKLastNew}{83.0}
+\newcommand{\RealMultiCenextRabinEightKMeanChunk}{8.7}
+\newcommand{\RealMultiCenextRabinEightKNet}{1.10}
+\newcommand{\RealMultiCenextWholeAlloc}{1.00}
+\newcommand{\RealMultiCenextWholeLastNew}{100.0}
+\newcommand{\RealMultiCenextWholeMeanChunk}{2158.2}
+\newcommand{\RealMultiCenextWholeNet}{1.00}
+\newcommand{\RealMultiCenzipCdcEightKAlloc}{0.84}
+\newcommand{\RealMultiCenzipCdcEightKLastNew}{100.0}
+\newcommand{\RealMultiCenzipCdcEightKMeanChunk}{9.9}
+\newcommand{\RealMultiCenzipCdcEightKNet}{0.99}
+\newcommand{\RealMultiCenzipCdcmEightKAlloc}{0.81}
+\newcommand{\RealMultiCenzipCdcmEightKLastNew}{100.0}
+\newcommand{\RealMultiCenzipCdcmEightKMeanChunk}{8.1}
+\newcommand{\RealMultiCenzipCdcmEightKNet}{0.99}
+\newcommand{\RealMultiCenzipFastcdcEightKAlloc}{0.75}
+\newcommand{\RealMultiCenzipFastcdcEightKLastNew}{100.0}
+\newcommand{\RealMultiCenzipFastcdcEightKMeanChunk}{8.0}
+\newcommand{\RealMultiCenzipFastcdcEightKNet}{0.99}
+\newcommand{\RealMultiCenzipFiles}{12}
+\newcommand{\RealMultiCenzipFixedEightKAlloc}{0.99}
+\newcommand{\RealMultiCenzipFixedEightKLastNew}{100.0}
+\newcommand{\RealMultiCenzipFixedEightKMeanChunk}{8.0}
+\newcommand{\RealMultiCenzipFixedEightKNet}{0.99}
+\newcommand{\RealMultiCenzipLogicalMiB}{87}
+\newcommand{\RealMultiCenzipRabinEightKAlloc}{0.80}
+\newcommand{\RealMultiCenzipRabinEightKLastNew}{100.0}
+\newcommand{\RealMultiCenzipRabinEightKMeanChunk}{8.0}
+\newcommand{\RealMultiCenzipRabinEightKNet}{0.99}
+\newcommand{\RealMultiCenzipWholeAlloc}{1.00}
+\newcommand{\RealMultiCenzipWholeLastNew}{100.0}
+\newcommand{\RealMultiCenzipWholeMeanChunk}{7382.3}
+\newcommand{\RealMultiCenzipWholeNet}{1.00}
+\newcommand{\RealMultiNeCdcEightKAlloc}{2.62}
+\newcommand{\RealMultiNeCdcEightKLastNew}{0.0}
+\newcommand{\RealMultiNeCdcEightKMeanChunk}{14.9}
+\newcommand{\RealMultiNeCdcEightKNet}{2.88}
+\newcommand{\RealMultiNeCdcmEightKAlloc}{2.57}
+\newcommand{\RealMultiNeCdcmEightKLastNew}{0.0}
+\newcommand{\RealMultiNeCdcmEightKMeanChunk}{12.9}
+\newcommand{\RealMultiNeCdcmEightKNet}{2.89}
+\newcommand{\RealMultiNeFastcdcEightKAlloc}{2.33}
+\newcommand{\RealMultiNeFastcdcEightKLastNew}{0.0}
+\newcommand{\RealMultiNeFastcdcEightKMeanChunk}{10.0}
+\newcommand{\RealMultiNeFastcdcEightKNet}{2.89}
+\newcommand{\RealMultiNeFiles}{108}
+\newcommand{\RealMultiNeFixedEightKAlloc}{2.58}
+\newcommand{\RealMultiNeFixedEightKLastNew}{0.0}
+\newcommand{\RealMultiNeFixedEightKMeanChunk}{8.0}
+\newcommand{\RealMultiNeFixedEightKNet}{2.58}
+\newcommand{\RealMultiNeLogicalMiB}{1239}
+\newcommand{\RealMultiNeRabinEightKAlloc}{2.35}
+\newcommand{\RealMultiNeRabinEightKLastNew}{0.0}
+\newcommand{\RealMultiNeRabinEightKMeanChunk}{7.5}
+\newcommand{\RealMultiNeRabinEightKNet}{2.88}
+\newcommand{\RealMultiNeWholeAlloc}{2.02}
+\newcommand{\RealMultiNeWholeLastNew}{22.5}
+\newcommand{\RealMultiNeWholeMeanChunk}{12843.4}
+\newcommand{\RealMultiNeWholeNet}{2.02}
+\newcommand{\RealRabinEightKAlloc}{2.35}
+\newcommand{\RealRabinEightKData}{2.92}
+\newcommand{\RealRabinEightKMeanChunk}{7.5}
+\newcommand{\RealRabinEightKNet}{2.88}
+\newcommand{\RealRabinEightKNetBin}{2.90}
+\newcommand{\RealRabinFiveKAlloc}{2.09}
+\newcommand{\RealRabinFiveKData}{3.03}
+\newcommand{\RealRabinFiveKMeanChunk}{5.0}
+\newcommand{\RealRabinFiveKNet}{2.97}
+\newcommand{\RealRabinFiveKNetBin}{3.00}
+\newcommand{\RealRabinFourKAlloc}{1.98}
+\newcommand{\RealRabinFourKData}{3.09}
+\newcommand{\RealRabinFourKMeanChunk}{4.2}
+\newcommand{\RealRabinFourKNet}{3.01}
+\newcommand{\RealRabinFourKNetBin}{3.05}
+\newcommand{\RealRabinOneTwoKAlloc}{2.59}
+\newcommand{\RealRabinOneTwoKData}{2.88}
+\newcommand{\RealRabinOneTwoKMeanChunk}{11.1}
+\newcommand{\RealRabinOneTwoKNet}{2.85}
+\newcommand{\RealRabinOneTwoKNetBin}{2.86}
+\newcommand{\RealRabinOneZeroKAlloc}{2.48}
+\newcommand{\RealRabinOneZeroKData}{2.89}
+\newcommand{\RealRabinOneZeroKMeanChunk}{9.3}
+\newcommand{\RealRabinOneZeroKNet}{2.86}
+\newcommand{\RealRabinOneZeroKNetBin}{2.88}
+\newcommand{\RealRabinSixKAlloc}{2.23}
+\newcommand{\RealRabinSixKData}{3.00}
+\newcommand{\RealRabinSixKMeanChunk}{6.0}
+\newcommand{\RealRabinSixKNet}{2.95}
+\newcommand{\RealRabinSixKNetBin}{2.98}
+\newcommand{\RealRabinSixteenKAlloc}{2.46}
+\newcommand{\RealRabinSixteenKData}{2.86}
+\newcommand{\RealRabinSixteenKMeanChunk}{14.6}
+\newcommand{\RealRabinSixteenKNet}{2.84}
+\newcommand{\RealRabinSixteenKNetBin}{2.85}
+\newcommand{\RealRabinSixtyFourKAlloc}{2.64}
+\newcommand{\RealRabinSixtyFourKData}{2.75}
+\newcommand{\RealRabinSixtyFourKMeanChunk}{58.8}
+\newcommand{\RealRabinSixtyFourKNet}{2.75}
+\newcommand{\RealRabinSixtyFourKNetBin}{2.75}
+\newcommand{\RealRabinThreeKAlloc}{1.75}
+\newcommand{\RealRabinThreeKData}{3.13}
+\newcommand{\RealRabinThreeKMeanChunk}{3.2}
+\newcommand{\RealRabinThreeKNet}{3.03}
+\newcommand{\RealRabinThreeKNetBin}{3.08}
+\newcommand{\RealRelVFivePOnePOneCdcmEightK}{7.5}
+\newcommand{\RealRelVFivePOnePOneFixedEightK}{7.5}
+\newcommand{\RealRelVFivePOnePOneWhole}{7.5}
+\newcommand{\RealRelVFivePOnePTwoCdcmEightK}{0.0}
+\newcommand{\RealRelVFivePOnePTwoFixedEightK}{0.0}
+\newcommand{\RealRelVFivePOnePTwoWhole}{22.5}
+\newcommand{\RealRelVFivePOnePZeroCdcmEightK}{30.3}
+\newcommand{\RealRelVFivePOnePZeroFixedEightK}{34.0}
+\newcommand{\RealRelVFivePOnePZeroWhole}{34.2}
+\newcommand{\RealRelVFivePZeroPOneCdcmEightK}{8.7}
+\newcommand{\RealRelVFivePZeroPOneFixedEightK}{13.4}
+\newcommand{\RealRelVFivePZeroPOneWhole}{43.4}
+\newcommand{\RealRelVFivePZeroPZeroCdcmEightK}{55.7}
+\newcommand{\RealRelVFivePZeroPZeroFixedEightK}{70.0}
+\newcommand{\RealRelVFivePZeroPZeroWhole}{86.4}
+\newcommand{\RealRelVFourPOnePZeroCdcmEightK}{98.6}
+\newcommand{\RealRelVFourPOnePZeroFixedEightK}{100.0}
+\newcommand{\RealRelVFourPOnePZeroWhole}{100.0}
+\newcommand{\RealWholeAlloc}{2.02}
+\newcommand{\RealWholeData}{2.02}
+\newcommand{\RealWholeMeanChunk}{12843.4}
+\newcommand{\RealWholeNet}{2.02}
+\newcommand{\RealWholeNetBin}{2.02}
+\newcommand{\RelDiffVFiveOneTwoBlocks}{3}
+\newcommand{\RelDiffVFiveOneTwoBytes}{228}
+\newcommand{\RelDiffVFiveOneTwoCdcmKiB}{33}
+\newcommand{\RelDiffVFiveOneTwoFixedKiB}{24}
+\newcommand{\RelDiffVFiveOneTwoSizeMiB}{46.0}
+\newcommand{\RelDiffVFiveZeroOneBlocks}{5}
+\newcommand{\RelDiffVFiveZeroOneBytes}{605}
+\newcommand{\RelDiffVFiveZeroOneCdcmKiB}{92}
+\newcommand{\RelDiffVFiveZeroOneFixedKiB}{40}
+\newcommand{\RelDiffVFiveZeroOneSizeMiB}{44.3}
+\newcommand{\RssCdcEightK}{49.8 (36.3--63.3)}
+\newcommand{\RssCdcEightKBin}{49.8 (36.7--62.9)}
+\newcommand{\RssCdcEightKBinHalf}{13.1}
+\newcommand{\RssCdcEightKBinM}{49.8}
+\newcommand{\RssCdcEightKHalf}{13.5}
+\newcommand{\RssCdcEightKM}{49.8}
+\newcommand{\RssCdcFourK}{50.1 (36.7--63.5)}
+\newcommand{\RssCdcFourKHalf}{13.4}
+\newcommand{\RssCdcFourKM}{50.1}
+\newcommand{\RssCdcSixteenK}{48.9 (35.8--62.1)}
+\newcommand{\RssCdcSixteenKHalf}{13.2}
+\newcommand{\RssCdcSixteenKM}{48.9}
+\newcommand{\RssCdcSixtyFourK}{49.5 (36.1--62.9)}
+\newcommand{\RssCdcSixtyFourKHalf}{13.4}
+\newcommand{\RssCdcSixtyFourKM}{49.5}
+\newcommand{\RssCdcmEightK}{50.8 (37.6--64.0)}
+\newcommand{\RssCdcmEightKHalf}{13.2}
+\newcommand{\RssCdcmEightKM}{50.8}
+\newcommand{\RssFastcdcEightK}{50.8 (37.6--63.9)}
+\newcommand{\RssFastcdcEightKHalf}{13.1}
+\newcommand{\RssFastcdcEightKM}{50.8}
+\newcommand{\RssFixedEightK}{1.3 (1.3--1.4)}
+\newcommand{\RssFixedEightKHalf}{0.1}
+\newcommand{\RssFixedEightKM}{1.3}
+\newcommand{\RssFixedFourK}{1.6 (1.5--1.7)}
+\newcommand{\RssFixedFourKHalf}{0.1}
+\newcommand{\RssFixedFourKM}{1.6}
+\newcommand{\RssFixedSixteenK}{0.5 (0.0--1.0)}
+\newcommand{\RssFixedSixteenKHalf}{0.5}
+\newcommand{\RssFixedSixteenKM}{0.5}
+\newcommand{\RssFixedSixtyFourK}{0.4 (0.3--0.4)}
+\newcommand{\RssFixedSixtyFourKHalf}{0.1}
+\newcommand{\RssFixedSixtyFourKM}{0.4}
+\newcommand{\RssNone}{0.0 (-0.0--0.0)}
+\newcommand{\RssNoneHalf}{0.0}
+\newcommand{\RssNoneM}{0.0}
+\newcommand{\RssRabinEightK}{35.9 (27.2--44.6)}
+\newcommand{\RssRabinEightKHalf}{8.7}
+\newcommand{\RssRabinEightKM}{35.9}
+\newcommand{\RssWhole}{0.0 (0.0--0.0)}
+\newcommand{\RssWholeHalf}{0.0}
+\newcommand{\RssWholeM}{0.0}
+\newcommand{\ScrubCdcEightK}{42 (38--47)}
+\newcommand{\ScrubCdcEightKBin}{40 (35--44)}
+\newcommand{\ScrubCdcEightKBinHalf}{4}
+\newcommand{\ScrubCdcEightKBinM}{40}
+\newcommand{\ScrubCdcEightKHalf}{5}
+\newcommand{\ScrubCdcEightKM}{42}
+\newcommand{\ScrubCdcFourK}{22 (21--23)}
+\newcommand{\ScrubCdcFourKHalf}{1}
+\newcommand{\ScrubCdcFourKM}{22}
+\newcommand{\ScrubCdcSixteenK}{69 (56--82)}
+\newcommand{\ScrubCdcSixteenKHalf}{13}
+\newcommand{\ScrubCdcSixteenKM}{69}
+\newcommand{\ScrubCdcSixtyFourK}{207 (189--225)}
+\newcommand{\ScrubCdcSixtyFourKHalf}{18}
+\newcommand{\ScrubCdcSixtyFourKM}{207}
+\newcommand{\ScrubCdcmEightK}{31 (28--34)}
+\newcommand{\ScrubCdcmEightKHalf}{3}
+\newcommand{\ScrubCdcmEightKM}{31}
+\newcommand{\ScrubFastcdcEightK}{35 (32--37)}
+\newcommand{\ScrubFastcdcEightKHalf}{2}
+\newcommand{\ScrubFastcdcEightKM}{35}
+\newcommand{\ScrubFixedEightK}{32 (27--38)}
+\newcommand{\ScrubFixedEightKHalf}{6}
+\newcommand{\ScrubFixedEightKM}{32}
+\newcommand{\ScrubFixedFourK}{18 (17--19)}
+\newcommand{\ScrubFixedFourKHalf}{1}
+\newcommand{\ScrubFixedFourKM}{18}
+\newcommand{\ScrubFixedSixteenK}{61 (55--67)}
+\newcommand{\ScrubFixedSixteenKHalf}{6}
+\newcommand{\ScrubFixedSixteenKM}{61}
+\newcommand{\ScrubFixedSixtyFourK}{164 (149--179)}
+\newcommand{\ScrubFixedSixtyFourKHalf}{15}
+\newcommand{\ScrubFixedSixtyFourKM}{164}
+\newcommand{\ScrubRabinEightK}{33 (31--35)}
+\newcommand{\ScrubRabinEightKHalf}{2}
+\newcommand{\ScrubRabinEightKM}{33}
+\newcommand{\ScrubWhole}{642 (541--743)}
+\newcommand{\ScrubWholeHalf}{101}
+\newcommand{\ScrubWholeM}{642}
+\newcommand{\SweepAllocCdcEightK}{2.31 (2.08--2.53)}
+\newcommand{\SweepAllocCdcEightKHalf}{0.22}
+\newcommand{\SweepAllocCdcEightKM}{2.31}
+\newcommand{\SweepAllocCdcFourK}{2.04 (1.84--2.24)}
+\newcommand{\SweepAllocCdcFourKHalf}{0.20}
+\newcommand{\SweepAllocCdcFourKM}{2.04}
+\newcommand{\SweepAllocCdcOneTwentyEightK}{1.72 (1.57--1.86)}
+\newcommand{\SweepAllocCdcOneTwentyEightKHalf}{0.14}
+\newcommand{\SweepAllocCdcOneTwentyEightKM}{1.72}
+\newcommand{\SweepAllocCdcSixteenK}{2.32 (2.11--2.53)}
+\newcommand{\SweepAllocCdcSixteenKHalf}{0.21}
+\newcommand{\SweepAllocCdcSixteenKM}{2.32}
+\newcommand{\SweepAllocCdcSixtyFourK}{1.94 (1.77--2.10)}
+\newcommand{\SweepAllocCdcSixtyFourKHalf}{0.17}
+\newcommand{\SweepAllocCdcSixtyFourKM}{1.94}
+\newcommand{\SweepAllocCdcThirtyTwoK}{2.16 (1.98--2.34)}
+\newcommand{\SweepAllocCdcThirtyTwoKHalf}{0.18}
+\newcommand{\SweepAllocCdcThirtyTwoKM}{2.16}
+\newcommand{\SweepAllocCdcTwoK}{1.50 (1.35--1.66)}
+\newcommand{\SweepAllocCdcTwoKHalf}{0.15}
+\newcommand{\SweepAllocCdcTwoKM}{1.50}
+\newcommand{\SweepAllocCdcmEightK}{2.25 (2.03--2.46)}
+\newcommand{\SweepAllocCdcmEightKHalf}{0.22}
+\newcommand{\SweepAllocCdcmEightKM}{2.25}
+\newcommand{\SweepAllocCdcmFourK}{1.90 (1.72--2.09)}
+\newcommand{\SweepAllocCdcmFourKHalf}{0.19}
+\newcommand{\SweepAllocCdcmFourKM}{1.90}
+\newcommand{\SweepAllocCdcmSixteenK}{2.32 (2.11--2.54)}
+\newcommand{\SweepAllocCdcmSixteenKHalf}{0.21}
+\newcommand{\SweepAllocCdcmSixteenKM}{2.32}
+\newcommand{\SweepAllocCdcmSixtyFourK}{2.01 (1.84--2.18)}
+\newcommand{\SweepAllocCdcmSixtyFourKHalf}{0.17}
+\newcommand{\SweepAllocCdcmSixtyFourKM}{2.01}
+\newcommand{\SweepAllocFastcdcEightK}{2.08 (1.88--2.27)}
+\newcommand{\SweepAllocFastcdcEightKHalf}{0.20}
+\newcommand{\SweepAllocFastcdcEightKM}{2.08}
+\newcommand{\SweepAllocFastcdcFourK}{1.64 (1.48--1.80)}
+\newcommand{\SweepAllocFastcdcFourKHalf}{0.16}
+\newcommand{\SweepAllocFastcdcFourKM}{1.64}
+\newcommand{\SweepAllocFastcdcSixteenK}{2.25 (2.03--2.48)}
+\newcommand{\SweepAllocFastcdcSixteenKHalf}{0.22}
+\newcommand{\SweepAllocFastcdcSixteenKM}{2.25}
+\newcommand{\SweepAllocFastcdcSixtyFourK}{2.04 (1.87--2.22)}
+\newcommand{\SweepAllocFastcdcSixtyFourKHalf}{0.18}
+\newcommand{\SweepAllocFastcdcSixtyFourKM}{2.04}
+\newcommand{\SweepAllocFixedEightK}{2.00 (1.80--2.19)}
+\newcommand{\SweepAllocFixedEightKHalf}{0.19}
+\newcommand{\SweepAllocFixedEightKM}{2.00}
+\newcommand{\SweepAllocFixedFourK}{1.99 (1.80--2.18)}
+\newcommand{\SweepAllocFixedFourKHalf}{0.19}
+\newcommand{\SweepAllocFixedFourKM}{1.99}
+\newcommand{\SweepAllocFixedOneTwentyEightK}{1.68 (1.55--1.81)}
+\newcommand{\SweepAllocFixedOneTwentyEightKHalf}{0.13}
+\newcommand{\SweepAllocFixedOneTwentyEightKM}{1.68}
+\newcommand{\SweepAllocFixedSixteenK}{1.98 (1.79--2.16)}
+\newcommand{\SweepAllocFixedSixteenKHalf}{0.19}
+\newcommand{\SweepAllocFixedSixteenKM}{1.98}
+\newcommand{\SweepAllocFixedSixtyFourK}{1.82 (1.66--1.97)}
+\newcommand{\SweepAllocFixedSixtyFourKHalf}{0.15}
+\newcommand{\SweepAllocFixedSixtyFourKM}{1.82}
+\newcommand{\SweepAllocFixedThirtyTwoK}{1.92 (1.74--2.09)}
+\newcommand{\SweepAllocFixedThirtyTwoKHalf}{0.17}
+\newcommand{\SweepAllocFixedThirtyTwoKM}{1.92}
+\newcommand{\SweepAllocFixedTwoK}{1.01 (0.91--1.10)}
+\newcommand{\SweepAllocFixedTwoKHalf}{0.10}
+\newcommand{\SweepAllocFixedTwoKM}{1.01}
+\newcommand{\SweepAllocRabinEightK}{2.25 (2.04--2.47)}
+\newcommand{\SweepAllocRabinEightKHalf}{0.21}
+\newcommand{\SweepAllocRabinEightKM}{2.25}
+\newcommand{\SweepAllocRabinFourK}{1.91 (1.71--2.10)}
+\newcommand{\SweepAllocRabinFourKHalf}{0.20}
+\newcommand{\SweepAllocRabinFourKM}{1.91}
+\newcommand{\SweepAllocRabinSixteenK}{2.33 (2.12--2.55)}
+\newcommand{\SweepAllocRabinSixteenKHalf}{0.21}
+\newcommand{\SweepAllocRabinSixteenKM}{2.33}
+\newcommand{\SweepAllocRabinSixtyFourK}{2.07 (1.88--2.26)}
+\newcommand{\SweepAllocRabinSixtyFourKHalf}{0.19}
+\newcommand{\SweepAllocRabinSixtyFourKM}{2.07}
+\newcommand{\SweepAllocWhole}{1.16 (1.08--1.23)}
+\newcommand{\SweepAllocWholeHalf}{0.08}
+\newcommand{\SweepAllocWholeM}{1.16}
+\newcommand{\SweepDataCdcEightK}{2.79 (2.52--3.06)}
+\newcommand{\SweepDataCdcEightKHalf}{0.27}
+\newcommand{\SweepDataCdcEightKM}{2.79}
+\newcommand{\SweepDataCdcFourK}{2.92 (2.63--3.21)}
+\newcommand{\SweepDataCdcFourKHalf}{0.29}
+\newcommand{\SweepDataCdcFourKM}{2.92}
+\newcommand{\SweepDataCdcOneTwentyEightK}{1.75 (1.61--1.90)}
+\newcommand{\SweepDataCdcOneTwentyEightKHalf}{0.15}
+\newcommand{\SweepDataCdcOneTwentyEightKM}{1.75}
+\newcommand{\SweepDataCdcSixteenK}{2.58 (2.35--2.80)}
+\newcommand{\SweepDataCdcSixteenKHalf}{0.23}
+\newcommand{\SweepDataCdcSixteenKM}{2.58}
+\newcommand{\SweepDataCdcSixtyFourK}{2.00 (1.83--2.17)}
+\newcommand{\SweepDataCdcSixtyFourKHalf}{0.17}
+\newcommand{\SweepDataCdcSixtyFourKM}{2.00}
+\newcommand{\SweepDataCdcThirtyTwoK}{2.29 (2.10--2.48)}
+\newcommand{\SweepDataCdcThirtyTwoKHalf}{0.19}
+\newcommand{\SweepDataCdcThirtyTwoKM}{2.29}
+\newcommand{\SweepDataCdcTwoK}{2.99 (2.68--3.29)}
+\newcommand{\SweepDataCdcTwoKHalf}{0.30}
+\newcommand{\SweepDataCdcTwoKM}{2.99}
+\newcommand{\SweepDataCdcmEightK}{2.84 (2.56--3.12)}
+\newcommand{\SweepDataCdcmEightKHalf}{0.28}
+\newcommand{\SweepDataCdcmEightKM}{2.84}
+\newcommand{\SweepDataCdcmFourK}{2.94 (2.65--3.23)}
+\newcommand{\SweepDataCdcmFourKHalf}{0.29}
+\newcommand{\SweepDataCdcmFourKM}{2.94}
+\newcommand{\SweepDataCdcmSixteenK}{2.66 (2.43--2.90)}
+\newcommand{\SweepDataCdcmSixteenKHalf}{0.23}
+\newcommand{\SweepDataCdcmSixteenKM}{2.66}
+\newcommand{\SweepDataCdcmSixtyFourK}{2.09 (1.91--2.27)}
+\newcommand{\SweepDataCdcmSixtyFourKHalf}{0.18}
+\newcommand{\SweepDataCdcmSixtyFourKM}{2.09}
+\newcommand{\SweepDataFastcdcEightK}{2.82 (2.55--3.09)}
+\newcommand{\SweepDataFastcdcEightKHalf}{0.27}
+\newcommand{\SweepDataFastcdcEightKM}{2.82}
+\newcommand{\SweepDataFastcdcFourK}{2.91 (2.63--3.20)}
+\newcommand{\SweepDataFastcdcFourKHalf}{0.29}
+\newcommand{\SweepDataFastcdcFourKM}{2.91}
+\newcommand{\SweepDataFastcdcSixteenK}{2.63 (2.37--2.89)}
+\newcommand{\SweepDataFastcdcSixteenKHalf}{0.26}
+\newcommand{\SweepDataFastcdcSixteenKM}{2.63}
+\newcommand{\SweepDataFastcdcSixtyFourK}{2.14 (1.95--2.32)}
+\newcommand{\SweepDataFastcdcSixtyFourKHalf}{0.19}
+\newcommand{\SweepDataFastcdcSixtyFourKM}{2.14}
+\newcommand{\SweepDataFixedEightK}{2.05 (1.85--2.25)}
+\newcommand{\SweepDataFixedEightKHalf}{0.20}
+\newcommand{\SweepDataFixedEightKM}{2.05}
+\newcommand{\SweepDataFixedFourK}{2.07 (1.87--2.28)}
+\newcommand{\SweepDataFixedFourKHalf}{0.20}
+\newcommand{\SweepDataFixedFourKM}{2.07}
+\newcommand{\SweepDataFixedOneTwentyEightK}{1.70 (1.56--1.83)}
+\newcommand{\SweepDataFixedOneTwentyEightKHalf}{0.13}
+\newcommand{\SweepDataFixedOneTwentyEightKM}{1.70}
+\newcommand{\SweepDataFixedSixteenK}{2.01 (1.82--2.20)}
+\newcommand{\SweepDataFixedSixteenKHalf}{0.19}
+\newcommand{\SweepDataFixedSixteenKM}{2.01}
+\newcommand{\SweepDataFixedSixtyFourK}{1.84 (1.68--2.00)}
+\newcommand{\SweepDataFixedSixtyFourKHalf}{0.16}
+\newcommand{\SweepDataFixedSixtyFourKM}{1.84}
+\newcommand{\SweepDataFixedThirtyTwoK}{1.94 (1.76--2.12)}
+\newcommand{\SweepDataFixedThirtyTwoKHalf}{0.18}
+\newcommand{\SweepDataFixedThirtyTwoKM}{1.94}
+\newcommand{\SweepDataFixedTwoK}{2.09 (1.88--2.29)}
+\newcommand{\SweepDataFixedTwoKHalf}{0.21}
+\newcommand{\SweepDataFixedTwoKM}{2.09}
+\newcommand{\SweepDataRabinEightK}{2.85 (2.58--3.11)}
+\newcommand{\SweepDataRabinEightKHalf}{0.26}
+\newcommand{\SweepDataRabinEightKM}{2.85}
+\newcommand{\SweepDataRabinFourK}{2.95 (2.65--3.25)}
+\newcommand{\SweepDataRabinFourKHalf}{0.30}
+\newcommand{\SweepDataRabinFourKM}{2.95}
+\newcommand{\SweepDataRabinSixteenK}{2.67 (2.43--2.92)}
+\newcommand{\SweepDataRabinSixteenKHalf}{0.24}
+\newcommand{\SweepDataRabinSixteenKM}{2.67}
+\newcommand{\SweepDataRabinSixtyFourK}{2.16 (1.96--2.36)}
+\newcommand{\SweepDataRabinSixtyFourKHalf}{0.20}
+\newcommand{\SweepDataRabinSixtyFourKM}{2.16}
+\newcommand{\SweepDataWhole}{1.17 (1.09--1.24)}
+\newcommand{\SweepDataWholeHalf}{0.08}
+\newcommand{\SweepDataWholeM}{1.17}
+\newcommand{\SweepManBinCdcEightK}{0.84 (0.79--0.89)}
+\newcommand{\SweepManBinCdcEightKHalf}{0.05}
+\newcommand{\SweepManBinCdcEightKM}{0.84}
+\newcommand{\SweepManBinCdcFourK}{1.70 (1.61--1.78)}
+\newcommand{\SweepManBinCdcFourKHalf}{0.09}
+\newcommand{\SweepManBinCdcFourKM}{1.70}
+\newcommand{\SweepManBinCdcOneTwentyEightK}{0.05 (0.05--0.06)}
+\newcommand{\SweepManBinCdcOneTwentyEightKHalf}{0.00}
+\newcommand{\SweepManBinCdcOneTwentyEightKM}{0.05}
+\newcommand{\SweepManBinCdcSixteenK}{0.40 (0.39--0.42)}
+\newcommand{\SweepManBinCdcSixteenKHalf}{0.02}
+\newcommand{\SweepManBinCdcSixteenKM}{0.40}
+\newcommand{\SweepManBinCdcSixtyFourK}{0.10 (0.09--0.10)}
+\newcommand{\SweepManBinCdcSixtyFourKHalf}{0.01}
+\newcommand{\SweepManBinCdcSixtyFourKM}{0.10}
+\newcommand{\SweepManBinCdcThirtyTwoK}{0.19 (0.17--0.21)}
+\newcommand{\SweepManBinCdcThirtyTwoKHalf}{0.02}
+\newcommand{\SweepManBinCdcThirtyTwoKM}{0.19}
+\newcommand{\SweepManBinCdcTwoK}{3.38 (3.21--3.54)}
+\newcommand{\SweepManBinCdcTwoKHalf}{0.17}
+\newcommand{\SweepManBinCdcTwoKM}{3.38}
+\newcommand{\SweepManBinCdcmEightK}{1.05 (0.99--1.10)}
+\newcommand{\SweepManBinCdcmEightKHalf}{0.06}
+\newcommand{\SweepManBinCdcmEightKM}{1.05}
+\newcommand{\SweepManBinCdcmFourK}{2.09 (1.99--2.20)}
+\newcommand{\SweepManBinCdcmFourKHalf}{0.11}
+\newcommand{\SweepManBinCdcmFourKM}{2.09}
+\newcommand{\SweepManBinCdcmSixteenK}{0.52 (0.49--0.54)}
+\newcommand{\SweepManBinCdcmSixteenKHalf}{0.02}
+\newcommand{\SweepManBinCdcmSixteenKM}{0.52}
+\newcommand{\SweepManBinCdcmSixtyFourK}{0.12 (0.11--0.13)}
+\newcommand{\SweepManBinCdcmSixtyFourKHalf}{0.01}
+\newcommand{\SweepManBinCdcmSixtyFourKM}{0.12}
+\newcommand{\SweepManBinFastcdcEightK}{1.03 (0.97--1.08)}
+\newcommand{\SweepManBinFastcdcEightKHalf}{0.06}
+\newcommand{\SweepManBinFastcdcEightKM}{1.03}
+\newcommand{\SweepManBinFastcdcFourK}{2.07 (1.96--2.17)}
+\newcommand{\SweepManBinFastcdcFourKHalf}{0.10}
+\newcommand{\SweepManBinFastcdcFourKM}{2.07}
+\newcommand{\SweepManBinFastcdcSixteenK}{0.51 (0.47--0.54)}
+\newcommand{\SweepManBinFastcdcSixteenKHalf}{0.03}
+\newcommand{\SweepManBinFastcdcSixteenKM}{0.51}
+\newcommand{\SweepManBinFastcdcSixtyFourK}{0.13 (0.12--0.13)}
+\newcommand{\SweepManBinFastcdcSixtyFourKHalf}{0.01}
+\newcommand{\SweepManBinFastcdcSixtyFourKM}{0.13}
+\newcommand{\SweepManBinFixedEightK}{0.74 (0.67--0.81)}
+\newcommand{\SweepManBinFixedEightKHalf}{0.07}
+\newcommand{\SweepManBinFixedEightKM}{0.74}
+\newcommand{\SweepManBinFixedFourK}{1.47 (1.34--1.60)}
+\newcommand{\SweepManBinFixedFourKHalf}{0.13}
+\newcommand{\SweepManBinFixedFourKM}{1.47}
+\newcommand{\SweepManBinFixedOneTwentyEightK}{0.05 (0.05--0.05)}
+\newcommand{\SweepManBinFixedOneTwentyEightKHalf}{0.00}
+\newcommand{\SweepManBinFixedOneTwentyEightKM}{0.05}
+\newcommand{\SweepManBinFixedSixteenK}{0.38 (0.35--0.41)}
+\newcommand{\SweepManBinFixedSixteenKHalf}{0.03}
+\newcommand{\SweepManBinFixedSixteenKM}{0.38}
+\newcommand{\SweepManBinFixedSixtyFourK}{0.10 (0.09--0.10)}
+\newcommand{\SweepManBinFixedSixtyFourKHalf}{0.01}
+\newcommand{\SweepManBinFixedSixtyFourKM}{0.10}
+\newcommand{\SweepManBinFixedThirtyTwoK}{0.19 (0.17--0.21)}
+\newcommand{\SweepManBinFixedThirtyTwoKHalf}{0.02}
+\newcommand{\SweepManBinFixedThirtyTwoKM}{0.19}
+\newcommand{\SweepManBinFixedTwoK}{2.90 (2.65--3.16)}
+\newcommand{\SweepManBinFixedTwoKHalf}{0.26}
+\newcommand{\SweepManBinFixedTwoKM}{2.90}
+\newcommand{\SweepManBinRabinEightK}{1.06 (1.01--1.11)}
+\newcommand{\SweepManBinRabinEightKHalf}{0.05}
+\newcommand{\SweepManBinRabinEightKM}{1.06}
+\newcommand{\SweepManBinRabinFourK}{2.11 (2.01--2.21)}
+\newcommand{\SweepManBinRabinFourKHalf}{0.10}
+\newcommand{\SweepManBinRabinFourKM}{2.11}
+\newcommand{\SweepManBinRabinSixteenK}{0.52 (0.49--0.55)}
+\newcommand{\SweepManBinRabinSixteenKHalf}{0.03}
+\newcommand{\SweepManBinRabinSixteenKM}{0.52}
+\newcommand{\SweepManBinRabinSixtyFourK}{0.14 (0.12--0.15)}
+\newcommand{\SweepManBinRabinSixtyFourKHalf}{0.01}
+\newcommand{\SweepManBinRabinSixtyFourKM}{0.14}
+\newcommand{\SweepManBinWhole}{0.01 (0.01--0.01)}
+\newcommand{\SweepManBinWholeHalf}{0.00}
+\newcommand{\SweepManBinWholeM}{0.01}
+\newcommand{\SweepManCdcEightK}{1.81 (1.70--1.91)}
+\newcommand{\SweepManCdcEightKHalf}{0.11}
+\newcommand{\SweepManCdcEightKM}{1.81}
+\newcommand{\SweepManCdcFourK}{3.61 (3.43--3.79)}
+\newcommand{\SweepManCdcFourKHalf}{0.18}
+\newcommand{\SweepManCdcFourKM}{3.61}
+\newcommand{\SweepManCdcOneTwentyEightK}{0.10 (0.09--0.11)}
+\newcommand{\SweepManCdcOneTwentyEightKHalf}{0.01}
+\newcommand{\SweepManCdcOneTwentyEightKM}{0.10}
+\newcommand{\SweepManCdcSixteenK}{0.86 (0.82--0.89)}
+\newcommand{\SweepManCdcSixteenKHalf}{0.03}
+\newcommand{\SweepManCdcSixteenKM}{0.86}
+\newcommand{\SweepManCdcSixtyFourK}{0.20 (0.18--0.22)}
+\newcommand{\SweepManCdcSixtyFourKHalf}{0.02}
+\newcommand{\SweepManCdcSixtyFourKM}{0.20}
+\newcommand{\SweepManCdcThirtyTwoK}{0.40 (0.37--0.44)}
+\newcommand{\SweepManCdcThirtyTwoKHalf}{0.04}
+\newcommand{\SweepManCdcThirtyTwoKM}{0.40}
+\newcommand{\SweepManCdcTwoK}{7.04 (6.71--7.37)}
+\newcommand{\SweepManCdcTwoKHalf}{0.33}
+\newcommand{\SweepManCdcTwoKM}{7.04}
+\newcommand{\SweepManCdcmEightK}{2.23 (2.11--2.35)}
+\newcommand{\SweepManCdcmEightKHalf}{0.12}
+\newcommand{\SweepManCdcmEightKM}{2.23}
+\newcommand{\SweepManCdcmFourK}{4.43 (4.21--4.65)}
+\newcommand{\SweepManCdcmFourKHalf}{0.22}
+\newcommand{\SweepManCdcmFourKM}{4.43}
+\newcommand{\SweepManCdcmSixteenK}{1.09 (1.05--1.14)}
+\newcommand{\SweepManCdcmSixteenKHalf}{0.04}
+\newcommand{\SweepManCdcmSixteenKM}{1.09}
+\newcommand{\SweepManCdcmSixtyFourK}{0.25 (0.23--0.27)}
+\newcommand{\SweepManCdcmSixtyFourKHalf}{0.02}
+\newcommand{\SweepManCdcmSixtyFourKM}{0.25}
+\newcommand{\SweepManFastcdcEightK}{2.20 (2.08--2.31)}
+\newcommand{\SweepManFastcdcEightKHalf}{0.12}
+\newcommand{\SweepManFastcdcEightKM}{2.20}
+\newcommand{\SweepManFastcdcFourK}{4.37 (4.16--4.59)}
+\newcommand{\SweepManFastcdcFourKHalf}{0.22}
+\newcommand{\SweepManFastcdcFourKM}{4.37}
+\newcommand{\SweepManFastcdcSixteenK}{1.07 (1.00--1.15)}
+\newcommand{\SweepManFastcdcSixteenKHalf}{0.07}
+\newcommand{\SweepManFastcdcSixteenKM}{1.07}
+\newcommand{\SweepManFastcdcSixtyFourK}{0.25 (0.24--0.27)}
+\newcommand{\SweepManFastcdcSixtyFourKHalf}{0.02}
+\newcommand{\SweepManFastcdcSixtyFourKM}{0.25}
+\newcommand{\SweepManFixedEightK}{1.60 (1.46--1.74)}
+\newcommand{\SweepManFixedEightKHalf}{0.14}
+\newcommand{\SweepManFixedEightKM}{1.60}
+\newcommand{\SweepManFixedFourK}{3.15 (2.87--3.42)}
+\newcommand{\SweepManFixedFourKHalf}{0.28}
+\newcommand{\SweepManFixedFourKM}{3.15}
+\newcommand{\SweepManFixedOneTwentyEightK}{0.11 (0.10--0.12)}
+\newcommand{\SweepManFixedOneTwentyEightKHalf}{0.01}
+\newcommand{\SweepManFixedOneTwentyEightKM}{0.11}
+\newcommand{\SweepManFixedSixteenK}{0.81 (0.74--0.89)}
+\newcommand{\SweepManFixedSixteenKHalf}{0.07}
+\newcommand{\SweepManFixedSixteenKM}{0.81}
+\newcommand{\SweepManFixedSixtyFourK}{0.21 (0.19--0.23)}
+\newcommand{\SweepManFixedSixtyFourKHalf}{0.02}
+\newcommand{\SweepManFixedSixtyFourKM}{0.21}
+\newcommand{\SweepManFixedThirtyTwoK}{0.41 (0.37--0.44)}
+\newcommand{\SweepManFixedThirtyTwoKHalf}{0.03}
+\newcommand{\SweepManFixedThirtyTwoKM}{0.41}
+\newcommand{\SweepManFixedTwoK}{6.11 (5.59--6.63)}
+\newcommand{\SweepManFixedTwoKHalf}{0.52}
+\newcommand{\SweepManFixedTwoKM}{6.11}
+\newcommand{\SweepManRabinEightK}{2.26 (2.15--2.37)}
+\newcommand{\SweepManRabinEightKHalf}{0.11}
+\newcommand{\SweepManRabinEightKM}{2.26}
+\newcommand{\SweepManRabinFourK}{4.47 (4.27--4.68)}
+\newcommand{\SweepManRabinFourKHalf}{0.21}
+\newcommand{\SweepManRabinFourKM}{4.47}
+\newcommand{\SweepManRabinSixteenK}{1.11 (1.05--1.17)}
+\newcommand{\SweepManRabinSixteenKHalf}{0.06}
+\newcommand{\SweepManRabinSixteenKM}{1.11}
+\newcommand{\SweepManRabinSixtyFourK}{0.28 (0.25--0.30)}
+\newcommand{\SweepManRabinSixtyFourKHalf}{0.03}
+\newcommand{\SweepManRabinSixtyFourKM}{0.28}
+\newcommand{\SweepManWhole}{0.02 (0.02--0.02)}
+\newcommand{\SweepManWholeHalf}{0.00}
+\newcommand{\SweepManWholeM}{0.02}
+\newcommand{\SweepMeanchunkCdcEightK}{9.9 (9.7--10.2)}
+\newcommand{\SweepMeanchunkCdcEightKHalf}{0.2}
+\newcommand{\SweepMeanchunkCdcEightKM}{9.9}
+\newcommand{\SweepMeanchunkCdcFourK}{5.0 (4.9--5.0)}
+\newcommand{\SweepMeanchunkCdcFourKHalf}{0.1}
+\newcommand{\SweepMeanchunkCdcFourKM}{5.0}
+\newcommand{\SweepMeanchunkCdcOneTwentyEightK}{154.6 (146.6--162.7)}
+\newcommand{\SweepMeanchunkCdcOneTwentyEightKHalf}{8.1}
+\newcommand{\SweepMeanchunkCdcOneTwentyEightKM}{154.6}
+\newcommand{\SweepMeanchunkCdcSixteenK}{20.4 (20.0--20.9)}
+\newcommand{\SweepMeanchunkCdcSixteenKHalf}{0.5}
+\newcommand{\SweepMeanchunkCdcSixteenKM}{20.4}
+\newcommand{\SweepMeanchunkCdcSixtyFourK}{82.1 (76.1--88.0)}
+\newcommand{\SweepMeanchunkCdcSixtyFourKHalf}{5.9}
+\newcommand{\SweepMeanchunkCdcSixtyFourKM}{82.1}
+\newcommand{\SweepMeanchunkCdcThirtyTwoK}{41.6 (39.7--43.5)}
+\newcommand{\SweepMeanchunkCdcThirtyTwoKHalf}{1.9}
+\newcommand{\SweepMeanchunkCdcThirtyTwoKM}{41.6}
+\newcommand{\SweepMeanchunkCdcTwoK}{2.5 (2.4--2.5)}
+\newcommand{\SweepMeanchunkCdcTwoKHalf}{0.0}
+\newcommand{\SweepMeanchunkCdcTwoKM}{2.5}
+\newcommand{\SweepMeanchunkCdcmEightK}{8.1 (8.0--8.2)}
+\newcommand{\SweepMeanchunkCdcmEightKHalf}{0.1}
+\newcommand{\SweepMeanchunkCdcmEightKM}{8.1}
+\newcommand{\SweepMeanchunkCdcmFourK}{4.0 (4.0--4.1)}
+\newcommand{\SweepMeanchunkCdcmFourKHalf}{0.1}
+\newcommand{\SweepMeanchunkCdcmFourKM}{4.0}
+\newcommand{\SweepMeanchunkCdcmSixteenK}{16.3 (15.8--16.8)}
+\newcommand{\SweepMeanchunkCdcmSixteenKHalf}{0.5}
+\newcommand{\SweepMeanchunkCdcmSixteenKM}{16.3}
+\newcommand{\SweepMeanchunkCdcmSixtyFourK}{67.2 (63.8--70.7)}
+\newcommand{\SweepMeanchunkCdcmSixtyFourKHalf}{3.5}
+\newcommand{\SweepMeanchunkCdcmSixtyFourKM}{67.2}
+\newcommand{\SweepMeanchunkFastcdcEightK}{8.0 (8.0--8.0)}
+\newcommand{\SweepMeanchunkFastcdcEightKHalf}{0.0}
+\newcommand{\SweepMeanchunkFastcdcEightKM}{8.0}
+\newcommand{\SweepMeanchunkFastcdcFourK}{4.0 (4.0--4.0)}
+\newcommand{\SweepMeanchunkFastcdcFourKHalf}{0.0}
+\newcommand{\SweepMeanchunkFastcdcFourKM}{4.0}
+\newcommand{\SweepMeanchunkFastcdcSixteenK}{16.0 (15.8--16.2)}
+\newcommand{\SweepMeanchunkFastcdcSixteenKHalf}{0.2}
+\newcommand{\SweepMeanchunkFastcdcSixteenKM}{16.0}
+\newcommand{\SweepMeanchunkFastcdcSixtyFourK}{62.4 (61.5--63.3)}
+\newcommand{\SweepMeanchunkFastcdcSixtyFourKHalf}{0.9}
+\newcommand{\SweepMeanchunkFastcdcSixtyFourKM}{62.4}
+\newcommand{\SweepMeanchunkFixedEightK}{7.9 (7.9--7.9)}
+\newcommand{\SweepMeanchunkFixedEightKHalf}{0.0}
+\newcommand{\SweepMeanchunkFixedEightKM}{7.9}
+\newcommand{\SweepMeanchunkFixedFourK}{4.0 (4.0--4.0)}
+\newcommand{\SweepMeanchunkFixedFourKHalf}{0.0}
+\newcommand{\SweepMeanchunkFixedFourKM}{4.0}
+\newcommand{\SweepMeanchunkFixedOneTwentyEightK}{116.4 (115.8--117.0)}
+\newcommand{\SweepMeanchunkFixedOneTwentyEightKHalf}{0.6}
+\newcommand{\SweepMeanchunkFixedOneTwentyEightKM}{116.4}
+\newcommand{\SweepMeanchunkFixedSixteenK}{15.8 (15.7--15.8)}
+\newcommand{\SweepMeanchunkFixedSixteenKHalf}{0.0}
+\newcommand{\SweepMeanchunkFixedSixteenKM}{15.8}
+\newcommand{\SweepMeanchunkFixedSixtyFourK}{60.0 (59.7--60.3)}
+\newcommand{\SweepMeanchunkFixedSixtyFourKHalf}{0.3}
+\newcommand{\SweepMeanchunkFixedSixtyFourKM}{60.0}
+\newcommand{\SweepMeanchunkFixedThirtyTwoK}{31.1 (31.1--31.2)}
+\newcommand{\SweepMeanchunkFixedThirtyTwoKHalf}{0.1}
+\newcommand{\SweepMeanchunkFixedThirtyTwoKM}{31.1}
+\newcommand{\SweepMeanchunkFixedTwoK}{2.0 (2.0--2.0)}
+\newcommand{\SweepMeanchunkFixedTwoKHalf}{0.0}
+\newcommand{\SweepMeanchunkFixedTwoKM}{2.0}
+\newcommand{\SweepMeanchunkRabinEightK}{8.0 (7.9--8.2)}
+\newcommand{\SweepMeanchunkRabinEightKHalf}{0.1}
+\newcommand{\SweepMeanchunkRabinEightKM}{8.0}
+\newcommand{\SweepMeanchunkRabinFourK}{4.0 (4.0--4.1)}
+\newcommand{\SweepMeanchunkRabinFourKHalf}{0.0}
+\newcommand{\SweepMeanchunkRabinFourKM}{4.0}
+\newcommand{\SweepMeanchunkRabinSixteenK}{16.1 (15.7--16.5)}
+\newcommand{\SweepMeanchunkRabinSixteenKHalf}{0.4}
+\newcommand{\SweepMeanchunkRabinSixteenKM}{16.1}
+\newcommand{\SweepMeanchunkRabinSixtyFourK}{60.9 (58.0--63.8)}
+\newcommand{\SweepMeanchunkRabinSixtyFourKHalf}{2.9}
+\newcommand{\SweepMeanchunkRabinSixtyFourKM}{60.9}
+\newcommand{\SweepMeanchunkWhole}{751.4 (739.7--763.1)}
+\newcommand{\SweepMeanchunkWholeHalf}{11.7}
+\newcommand{\SweepMeanchunkWholeM}{751.4}
+\newcommand{\SweepNetBinCdcEightK}{2.77 (2.50--3.03)}
+\newcommand{\SweepNetBinCdcEightKHalf}{0.27}
+\newcommand{\SweepNetBinCdcEightKM}{2.77}
+\newcommand{\SweepNetBinCdcFourK}{2.87 (2.59--3.15)}
+\newcommand{\SweepNetBinCdcFourKHalf}{0.28}
+\newcommand{\SweepNetBinCdcFourKM}{2.87}
+\newcommand{\SweepNetBinCdcOneTwentyEightK}{1.75 (1.60--1.90)}
+\newcommand{\SweepNetBinCdcOneTwentyEightKHalf}{0.15}
+\newcommand{\SweepNetBinCdcOneTwentyEightKM}{1.75}
+\newcommand{\SweepNetBinCdcSixteenK}{2.57 (2.34--2.79)}
+\newcommand{\SweepNetBinCdcSixteenKHalf}{0.23}
+\newcommand{\SweepNetBinCdcSixteenKM}{2.57}
+\newcommand{\SweepNetBinCdcSixtyFourK}{2.00 (1.83--2.17)}
+\newcommand{\SweepNetBinCdcSixtyFourKHalf}{0.17}
+\newcommand{\SweepNetBinCdcSixtyFourKM}{2.00}
+\newcommand{\SweepNetBinCdcThirtyTwoK}{2.28 (2.09--2.47)}
+\newcommand{\SweepNetBinCdcThirtyTwoKHalf}{0.19}
+\newcommand{\SweepNetBinCdcThirtyTwoKM}{2.28}
+\newcommand{\SweepNetBinCdcTwoK}{2.88 (2.60--3.17)}
+\newcommand{\SweepNetBinCdcTwoKHalf}{0.29}
+\newcommand{\SweepNetBinCdcTwoKM}{2.88}
+\newcommand{\SweepNetBinCdcmEightK}{2.81 (2.53--3.09)}
+\newcommand{\SweepNetBinCdcmEightKHalf}{0.28}
+\newcommand{\SweepNetBinCdcmEightKM}{2.81}
+\newcommand{\SweepNetBinCdcmFourK}{2.88 (2.60--3.16)}
+\newcommand{\SweepNetBinCdcmFourKHalf}{0.28}
+\newcommand{\SweepNetBinCdcmFourKM}{2.88}
+\newcommand{\SweepNetBinCdcmSixteenK}{2.65 (2.42--2.88)}
+\newcommand{\SweepNetBinCdcmSixteenKHalf}{0.23}
+\newcommand{\SweepNetBinCdcmSixteenKM}{2.65}
+\newcommand{\SweepNetBinCdcmSixtyFourK}{2.09 (1.91--2.27)}
+\newcommand{\SweepNetBinCdcmSixtyFourKHalf}{0.18}
+\newcommand{\SweepNetBinCdcmSixtyFourKM}{2.09}
+\newcommand{\SweepNetBinFastcdcEightK}{2.79 (2.53--3.06)}
+\newcommand{\SweepNetBinFastcdcEightKHalf}{0.27}
+\newcommand{\SweepNetBinFastcdcEightKM}{2.79}
+\newcommand{\SweepNetBinFastcdcFourK}{2.85 (2.57--3.13)}
+\newcommand{\SweepNetBinFastcdcFourKHalf}{0.28}
+\newcommand{\SweepNetBinFastcdcFourKM}{2.85}
+\newcommand{\SweepNetBinFastcdcSixteenK}{2.62 (2.36--2.87)}
+\newcommand{\SweepNetBinFastcdcSixteenKHalf}{0.26}
+\newcommand{\SweepNetBinFastcdcSixteenKM}{2.62}
+\newcommand{\SweepNetBinFastcdcSixtyFourK}{2.13 (1.95--2.32)}
+\newcommand{\SweepNetBinFastcdcSixtyFourKHalf}{0.19}
+\newcommand{\SweepNetBinFastcdcSixtyFourKM}{2.13}
+\newcommand{\SweepNetBinFixedEightK}{2.04 (1.84--2.24)}
+\newcommand{\SweepNetBinFixedEightKHalf}{0.20}
+\newcommand{\SweepNetBinFixedEightKM}{2.04}
+\newcommand{\SweepNetBinFixedFourK}{2.04 (1.84--2.24)}
+\newcommand{\SweepNetBinFixedFourKHalf}{0.20}
+\newcommand{\SweepNetBinFixedFourKM}{2.04}
+\newcommand{\SweepNetBinFixedOneTwentyEightK}{1.70 (1.56--1.83)}
+\newcommand{\SweepNetBinFixedOneTwentyEightKHalf}{0.13}
+\newcommand{\SweepNetBinFixedOneTwentyEightKM}{1.70}
+\newcommand{\SweepNetBinFixedSixteenK}{2.00 (1.81--2.20)}
+\newcommand{\SweepNetBinFixedSixteenKHalf}{0.19}
+\newcommand{\SweepNetBinFixedSixteenKM}{2.00}
+\newcommand{\SweepNetBinFixedSixtyFourK}{1.84 (1.68--1.99)}
+\newcommand{\SweepNetBinFixedSixtyFourKHalf}{0.15}
+\newcommand{\SweepNetBinFixedSixtyFourKM}{1.84}
+\newcommand{\SweepNetBinFixedThirtyTwoK}{1.94 (1.76--2.11)}
+\newcommand{\SweepNetBinFixedThirtyTwoKHalf}{0.18}
+\newcommand{\SweepNetBinFixedThirtyTwoKM}{1.94}
+\newcommand{\SweepNetBinFixedTwoK}{2.03 (1.83--2.22)}
+\newcommand{\SweepNetBinFixedTwoKHalf}{0.20}
+\newcommand{\SweepNetBinFixedTwoKM}{2.03}
+\newcommand{\SweepNetBinRabinEightK}{2.82 (2.56--3.08)}
+\newcommand{\SweepNetBinRabinEightKHalf}{0.26}
+\newcommand{\SweepNetBinRabinEightKM}{2.82}
+\newcommand{\SweepNetBinRabinFourK}{2.89 (2.60--3.18)}
+\newcommand{\SweepNetBinRabinFourKHalf}{0.29}
+\newcommand{\SweepNetBinRabinFourKM}{2.89}
+\newcommand{\SweepNetBinRabinSixteenK}{2.66 (2.42--2.90)}
+\newcommand{\SweepNetBinRabinSixteenKHalf}{0.24}
+\newcommand{\SweepNetBinRabinSixteenKM}{2.66}
+\newcommand{\SweepNetBinRabinSixtyFourK}{2.16 (1.96--2.35)}
+\newcommand{\SweepNetBinRabinSixtyFourKHalf}{0.20}
+\newcommand{\SweepNetBinRabinSixtyFourKM}{2.16}
+\newcommand{\SweepNetBinWhole}{1.17 (1.09--1.24)}
+\newcommand{\SweepNetBinWholeHalf}{0.08}
+\newcommand{\SweepNetBinWholeM}{1.17}
+\newcommand{\SweepNetCdcEightK}{2.74 (2.48--3.00)}
+\newcommand{\SweepNetCdcEightKHalf}{0.26}
+\newcommand{\SweepNetCdcEightKM}{2.74}
+\newcommand{\SweepNetCdcFourK}{2.81 (2.54--3.09)}
+\newcommand{\SweepNetCdcFourKHalf}{0.27}
+\newcommand{\SweepNetCdcFourKM}{2.81}
+\newcommand{\SweepNetCdcOneTwentyEightK}{1.75 (1.60--1.90)}
+\newcommand{\SweepNetCdcOneTwentyEightKHalf}{0.15}
+\newcommand{\SweepNetCdcOneTwentyEightKM}{1.75}
+\newcommand{\SweepNetCdcSixteenK}{2.55 (2.33--2.78)}
+\newcommand{\SweepNetCdcSixteenKHalf}{0.22}
+\newcommand{\SweepNetCdcSixteenKM}{2.55}
+\newcommand{\SweepNetCdcSixtyFourK}{2.00 (1.82--2.17)}
+\newcommand{\SweepNetCdcSixtyFourKHalf}{0.17}
+\newcommand{\SweepNetCdcSixtyFourKM}{2.00}
+\newcommand{\SweepNetCdcThirtyTwoK}{2.28 (2.09--2.47)}
+\newcommand{\SweepNetCdcThirtyTwoKHalf}{0.19}
+\newcommand{\SweepNetCdcThirtyTwoKM}{2.28}
+\newcommand{\SweepNetCdcTwoK}{2.77 (2.50--3.05)}
+\newcommand{\SweepNetCdcTwoKHalf}{0.27}
+\newcommand{\SweepNetCdcTwoKM}{2.77}
+\newcommand{\SweepNetCdcmEightK}{2.78 (2.50--3.05)}
+\newcommand{\SweepNetCdcmEightKHalf}{0.27}
+\newcommand{\SweepNetCdcmEightKM}{2.78}
+\newcommand{\SweepNetCdcmFourK}{2.81 (2.54--3.08)}
+\newcommand{\SweepNetCdcmFourKHalf}{0.27}
+\newcommand{\SweepNetCdcmFourKM}{2.81}
+\newcommand{\SweepNetCdcmSixteenK}{2.63 (2.40--2.86)}
+\newcommand{\SweepNetCdcmSixteenKHalf}{0.23}
+\newcommand{\SweepNetCdcmSixteenKM}{2.63}
+\newcommand{\SweepNetCdcmSixtyFourK}{2.09 (1.91--2.26)}
+\newcommand{\SweepNetCdcmSixtyFourKHalf}{0.18}
+\newcommand{\SweepNetCdcmSixtyFourKM}{2.09}
+\newcommand{\SweepNetFastcdcEightK}{2.76 (2.50--3.02)}
+\newcommand{\SweepNetFastcdcEightKHalf}{0.26}
+\newcommand{\SweepNetFastcdcEightKM}{2.76}
+\newcommand{\SweepNetFastcdcFourK}{2.79 (2.52--3.06)}
+\newcommand{\SweepNetFastcdcFourKHalf}{0.27}
+\newcommand{\SweepNetFastcdcFourKM}{2.79}
+\newcommand{\SweepNetFastcdcSixteenK}{2.60 (2.35--2.86)}
+\newcommand{\SweepNetFastcdcSixteenKHalf}{0.26}
+\newcommand{\SweepNetFastcdcSixteenKM}{2.60}
+\newcommand{\SweepNetFastcdcSixtyFourK}{2.13 (1.94--2.32)}
+\newcommand{\SweepNetFastcdcSixtyFourKHalf}{0.19}
+\newcommand{\SweepNetFastcdcSixtyFourKM}{2.13}
+\newcommand{\SweepNetFixedEightK}{2.02 (1.82--2.21)}
+\newcommand{\SweepNetFixedEightKHalf}{0.20}
+\newcommand{\SweepNetFixedEightKM}{2.02}
+\newcommand{\SweepNetFixedFourK}{2.01 (1.82--2.20)}
+\newcommand{\SweepNetFixedFourKHalf}{0.19}
+\newcommand{\SweepNetFixedFourKM}{2.01}
+\newcommand{\SweepNetFixedOneTwentyEightK}{1.69 (1.56--1.83)}
+\newcommand{\SweepNetFixedOneTwentyEightKHalf}{0.13}
+\newcommand{\SweepNetFixedOneTwentyEightKM}{1.69}
+\newcommand{\SweepNetFixedSixteenK}{1.99 (1.80--2.19)}
+\newcommand{\SweepNetFixedSixteenKHalf}{0.19}
+\newcommand{\SweepNetFixedSixteenKM}{1.99}
+\newcommand{\SweepNetFixedSixtyFourK}{1.84 (1.68--1.99)}
+\newcommand{\SweepNetFixedSixtyFourKHalf}{0.15}
+\newcommand{\SweepNetFixedSixtyFourKM}{1.84}
+\newcommand{\SweepNetFixedThirtyTwoK}{1.93 (1.76--2.11)}
+\newcommand{\SweepNetFixedThirtyTwoKHalf}{0.18}
+\newcommand{\SweepNetFixedThirtyTwoKM}{1.93}
+\newcommand{\SweepNetFixedTwoK}{1.96 (1.77--2.15)}
+\newcommand{\SweepNetFixedTwoKHalf}{0.19}
+\newcommand{\SweepNetFixedTwoKM}{1.96}
+\newcommand{\SweepNetRabinEightK}{2.78 (2.53--3.04)}
+\newcommand{\SweepNetRabinEightKHalf}{0.26}
+\newcommand{\SweepNetRabinEightKM}{2.78}
+\newcommand{\SweepNetRabinFourK}{2.82 (2.54--3.10)}
+\newcommand{\SweepNetRabinFourKHalf}{0.28}
+\newcommand{\SweepNetRabinFourKM}{2.82}
+\newcommand{\SweepNetRabinSixteenK}{2.64 (2.40--2.88)}
+\newcommand{\SweepNetRabinSixteenKHalf}{0.24}
+\newcommand{\SweepNetRabinSixteenKM}{2.64}
+\newcommand{\SweepNetRabinSixtyFourK}{2.15 (1.96--2.35)}
+\newcommand{\SweepNetRabinSixtyFourKHalf}{0.20}
+\newcommand{\SweepNetRabinSixtyFourKM}{2.15}
+\newcommand{\SweepNetWhole}{1.17 (1.09--1.24)}
+\newcommand{\SweepNetWholeHalf}{0.08}
+\newcommand{\SweepNetWholeM}{1.17}
+\newcommand{\SweepPackCdcEightK}{2.73 (2.47--2.99)}
+\newcommand{\SweepPackCdcEightKHalf}{0.26}
+\newcommand{\SweepPackCdcEightKM}{2.73}
+\newcommand{\SweepPackCdcFourK}{2.79 (2.52--3.06)}
+\newcommand{\SweepPackCdcFourKHalf}{0.27}
+\newcommand{\SweepPackCdcFourKM}{2.79}
+\newcommand{\SweepPackCdcOneTwentyEightK}{1.75 (1.60--1.90)}
+\newcommand{\SweepPackCdcOneTwentyEightKHalf}{0.15}
+\newcommand{\SweepPackCdcOneTwentyEightKM}{1.75}
+\newcommand{\SweepPackCdcSixteenK}{2.55 (2.32--2.77)}
+\newcommand{\SweepPackCdcSixteenKHalf}{0.22}
+\newcommand{\SweepPackCdcSixteenKM}{2.55}
+\newcommand{\SweepPackCdcSixtyFourK}{2.00 (1.82--2.17)}
+\newcommand{\SweepPackCdcSixtyFourKHalf}{0.17}
+\newcommand{\SweepPackCdcSixtyFourKM}{2.00}
+\newcommand{\SweepPackCdcThirtyTwoK}{2.28 (2.09--2.47)}
+\newcommand{\SweepPackCdcThirtyTwoKHalf}{0.19}
+\newcommand{\SweepPackCdcThirtyTwoKM}{2.28}
+\newcommand{\SweepPackCdcTwoK}{2.73 (2.46--3.00)}
+\newcommand{\SweepPackCdcTwoKHalf}{0.27}
+\newcommand{\SweepPackCdcTwoKM}{2.73}
+\newcommand{\SweepPackCdcmEightK}{2.76 (2.49--3.03)}
+\newcommand{\SweepPackCdcmEightKHalf}{0.27}
+\newcommand{\SweepPackCdcmEightKM}{2.76}
+\newcommand{\SweepPackCdcmFourK}{2.78 (2.51--3.05)}
+\newcommand{\SweepPackCdcmFourKHalf}{0.27}
+\newcommand{\SweepPackCdcmFourKM}{2.78}
+\newcommand{\SweepPackCdcmSixteenK}{2.63 (2.40--2.86)}
+\newcommand{\SweepPackCdcmSixteenKHalf}{0.23}
+\newcommand{\SweepPackCdcmSixteenKM}{2.63}
+\newcommand{\SweepPackCdcmSixtyFourK}{2.09 (1.91--2.26)}
+\newcommand{\SweepPackCdcmSixtyFourKHalf}{0.18}
+\newcommand{\SweepPackCdcmSixtyFourKM}{2.09}
+\newcommand{\SweepPackFastcdcEightK}{2.74 (2.48--3.00)}
+\newcommand{\SweepPackFastcdcEightKHalf}{0.26}
+\newcommand{\SweepPackFastcdcEightKM}{2.74}
+\newcommand{\SweepPackFastcdcFourK}{2.76 (2.49--3.03)}
+\newcommand{\SweepPackFastcdcFourKHalf}{0.27}
+\newcommand{\SweepPackFastcdcFourKM}{2.76}
+\newcommand{\SweepPackFastcdcSixteenK}{2.59 (2.34--2.85)}
+\newcommand{\SweepPackFastcdcSixteenKHalf}{0.26}
+\newcommand{\SweepPackFastcdcSixteenKM}{2.59}
+\newcommand{\SweepPackFastcdcSixtyFourK}{2.13 (1.94--2.31)}
+\newcommand{\SweepPackFastcdcSixtyFourKHalf}{0.19}
+\newcommand{\SweepPackFastcdcSixtyFourKM}{2.13}
+\newcommand{\SweepPackFixedEightK}{2.01 (1.81--2.20)}
+\newcommand{\SweepPackFixedEightKHalf}{0.19}
+\newcommand{\SweepPackFixedEightKM}{2.01}
+\newcommand{\SweepPackFixedFourK}{1.99 (1.80--2.18)}
+\newcommand{\SweepPackFixedFourKHalf}{0.19}
+\newcommand{\SweepPackFixedFourKM}{1.99}
+\newcommand{\SweepPackFixedOneTwentyEightK}{1.69 (1.56--1.82)}
+\newcommand{\SweepPackFixedOneTwentyEightKHalf}{0.13}
+\newcommand{\SweepPackFixedOneTwentyEightKM}{1.69}
+\newcommand{\SweepPackFixedSixteenK}{1.99 (1.80--2.18)}
+\newcommand{\SweepPackFixedSixteenKHalf}{0.19}
+\newcommand{\SweepPackFixedSixteenKM}{1.99}
+\newcommand{\SweepPackFixedSixtyFourK}{1.83 (1.68--1.99)}
+\newcommand{\SweepPackFixedSixtyFourKHalf}{0.15}
+\newcommand{\SweepPackFixedSixtyFourKM}{1.83}
+\newcommand{\SweepPackFixedThirtyTwoK}{1.93 (1.75--2.10)}
+\newcommand{\SweepPackFixedThirtyTwoKHalf}{0.17}
+\newcommand{\SweepPackFixedThirtyTwoKM}{1.93}
+\newcommand{\SweepPackFixedTwoK}{1.92 (1.74--2.10)}
+\newcommand{\SweepPackFixedTwoKHalf}{0.18}
+\newcommand{\SweepPackFixedTwoKM}{1.92}
+\newcommand{\SweepPackRabinEightK}{2.77 (2.51--3.02)}
+\newcommand{\SweepPackRabinEightKHalf}{0.26}
+\newcommand{\SweepPackRabinEightKM}{2.77}
+\newcommand{\SweepPackRabinFourK}{2.79 (2.51--3.07)}
+\newcommand{\SweepPackRabinFourKHalf}{0.28}
+\newcommand{\SweepPackRabinFourKM}{2.79}
+\newcommand{\SweepPackRabinSixteenK}{2.64 (2.40--2.88)}
+\newcommand{\SweepPackRabinSixteenKHalf}{0.24}
+\newcommand{\SweepPackRabinSixteenKM}{2.64}
+\newcommand{\SweepPackRabinSixtyFourK}{2.15 (1.95--2.35)}
+\newcommand{\SweepPackRabinSixtyFourKHalf}{0.20}
+\newcommand{\SweepPackRabinSixtyFourKM}{2.15}
+\newcommand{\SweepPackWhole}{1.16 (1.09--1.24)}
+\newcommand{\SweepPackWholeHalf}{0.08}
+\newcommand{\SweepPackWholeM}{1.16}
+\newcommand{\SweepPairedCdcEightKVsFixedEightK}{0.72 (0.54--0.90)}
+\newcommand{\SweepPairedCdcEightKVsFixedEightKHalf}{0.18}
+\newcommand{\SweepPairedCdcEightKVsFixedEightKM}{0.72}
+\newcommand{\SweepPairedCdcFourKVsFixedFourK}{0.80 (0.59--1.02)}
+\newcommand{\SweepPairedCdcFourKVsFixedFourKHalf}{0.21}
+\newcommand{\SweepPairedCdcFourKVsFixedFourKM}{0.80}
+\newcommand{\SweepPairedCdcSixteenKVsFixedSixteenK}{0.56 (0.41--0.70)}
+\newcommand{\SweepPairedCdcSixteenKVsFixedSixteenKHalf}{0.14}
+\newcommand{\SweepPairedCdcSixteenKVsFixedSixteenKM}{0.56}
+\newcommand{\SweepPairedCdcmEightKVsCdcEightK}{0.04 (0.01--0.06)}
+\newcommand{\SweepPairedCdcmEightKVsCdcEightKHalf}{0.02}
+\newcommand{\SweepPairedCdcmEightKVsCdcEightKM}{0.04}
+\newcommand{\SweepPairedCdcmEightKVsFixedEightK}{0.76 (0.56--0.95)}
+\newcommand{\SweepPairedCdcmEightKVsFixedEightKHalf}{0.20}
+\newcommand{\SweepPairedCdcmEightKVsFixedEightKM}{0.76}
+\newcommand{\SweepPairedCdcmFourKVsFixedFourK}{0.80 (0.59--1.01)}
+\newcommand{\SweepPairedCdcmFourKVsFixedFourKHalf}{0.21}
+\newcommand{\SweepPairedCdcmFourKVsFixedFourKM}{0.80}
+\newcommand{\SweepPairedCdcmSixteenKVsFixedSixteenK}{0.64 (0.49--0.79)}
+\newcommand{\SweepPairedCdcmSixteenKVsFixedSixteenKHalf}{0.15}
+\newcommand{\SweepPairedCdcmSixteenKVsFixedSixteenKM}{0.64}
+\newcommand{\SweepPairedCdcmSixtyFourKVsFixedSixtyFourK}{0.25 (0.17--0.33)}
+\newcommand{\SweepPairedCdcmSixtyFourKVsFixedSixtyFourKHalf}{0.08}
+\newcommand{\SweepPairedCdcmSixtyFourKVsFixedSixtyFourKM}{0.25}
+\newcommand{\SweepPairedFastcdcEightKVsFixedEightK}{0.74 (0.56--0.92)}
+\newcommand{\SweepPairedFastcdcEightKVsFixedEightKHalf}{0.18}
+\newcommand{\SweepPairedFastcdcEightKVsFixedEightKM}{0.74}
+\newcommand{\SweepPairedFastcdcSixtyFourKVsFixedSixtyFourK}{0.29 (0.25--0.34)}
+\newcommand{\SweepPairedFastcdcSixtyFourKVsFixedSixtyFourKHalf}{0.05}
+\newcommand{\SweepPairedFastcdcSixtyFourKVsFixedSixtyFourKM}{0.29}
+\newcommand{\SweepPairedRabinEightKVsFixedEightK}{0.76 (0.58--0.95)}
+\newcommand{\SweepPairedRabinEightKVsFixedEightKHalf}{0.19}
+\newcommand{\SweepPairedRabinEightKVsFixedEightKM}{0.76}
+\newcommand{\SweepPairedRabinSixtyFourKVsFixedSixtyFourK}{0.32 (0.20--0.43)}
+\newcommand{\SweepPairedRabinSixtyFourKVsFixedSixtyFourKHalf}{0.11}
+\newcommand{\SweepPairedRabinSixtyFourKVsFixedSixtyFourKM}{0.32}
+\newcommand{\SweepPairedallocCdcmEightKVsFixedEightK}{0.25 (0.08--0.42)}
+\newcommand{\SweepPairedallocCdcmEightKVsFixedEightKHalf}{0.17}
+\newcommand{\SweepPairedallocCdcmEightKVsFixedEightKM}{0.25}
+\newcommand{\SweepPairedallocCdcmFourKVsFixedFourK}{-0.08 (-0.25--0.08)}
+\newcommand{\SweepPairedallocCdcmFourKVsFixedFourKHalf}{0.16}
+\newcommand{\SweepPairedallocCdcmFourKVsFixedFourKM}{-0.08}
+\newcommand{\SweepPairedallocCdcmSixtyFourKVsFixedSixtyFourK}{0.19 (0.12--0.27)}
+\newcommand{\SweepPairedallocCdcmSixtyFourKVsFixedSixtyFourKHalf}{0.08}
+\newcommand{\SweepPairedallocCdcmSixtyFourKVsFixedSixtyFourKM}{0.19}
+\newcommand{\SweepPairedpackCdcmEightKVsFixedEightK}{0.75 (0.56--0.95)}
+\newcommand{\SweepPairedpackCdcmEightKVsFixedEightKHalf}{0.20}
+\newcommand{\SweepPairedpackCdcmEightKVsFixedEightKM}{0.75}
+\newcommand{\SweepPairedpackCdcmFourKVsFixedFourK}{0.79 (0.59--1.00)}
+\newcommand{\SweepPairedpackCdcmFourKVsFixedFourKHalf}{0.21}
+\newcommand{\SweepPairedpackCdcmFourKVsFixedFourKM}{0.79}
+\newcommand{\SweepPairedpackCdcmSixtyFourKVsFixedSixtyFourK}{0.25 (0.17--0.33)}
+\newcommand{\SweepPairedpackCdcmSixtyFourKVsFixedSixtyFourKHalf}{0.08}
+\newcommand{\SweepPairedpackCdcmSixtyFourKVsFixedSixtyFourKM}{0.25}
+\newcommand{\TenantPenaltyIdenticalZeroPFive}{59 (56--61)}
+\newcommand{\TenantPenaltyIdenticalZeroPFiveHalf}{3}
+\newcommand{\TenantPenaltyIdenticalZeroPFiveM}{59}
+\newcommand{\TenantPenaltyIdenticalZeroPSevenFive}{93 (87--99)}
+\newcommand{\TenantPenaltyIdenticalZeroPSevenFiveHalf}{6}
+\newcommand{\TenantPenaltyIdenticalZeroPSevenFiveM}{93}
+\newcommand{\TenantPenaltyIdenticalZeroPTwoFive}{36 (34--38)}
+\newcommand{\TenantPenaltyIdenticalZeroPTwoFiveHalf}{2}
+\newcommand{\TenantPenaltyIdenticalZeroPTwoFiveM}{36}
+\newcommand{\TenantPenaltyIdenticalZeroPZero}{0 (0--0)}
+\newcommand{\TenantPenaltyIdenticalZeroPZeroHalf}{0}
+\newcommand{\TenantPenaltyIdenticalZeroPZeroM}{0}
+\newcommand{\TenantPenaltyRandomZeroPFive}{49 (47--51)}
+\newcommand{\TenantPenaltyRandomZeroPFiveHalf}{2}
+\newcommand{\TenantPenaltyRandomZeroPFiveM}{49}
+\newcommand{\TenantPenaltyRandomZeroPSevenFive}{86 (75--96)}
+\newcommand{\TenantPenaltyRandomZeroPSevenFiveHalf}{10}
+\newcommand{\TenantPenaltyRandomZeroPSevenFiveM}{86}
+\newcommand{\TenantPenaltyRandomZeroPTwoFive}{25 (23--26)}
+\newcommand{\TenantPenaltyRandomZeroPTwoFiveHalf}{2}
+\newcommand{\TenantPenaltyRandomZeroPTwoFiveM}{25}
+\newcommand{\TenantPenaltyRandomZeroPZero}{0 (0--0)}
+\newcommand{\TenantPenaltyRandomZeroPZeroHalf}{0}
+\newcommand{\TenantPenaltyRandomZeroPZeroM}{0}
+\newcommand{\ThrCdcEightK}{32.0 (30.6--33.5)}
+\newcommand{\ThrCdcEightKBin}{31.6 (28.1--35.1)}
+\newcommand{\ThrCdcEightKBinHalf}{3.5}
+\newcommand{\ThrCdcEightKBinM}{31.6}
+\newcommand{\ThrCdcEightKHalf}{1.4}
+\newcommand{\ThrCdcEightKM}{32.0}
+\newcommand{\ThrCdcFourK}{19.9 (18.0--21.9)}
+\newcommand{\ThrCdcFourKHalf}{1.9}
+\newcommand{\ThrCdcFourKM}{19.9}
+\newcommand{\ThrCdcSixteenK}{45.7 (41.1--50.2)}
+\newcommand{\ThrCdcSixteenKHalf}{4.6}
+\newcommand{\ThrCdcSixteenKM}{45.7}
+\newcommand{\ThrCdcSixtyFourK}{68.0 (63.0--73.0)}
+\newcommand{\ThrCdcSixtyFourKHalf}{5.0}
+\newcommand{\ThrCdcSixtyFourKM}{68.0}
+\newcommand{\ThrCdcmEightK}{27.8 (25.3--30.2)}
+\newcommand{\ThrCdcmEightKHalf}{2.4}
+\newcommand{\ThrCdcmEightKM}{27.8}
+\newcommand{\ThrFastcdcEightK}{27.4 (25.2--29.5)}
+\newcommand{\ThrFastcdcEightKHalf}{2.1}
+\newcommand{\ThrFastcdcEightKM}{27.4}
+\newcommand{\ThrFixedEightK}{28.5 (26.6--30.4)}
+\newcommand{\ThrFixedEightKHalf}{1.9}
+\newcommand{\ThrFixedEightKM}{28.5}
+\newcommand{\ThrFixedFourK}{13.7 (11.0--16.5)}
+\newcommand{\ThrFixedFourKHalf}{2.7}
+\newcommand{\ThrFixedFourKM}{13.7}
+\newcommand{\ThrFixedSixteenK}{45.9 (42.8--49.0)}
+\newcommand{\ThrFixedSixteenKHalf}{3.1}
+\newcommand{\ThrFixedSixteenKM}{45.9}
+\newcommand{\ThrFixedSixtyFourK}{144.0 (132.5--155.6)}
+\newcommand{\ThrFixedSixtyFourKHalf}{11.5}
+\newcommand{\ThrFixedSixtyFourKM}{144.0}
+\newcommand{\ThrNone}{1515.6 (1275.0--1756.2)}
+\newcommand{\ThrNoneHalf}{240.6}
+\newcommand{\ThrNoneM}{1515.6}
+\newcommand{\ThrRabinEightK}{7.6 (7.2--8.0)}
+\newcommand{\ThrRabinEightKHalf}{0.4}
+\newcommand{\ThrRabinEightKM}{7.6}
+\newcommand{\ThrRatioCdcEightKOverNone}{0.0 (0.0--0.0)}
+\newcommand{\ThrRatioCdcEightKOverNoneHalf}{0.0}
+\newcommand{\ThrRatioCdcEightKOverNoneM}{0.0}
+\newcommand{\ThrRatioFixedEightKOverNone}{0.0 (0.0--0.0)}
+\newcommand{\ThrRatioFixedEightKOverNoneHalf}{0.0}
+\newcommand{\ThrRatioFixedEightKOverNoneM}{0.0}
+\newcommand{\ThrRatioWholeOverNone}{0.3 (0.2--0.3)}
+\newcommand{\ThrRatioWholeOverNoneHalf}{0.1}
+\newcommand{\ThrRatioWholeOverNoneM}{0.3}
+\newcommand{\ThrWhole}{408.1 (317.6--498.7)}
+\newcommand{\ThrWholeHalf}{90.6}
+\newcommand{\ThrWholeM}{408.1}
+\newcommand{\TotalTrials}{168}
+\newcommand{\VerifyOverheadCdcEightK}{4 (-3--11)}
+\newcommand{\VerifyOverheadCdcEightKBin}{2 (-5--9)}
+\newcommand{\VerifyOverheadCdcEightKBinHalf}{7}
+\newcommand{\VerifyOverheadCdcEightKBinM}{2}
+\newcommand{\VerifyOverheadCdcEightKHalf}{7}
+\newcommand{\VerifyOverheadCdcEightKM}{4}
+\newcommand{\VerifyOverheadCdcFourK}{-1 (-6--5)}
+\newcommand{\VerifyOverheadCdcFourKHalf}{6}
+\newcommand{\VerifyOverheadCdcFourKM}{-1}
+\newcommand{\VerifyOverheadCdcSixteenK}{6 (-0--13)}
+\newcommand{\VerifyOverheadCdcSixteenKHalf}{7}
+\newcommand{\VerifyOverheadCdcSixteenKM}{6}
+\newcommand{\VerifyOverheadCdcSixtyFourK}{14 (7--21)}
+\newcommand{\VerifyOverheadCdcSixtyFourKHalf}{7}
+\newcommand{\VerifyOverheadCdcSixtyFourKM}{14}
+\newcommand{\VerifyOverheadCdcmEightK}{6 (-3--15)}
+\newcommand{\VerifyOverheadCdcmEightKHalf}{9}
+\newcommand{\VerifyOverheadCdcmEightKM}{6}
+\newcommand{\VerifyOverheadFastcdcEightK}{4 (3--5)}
+\newcommand{\VerifyOverheadFastcdcEightKHalf}{1}
+\newcommand{\VerifyOverheadFastcdcEightKM}{4}
+\newcommand{\VerifyOverheadFixedEightK}{5 (-3--13)}
+\newcommand{\VerifyOverheadFixedEightKHalf}{8}
+\newcommand{\VerifyOverheadFixedEightKM}{5}
+\newcommand{\VerifyOverheadFixedFourK}{5 (-0--11)}
+\newcommand{\VerifyOverheadFixedFourKHalf}{6}
+\newcommand{\VerifyOverheadFixedFourKM}{5}
+\newcommand{\VerifyOverheadFixedSixteenK}{3 (-2--9)}
+\newcommand{\VerifyOverheadFixedSixteenKHalf}{6}
+\newcommand{\VerifyOverheadFixedSixteenKM}{3}
+\newcommand{\VerifyOverheadFixedSixtyFourK}{15 (8--23)}
+\newcommand{\VerifyOverheadFixedSixtyFourKHalf}{7}
+\newcommand{\VerifyOverheadFixedSixtyFourKM}{15}
+\newcommand{\VerifyOverheadRabinEightK}{4 (-1--9)}
+\newcommand{\VerifyOverheadRabinEightKHalf}{5}
+\newcommand{\VerifyOverheadRabinEightKM}{4}
+\newcommand{\VerifyOverheadWhole}{83 (68--98)}
+\newcommand{\VerifyOverheadWholeHalf}{15}
+\newcommand{\VerifyOverheadWholeM}{83}
+\newcommand{\WarmNoverifyThrCdcEightK}{45 (40--49)}
+\newcommand{\WarmNoverifyThrCdcEightKBin}{43 (39--46)}
+\newcommand{\WarmNoverifyThrCdcEightKBinHalf}{3}
+\newcommand{\WarmNoverifyThrCdcEightKBinM}{43}
+\newcommand{\WarmNoverifyThrCdcEightKHalf}{4}
+\newcommand{\WarmNoverifyThrCdcEightKM}{45}
+\newcommand{\WarmNoverifyThrCdcFourK}{22 (20--24)}
+\newcommand{\WarmNoverifyThrCdcFourKHalf}{2}
+\newcommand{\WarmNoverifyThrCdcFourKM}{22}
+\newcommand{\WarmNoverifyThrCdcSixteenK}{83 (67--99)}
+\newcommand{\WarmNoverifyThrCdcSixteenKHalf}{16}
+\newcommand{\WarmNoverifyThrCdcSixteenKM}{83}
+\newcommand{\WarmNoverifyThrCdcSixtyFourK}{285 (259--311)}
+\newcommand{\WarmNoverifyThrCdcSixtyFourKHalf}{26}
+\newcommand{\WarmNoverifyThrCdcSixtyFourKM}{285}
+\newcommand{\WarmNoverifyThrCdcmEightK}{36 (34--38)}
+\newcommand{\WarmNoverifyThrCdcmEightKHalf}{2}
+\newcommand{\WarmNoverifyThrCdcmEightKM}{36}
+\newcommand{\WarmNoverifyThrFastcdcEightK}{38 (37--40)}
+\newcommand{\WarmNoverifyThrFastcdcEightKHalf}{2}
+\newcommand{\WarmNoverifyThrFastcdcEightKM}{38}
+\newcommand{\WarmNoverifyThrFixedEightK}{35 (32--38)}
+\newcommand{\WarmNoverifyThrFixedEightKHalf}{3}
+\newcommand{\WarmNoverifyThrFixedEightKM}{35}
+\newcommand{\WarmNoverifyThrFixedFourK}{18 (17--19)}
+\newcommand{\WarmNoverifyThrFixedFourKHalf}{1}
+\newcommand{\WarmNoverifyThrFixedFourKM}{18}
+\newcommand{\WarmNoverifyThrFixedSixteenK}{71 (66--75)}
+\newcommand{\WarmNoverifyThrFixedSixteenKHalf}{5}
+\newcommand{\WarmNoverifyThrFixedSixteenKM}{71}
+\newcommand{\WarmNoverifyThrFixedSixtyFourK}{244 (223--266)}
+\newcommand{\WarmNoverifyThrFixedSixtyFourKHalf}{22}
+\newcommand{\WarmNoverifyThrFixedSixtyFourKM}{244}
+\newcommand{\WarmNoverifyThrRabinEightK}{35 (33--38)}
+\newcommand{\WarmNoverifyThrRabinEightKHalf}{2}
+\newcommand{\WarmNoverifyThrRabinEightKM}{35}
+\newcommand{\WarmNoverifyThrWhole}{1367 (1004--1730)}
+\newcommand{\WarmNoverifyThrWholeHalf}{363}
+\newcommand{\WarmNoverifyThrWholeM}{1367}
+\newcommand{\WarmVerifyThrCdcEightK}{43 (40--47)}
+\newcommand{\WarmVerifyThrCdcEightKBin}{42 (38--46)}
+\newcommand{\WarmVerifyThrCdcEightKBinHalf}{4}
+\newcommand{\WarmVerifyThrCdcEightKBinM}{42}
+\newcommand{\WarmVerifyThrCdcEightKHalf}{3}
+\newcommand{\WarmVerifyThrCdcEightKM}{43}
+\newcommand{\WarmVerifyThrCdcFourK}{22 (21--24)}
+\newcommand{\WarmVerifyThrCdcFourKHalf}{2}
+\newcommand{\WarmVerifyThrCdcFourKM}{22}
+\newcommand{\WarmVerifyThrCdcSixteenK}{78 (63--93)}
+\newcommand{\WarmVerifyThrCdcSixteenKHalf}{15}
+\newcommand{\WarmVerifyThrCdcSixteenKM}{78}
+\newcommand{\WarmVerifyThrCdcSixtyFourK}{251 (223--280)}
+\newcommand{\WarmVerifyThrCdcSixtyFourKHalf}{29}
+\newcommand{\WarmVerifyThrCdcSixtyFourKM}{251}
+\newcommand{\WarmVerifyThrCdcmEightK}{34 (31--37)}
+\newcommand{\WarmVerifyThrCdcmEightKHalf}{3}
+\newcommand{\WarmVerifyThrCdcmEightKM}{34}
+\newcommand{\WarmVerifyThrFastcdcEightK}{37 (35--38)}
+\newcommand{\WarmVerifyThrFastcdcEightKHalf}{1}
+\newcommand{\WarmVerifyThrFastcdcEightKM}{37}
+\newcommand{\WarmVerifyThrFixedEightK}{33 (28--38)}
+\newcommand{\WarmVerifyThrFixedEightKHalf}{5}
+\newcommand{\WarmVerifyThrFixedEightKM}{33}
+\newcommand{\WarmVerifyThrFixedFourK}{17 (16--19)}
+\newcommand{\WarmVerifyThrFixedFourKHalf}{2}
+\newcommand{\WarmVerifyThrFixedFourKM}{17}
+\newcommand{\WarmVerifyThrFixedSixteenK}{69 (65--72)}
+\newcommand{\WarmVerifyThrFixedSixteenKHalf}{3}
+\newcommand{\WarmVerifyThrFixedSixteenKM}{69}
+\newcommand{\WarmVerifyThrFixedSixtyFourK}{213 (191--235)}
+\newcommand{\WarmVerifyThrFixedSixtyFourKHalf}{22}
+\newcommand{\WarmVerifyThrFixedSixtyFourKM}{213}
+\newcommand{\WarmVerifyThrRabinEightK}{34 (32--35)}
+\newcommand{\WarmVerifyThrRabinEightKHalf}{2}
+\newcommand{\WarmVerifyThrRabinEightKM}{34}
+\newcommand{\WarmVerifyThrWhole}{747 (553--942)}
+\newcommand{\WarmVerifyThrWholeHalf}{194}
+\newcommand{\WarmVerifyThrWholeM}{747}

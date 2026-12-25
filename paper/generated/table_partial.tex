@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrr}
+\toprule
+Configuration & AUC / $A^{\ast}$, 25\% overlap & 50\% overlap & 75\% overlap & Receipt: deduplicated fraction at 0 / 25 / 50 / 75 / 100\%\\
+\midrule
+global{+}stats & 0.78 / 0.78 & 0.93 / 0.93 & 0.98 / 0.98 & 0.00 / 0.21 / 0.46 / 0.71 / 1.00\\
+global{+}hidden & 0.78 / 0.78 & 0.94 / 0.94 & 0.99 / 0.99 & n/a\\
+global{+}constant-work & 0.49 / 0.51 & 0.47 / 0.53 & 0.44 / 0.56 & n/a\\
+global{+}random-threshold & 0.45 / 0.55 & 0.45 / 0.55 & 0.37 / 0.63 & n/a\\
+tenant-scoped & 0.55 / 0.55 & 0.51 / 0.51 & 0.47 / 0.53 & n/a\\
+\bottomrule
+\end{tabular}

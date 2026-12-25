@@ -1,0 +1,392 @@
+{
+ "layout_real": {
+  "finished": "2026-12-24T21:50:48-0800",
+  "quiet": 24,
+  "trials": 24
+ },
+ "layout_synthetic": {
+  "finished": "2026-12-24T21:20:01-0800",
+  "quiet": 96,
+  "trials": 96
+ },
+ "leakage_gate": {
+  "load_start": 10.67724609375
+ },
+ "leakage_load": {
+  "max": 15.75732421875,
+  "median": 10.6982421875,
+  "min": 7.48388671875,
+  "ncpu": 10,
+  "probes_per_level": 20,
+  "runs": 5,
+  "sizes": [
+   65536,
+   262144,
+   1048576
+  ]
+ },
+ "model_check": {
+  "alloc_excess_pct_max": 0.0,
+  "alloc_excess_pct_min": 0.0,
+  "apparent_all_equal": true,
+  "cases": 12,
+  "rows": [
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     26984448,
+     26984448
+    ],
+    "pack_chunk_bytes": [
+     26984154,
+     26984154
+    ],
+    "pack_manifest_alloc_bytes": [
+     397312,
+     397312
+    ],
+    "pack_manifest_bytes": [
+     396642,
+     396642
+    ],
+    "seed": 1,
+    "strategy": "fixed-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     19107840,
+     19107840
+    ],
+    "pack_chunk_bytes": [
+     19107051,
+     19107051
+    ],
+    "pack_manifest_alloc_bytes": [
+     401408,
+     401408
+    ],
+    "pack_manifest_bytes": [
+     399758,
+     399758
+    ],
+    "seed": 1,
+    "strategy": "cdcm-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     20795392,
+     20795392
+    ],
+    "pack_chunk_bytes": [
+     20792358,
+     20792358
+    ],
+    "pack_manifest_alloc_bytes": [
+     385024,
+     385024
+    ],
+    "pack_manifest_bytes": [
+     381224,
+     381224
+    ],
+    "seed": 2,
+    "strategy": "fixed-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     16359424,
+     16359424
+    ],
+    "pack_chunk_bytes": [
+     16356892,
+     16356892
+    ],
+    "pack_manifest_alloc_bytes": [
+     393216,
+     393216
+    ],
+    "pack_manifest_bytes": [
+     391991,
+     391991
+    ],
+    "seed": 2,
+    "strategy": "cdcm-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     26509312,
+     26509312
+    ],
+    "pack_chunk_bytes": [
+     26506454,
+     26506454
+    ],
+    "pack_manifest_alloc_bytes": [
+     417792,
+     417792
+    ],
+    "pack_manifest_bytes": [
+     414222,
+     414222
+    ],
+    "seed": 3,
+    "strategy": "fixed-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     18968576,
+     18968576
+    ],
+    "pack_chunk_bytes": [
+     18966038,
+     18966038
+    ],
+    "pack_manifest_alloc_bytes": [
+     425984,
+     425984
+    ],
+    "pack_manifest_bytes": [
+     422481,
+     422481
+    ],
+    "seed": 3,
+    "strategy": "cdcm-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     24223744,
+     24223744
+    ],
+    "pack_chunk_bytes": [
+     24220112,
+     24220112
+    ],
+    "pack_manifest_alloc_bytes": [
+     409600,
+     409600
+    ],
+    "pack_manifest_bytes": [
+     408706,
+     408706
+    ],
+    "seed": 4,
+    "strategy": "fixed-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     18632704,
+     18632704
+    ],
+    "pack_chunk_bytes": [
+     18632474,
+     18632474
+    ],
+    "pack_manifest_alloc_bytes": [
+     417792,
+     417792
+    ],
+    "pack_manifest_bytes": [
+     415597,
+     415597
+    ],
+    "seed": 4,
+    "strategy": "cdcm-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     23719936,
+     23719936
+    ],
+    "pack_chunk_bytes": [
+     23718398,
+     23718398
+    ],
+    "pack_manifest_alloc_bytes": [
+     405504,
+     405504
+    ],
+    "pack_manifest_bytes": [
+     403366,
+     403366
+    ],
+    "seed": 5,
+    "strategy": "fixed-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     17055744,
+     17055744
+    ],
+    "pack_chunk_bytes": [
+     17055529,
+     17055529
+    ],
+    "pack_manifest_alloc_bytes": [
+     409600,
+     409600
+    ],
+    "pack_manifest_bytes": [
+     407997,
+     407997
+    ],
+    "seed": 5,
+    "strategy": "cdcm-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     23384064,
+     23384064
+    ],
+    "pack_chunk_bytes": [
+     23381263,
+     23381263
+    ],
+    "pack_manifest_alloc_bytes": [
+     352256,
+     352256
+    ],
+    "pack_manifest_bytes": [
+     350408,
+     350408
+    ],
+    "seed": 6,
+    "strategy": "fixed-8k"
+   },
+   {
+    "alloc_excess_pct": 0.0,
+    "apparent_equal": true,
+    "pack_chunk_alloc_bytes": [
+     15110144,
+     15110144
+    ],
+    "pack_chunk_bytes": [
+     15108208,
+     15108208
+    ],
+    "pack_manifest_alloc_bytes": [
+     360448,
+     360448
+    ],
+    "pack_manifest_bytes": [
+     357293,
+     357293
+    ],
+    "seed": 6,
+    "strategy": "cdcm-8k"
+   }
+  ]
+ },
+ "provenance": {
+  "layout_real": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+    "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+   },
+   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "layout_synthetic": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+    "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+   },
+   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "leakage_gate": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+    "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+   },
+   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "leakage_load": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+    "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+   },
+   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "model_check": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+    "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+   },
+   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "run": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+    "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+   },
+   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+   "study_path": "studies/05-content-addressable-storage"
+  }
+ },
+ "run": {
+  "finished": "2026-12-24T21:50:48-0800",
+  "which": [
+   "layout"
+  ]
+ }
+}

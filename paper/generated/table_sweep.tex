@@ -1,0 +1,33 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+Strategy & Ratio (chunks) & + JSON manifests & + binary manifests & Allocated, file per chunk & Allocated, packed & JSON manifest share (\%) & Mean unique chunk (KiB)\\
+\midrule
+cdc-2k & 2.985\,{\scriptsize$\pm$0.303} & 2.774\,{\scriptsize$\pm$0.274} & 2.884\,{\scriptsize$\pm$0.289} & 1.502\,{\scriptsize$\pm$0.154} & 2.731\,{\scriptsize$\pm$0.270} & 7.04\,{\scriptsize$\pm$0.33} & 2.5\,{\scriptsize$\pm$0.0}\\
+cdc-4k & 2.919\,{\scriptsize$\pm$0.289} & 2.813\,{\scriptsize$\pm$0.274} & 2.869\,{\scriptsize$\pm$0.282} & 2.037\,{\scriptsize$\pm$0.199} & 2.790\,{\scriptsize$\pm$0.272} & 3.61\,{\scriptsize$\pm$0.18} & 5.0\,{\scriptsize$\pm$0.1}\\
+cdc-8k & 2.791\,{\scriptsize$\pm$0.270} & 2.740\,{\scriptsize$\pm$0.263} & 2.767\,{\scriptsize$\pm$0.267} & 2.307\,{\scriptsize$\pm$0.223} & 2.728\,{\scriptsize$\pm$0.262} & 1.81\,{\scriptsize$\pm$0.11} & 9.9\,{\scriptsize$\pm$0.2}\\
+cdc-16k & 2.576\,{\scriptsize$\pm$0.227} & 2.553\,{\scriptsize$\pm$0.225} & 2.565\,{\scriptsize$\pm$0.226} & 2.318\,{\scriptsize$\pm$0.209} & 2.547\,{\scriptsize$\pm$0.224} & 0.86\,{\scriptsize$\pm$0.03} & 20.4\,{\scriptsize$\pm$0.5}\\
+cdc-32k & 2.288\,{\scriptsize$\pm$0.191} & 2.279\,{\scriptsize$\pm$0.190} & 2.284\,{\scriptsize$\pm$0.190} & 2.161\,{\scriptsize$\pm$0.178} & 2.276\,{\scriptsize$\pm$0.189} & 0.40\,{\scriptsize$\pm$0.04} & 41.6\,{\scriptsize$\pm$1.9}\\
+cdc-64k & 2.001\,{\scriptsize$\pm$0.174} & 1.997\,{\scriptsize$\pm$0.173} & 1.999\,{\scriptsize$\pm$0.174} & 1.936\,{\scriptsize$\pm$0.168} & 1.996\,{\scriptsize$\pm$0.173} & 0.20\,{\scriptsize$\pm$0.02} & 82.1\,{\scriptsize$\pm$5.9}\\
+cdc-128k & 1.752\,{\scriptsize$\pm$0.146} & 1.750\,{\scriptsize$\pm$0.146} & 1.751\,{\scriptsize$\pm$0.146} & 1.717\,{\scriptsize$\pm$0.143} & 1.749\,{\scriptsize$\pm$0.146} & 0.10\,{\scriptsize$\pm$0.01} & 154.6\,{\scriptsize$\pm$8.1}\\
+cdcm-4k & 2.942\,{\scriptsize$\pm$0.292} & 2.811\,{\scriptsize$\pm$0.273} & 2.880\,{\scriptsize$\pm$0.283} & 1.904\,{\scriptsize$\pm$0.187} & 2.783\,{\scriptsize$\pm$0.271} & 4.43\,{\scriptsize$\pm$0.22} & 4.0\,{\scriptsize$\pm$0.1}\\
+cdcm-8k & 2.839\,{\scriptsize$\pm$0.281} & 2.775\,{\scriptsize$\pm$0.272} & 2.809\,{\scriptsize$\pm$0.277} & 2.246\,{\scriptsize$\pm$0.219} & 2.761\,{\scriptsize$\pm$0.270} & 2.23\,{\scriptsize$\pm$0.12} & 8.1\,{\scriptsize$\pm$0.1}\\
+cdcm-16k & 2.662\,{\scriptsize$\pm$0.234} & 2.633\,{\scriptsize$\pm$0.231} & 2.648\,{\scriptsize$\pm$0.232} & 2.325\,{\scriptsize$\pm$0.213} & 2.625\,{\scriptsize$\pm$0.230} & 1.09\,{\scriptsize$\pm$0.04} & 16.3\,{\scriptsize$\pm$0.5}\\
+cdcm-64k & 2.092\,{\scriptsize$\pm$0.178} & 2.087\,{\scriptsize$\pm$0.177} & 2.090\,{\scriptsize$\pm$0.178} & 2.011\,{\scriptsize$\pm$0.172} & 2.085\,{\scriptsize$\pm$0.177} & 0.25\,{\scriptsize$\pm$0.02} & 67.2\,{\scriptsize$\pm$3.5}\\
+fastcdc-4k & 2.914\,{\scriptsize$\pm$0.288} & 2.786\,{\scriptsize$\pm$0.270} & 2.854\,{\scriptsize$\pm$0.279} & 1.639\,{\scriptsize$\pm$0.160} & 2.758\,{\scriptsize$\pm$0.267} & 4.37\,{\scriptsize$\pm$0.22} & 4.0\,{\scriptsize$\pm$0.0}\\
+fastcdc-8k & 2.821\,{\scriptsize$\pm$0.269} & 2.758\,{\scriptsize$\pm$0.261} & 2.791\,{\scriptsize$\pm$0.265} & 2.076\,{\scriptsize$\pm$0.198} & 2.744\,{\scriptsize$\pm$0.260} & 2.20\,{\scriptsize$\pm$0.12} & 8.0\,{\scriptsize$\pm$0.0}\\
+fastcdc-16k & 2.629\,{\scriptsize$\pm$0.260} & 2.601\,{\scriptsize$\pm$0.256} & 2.616\,{\scriptsize$\pm$0.258} & 2.253\,{\scriptsize$\pm$0.225} & 2.594\,{\scriptsize$\pm$0.255} & 1.07\,{\scriptsize$\pm$0.07} & 16.0\,{\scriptsize$\pm$0.2}\\
+fastcdc-64k & 2.136\,{\scriptsize$\pm$0.186} & 2.130\,{\scriptsize$\pm$0.185} & 2.133\,{\scriptsize$\pm$0.186} & 2.044\,{\scriptsize$\pm$0.178} & 2.128\,{\scriptsize$\pm$0.185} & 0.25\,{\scriptsize$\pm$0.02} & 62.4\,{\scriptsize$\pm$0.9}\\
+fixed-2k & 2.087\,{\scriptsize$\pm$0.207} & 1.959\,{\scriptsize$\pm$0.186} & 2.027\,{\scriptsize$\pm$0.197} & 1.007\,{\scriptsize$\pm$0.097} & 1.922\,{\scriptsize$\pm$0.182} & 6.11\,{\scriptsize$\pm$0.52} & 2.0\,{\scriptsize$\pm$0.0}\\
+fixed-4k & 2.075\,{\scriptsize$\pm$0.205} & 2.009\,{\scriptsize$\pm$0.194} & 2.044\,{\scriptsize$\pm$0.199} & 1.989\,{\scriptsize$\pm$0.190} & 1.989\,{\scriptsize$\pm$0.192} & 3.15\,{\scriptsize$\pm$0.28} & 4.0\,{\scriptsize$\pm$0.0}\\
+fixed-8k & 2.052\,{\scriptsize$\pm$0.201} & 2.019\,{\scriptsize$\pm$0.196} & 2.036\,{\scriptsize$\pm$0.199} & 1.997\,{\scriptsize$\pm$0.192} & 2.008\,{\scriptsize$\pm$0.195} & 1.60\,{\scriptsize$\pm$0.14} & 7.9\,{\scriptsize$\pm$0.0}\\
+fixed-16k & 2.011\,{\scriptsize$\pm$0.194} & 1.994\,{\scriptsize$\pm$0.191} & 2.003\,{\scriptsize$\pm$0.193} & 1.976\,{\scriptsize$\pm$0.188} & 1.988\,{\scriptsize$\pm$0.191} & 0.81\,{\scriptsize$\pm$0.07} & 15.8\,{\scriptsize$\pm$0.0}\\
+fixed-32k & 1.941\,{\scriptsize$\pm$0.176} & 1.933\,{\scriptsize$\pm$0.175} & 1.937\,{\scriptsize$\pm$0.176} & 1.915\,{\scriptsize$\pm$0.173} & 1.930\,{\scriptsize$\pm$0.175} & 0.41\,{\scriptsize$\pm$0.03} & 31.1\,{\scriptsize$\pm$0.1}\\
+fixed-64k & 1.840\,{\scriptsize$\pm$0.155} & 1.836\,{\scriptsize$\pm$0.155} & 1.838\,{\scriptsize$\pm$0.155} & 1.817\,{\scriptsize$\pm$0.152} & 1.834\,{\scriptsize$\pm$0.155} & 0.21\,{\scriptsize$\pm$0.02} & 60.0\,{\scriptsize$\pm$0.3}\\
+fixed-128k & 1.696\,{\scriptsize$\pm$0.131} & 1.694\,{\scriptsize$\pm$0.131} & 1.695\,{\scriptsize$\pm$0.131} & 1.676\,{\scriptsize$\pm$0.129} & 1.693\,{\scriptsize$\pm$0.131} & 0.11\,{\scriptsize$\pm$0.01} & 116.4\,{\scriptsize$\pm$0.6}\\
+rabin-4k & 2.954\,{\scriptsize$\pm$0.300} & 2.822\,{\scriptsize$\pm$0.281} & 2.892\,{\scriptsize$\pm$0.291} & 1.909\,{\scriptsize$\pm$0.195} & 2.794\,{\scriptsize$\pm$0.279} & 4.47\,{\scriptsize$\pm$0.21} & 4.0\,{\scriptsize$\pm$0.0}\\
+rabin-8k & 2.848\,{\scriptsize$\pm$0.265} & 2.783\,{\scriptsize$\pm$0.257} & 2.818\,{\scriptsize$\pm$0.261} & 2.251\,{\scriptsize$\pm$0.214} & 2.768\,{\scriptsize$\pm$0.256} & 2.26\,{\scriptsize$\pm$0.11} & 8.0\,{\scriptsize$\pm$0.1}\\
+rabin-16k & 2.674\,{\scriptsize$\pm$0.244} & 2.644\,{\scriptsize$\pm$0.240} & 2.660\,{\scriptsize$\pm$0.242} & 2.334\,{\scriptsize$\pm$0.211} & 2.637\,{\scriptsize$\pm$0.240} & 1.11\,{\scriptsize$\pm$0.06} & 16.1\,{\scriptsize$\pm$0.4}\\
+rabin-64k & 2.159\,{\scriptsize$\pm$0.198} & 2.153\,{\scriptsize$\pm$0.197} & 2.157\,{\scriptsize$\pm$0.197} & 2.070\,{\scriptsize$\pm$0.188} & 2.152\,{\scriptsize$\pm$0.197} & 0.28\,{\scriptsize$\pm$0.03} & 60.9\,{\scriptsize$\pm$2.9}\\
+whole & 1.165\,{\scriptsize$\pm$0.077} & 1.165\,{\scriptsize$\pm$0.077} & 1.165\,{\scriptsize$\pm$0.077} & 1.155\,{\scriptsize$\pm$0.076} & 1.165\,{\scriptsize$\pm$0.077} & 0.02\,{\scriptsize$\pm$0.00} & 751.4\,{\scriptsize$\pm$11.7}\\
+\bottomrule
+\end{tabular}

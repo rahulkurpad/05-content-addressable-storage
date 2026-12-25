@@ -1,0 +1,130 @@
+{
+ "authz": {
+  "absent_authorization_error": 20,
+  "absent_probes": 20,
+  "all_as_expected": 110,
+  "all_probes": 110,
+  "configs": 5,
+  "control_allowed": 30,
+  "control_probes": 30,
+  "invalid_input_error": 10,
+  "invalid_probes": 10,
+  "message_controls": 5,
+  "message_controls_identical": 5,
+  "probe_types": 22,
+  "real_denied_by_authorization_error": 45,
+  "real_other_outcome": 0,
+  "real_probes": 45
+ },
+ "corruption": [
+  {
+   "detected_by_scrub": 300,
+   "detected_on_read": 300,
+   "manifest_flip_detected_by_scrub": 300,
+   "manifest_flip_detected_on_read": 300,
+   "silent_wrong_bytes_without_verify": 300,
+   "strategy": "whole",
+   "trials": 300
+  },
+  {
+   "detected_by_scrub": 300,
+   "detected_on_read": 300,
+   "manifest_flip_detected_by_scrub": 300,
+   "manifest_flip_detected_on_read": 300,
+   "silent_wrong_bytes_without_verify": 300,
+   "strategy": "fixed-8k",
+   "trials": 300
+  },
+  {
+   "detected_by_scrub": 300,
+   "detected_on_read": 300,
+   "manifest_flip_detected_by_scrub": 300,
+   "manifest_flip_detected_on_read": 300,
+   "silent_wrong_bytes_without_verify": 300,
+   "strategy": "cdcm-8k",
+   "trials": 300
+  },
+  {
+   "detected_by_scrub": 300,
+   "detected_on_read": 300,
+   "manifest_flip_detected_by_scrub": 300,
+   "manifest_flip_detected_on_read": 300,
+   "silent_wrong_bytes_without_verify": 300,
+   "strategy": "cdcm-8k+bin",
+   "trials": 300
+  }
+ ],
+ "leakage_load": {
+  "max": 19.49755859375,
+  "median": 11.910400390625,
+  "min": 5.47216796875,
+  "ncpu": 10
+ },
+ "load_gate": {
+  "leakage_start": 5.47216796875,
+  "start": 4.64892578125
+ },
+ "manifest_fuzz": {
+  "binary": {
+   "accepted_by_parser_alone": 1541,
+   "accepted_changed_chunk_digest": 1506,
+   "accepted_changed_chunker_only": 35,
+   "accepted_semantically_equal": 0,
+   "accepted_with_digest_check": 0,
+   "mutations": 2000,
+   "rejected_by_parser_alone": 459
+  },
+  "json": {
+   "accepted_by_parser_alone": 121,
+   "accepted_changed_chunk_digest": 107,
+   "accepted_changed_chunker_only": 14,
+   "accepted_semantically_equal": 0,
+   "accepted_with_digest_check": 0,
+   "mutations": 2000,
+   "rejected_by_parser_alone": 1879
+  }
+ },
+ "migration": {
+  "algos_after": [
+   "sha3-256"
+  ],
+  "chunk_bytes_after": 8059392,
+  "chunk_bytes_before": 8059392,
+  "chunk_bytes_dual_state": 16118784,
+  "logical_bytes": 20432754,
+  "mib_per_s": 20.939828634084407,
+  "reads_ok_after_drop": true,
+  "reads_ok_dual_state": true,
+  "seconds": 0.930580332998943,
+  "versions": 64
+ },
+ "provenance": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "mode": "full",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "provenance_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "study_path": "studies/05-content-addressable-storage"
+ }
+}

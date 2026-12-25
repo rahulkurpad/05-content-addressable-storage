@@ -1,0 +1,586 @@
+{
+ "clean_analyze2_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/analyze.py": "4f2eb8860d1320babec82760dd7c40e029d986fa",
+   "bench/analyze_macros.py": "04507bd4e93f05d2cf6e97de4d16a60ff5fdc21c",
+   "bench/analyze_pack.py": "b6a48bb20c66b0033e041f1bd1e9f839a73ac2fc",
+   "bench/stats_extra.py": "764197ce84143ebc17cde41e09369c12d8592d21"
+  },
+  "loadavg": [
+   5.5751953125,
+   5.65283203125,
+   5.46826171875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/analyze.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T22:26:38-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_analyze2_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/analyze.py": "4f2eb8860d1320babec82760dd7c40e029d986fa",
+   "bench/analyze_macros.py": "04507bd4e93f05d2cf6e97de4d16a60ff5fdc21c",
+   "bench/analyze_pack.py": "b6a48bb20c66b0033e041f1bd1e9f839a73ac2fc",
+   "bench/stats_extra.py": "764197ce84143ebc17cde41e09369c12d8592d21"
+  },
+  "loadavg": [
+   6.126953125,
+   5.755859375,
+   5.5009765625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/analyze.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T22:26:22-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_analyze_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/analyze.py": "4f2eb8860d1320babec82760dd7c40e029d986fa",
+   "bench/analyze_macros.py": "04507bd4e93f05d2cf6e97de4d16a60ff5fdc21c",
+   "bench/analyze_pack.py": "b6a48bb20c66b0033e041f1bd1e9f839a73ac2fc",
+   "bench/stats_extra.py": "764197ce84143ebc17cde41e09369c12d8592d21"
+  },
+  "loadavg": [
+   4.65576171875,
+   5.12353515625,
+   5.9228515625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/analyze.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:51:08-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_analyze_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/analyze.py": "4f2eb8860d1320babec82760dd7c40e029d986fa",
+   "bench/analyze_macros.py": "04507bd4e93f05d2cf6e97de4d16a60ff5fdc21c",
+   "bench/analyze_pack.py": "b6a48bb20c66b0033e041f1bd1e9f839a73ac2fc",
+   "bench/stats_extra.py": "764197ce84143ebc17cde41e09369c12d8592d21"
+  },
+  "loadavg": [
+   4.0693359375,
+   5.0478515625,
+   5.916015625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/analyze.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:50:51-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_data_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/fetch_extended.py": "0f8575d3bd9924ea27ac79bd69565a267c68b5c0",
+   "bench/gen_data.py": "55b81559e113c9762d9bf36031f99868fabb5106",
+   "src/casx/datagen.py": "8407207eeba1c41f5250cc570a872afc1114af56"
+  },
+  "loadavg": [
+   25.71435546875,
+   22.66552734375,
+   14.71533203125
+  ],
+  "ncpu": 10,
+  "note": "sh -c .venv/bin/python bench/gen_data.py --seeds 6 --scale 0.5 && .venv/bin/python bench/fetch_extended.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:09:56-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_data_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/fetch_extended.py": "0f8575d3bd9924ea27ac79bd69565a267c68b5c0",
+   "bench/gen_data.py": "55b81559e113c9762d9bf36031f99868fabb5106",
+   "src/casx/datagen.py": "8407207eeba1c41f5250cc570a872afc1114af56"
+  },
+  "loadavg": [
+   25.341796875,
+   22.5419921875,
+   14.62548828125
+  ],
+  "ncpu": 10,
+  "note": "sh -c .venv/bin/python bench/gen_data.py --seeds 6 --scale 0.5 && .venv/bin/python bench/fetch_extended.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:09:51-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_dedup_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/common.py": "6ba0ce769f13a7d36195004ef76e0d8c211c46f0",
+   "bench/run_dedup.py": "23168b9e3ff5e5a67a16342c2c82570c89fa11d1",
+   "bench/run_dedup_extended.py": "a51d24649923b9d8a67ef7d523d17a67ced3ca41",
+   "src/casx/chunking.py": "f82e233bf0f0896268ee6980bfea6c2f4b6743de",
+   "src/casx/datagen.py": "8407207eeba1c41f5250cc570a872afc1114af56",
+   "src/casx/hashing.py": "08be902b5b5816bc3df23e2986ac98f27554ddf7",
+   "src/casx/manifest.py": "e0a0a1eb6583cab538e3f632cb82a02fd4d1e167",
+   "src/casx/pack.py": "06476c8dff4c9de5bd5e162a2502f7b5c1d346fa"
+  },
+  "loadavg": [
+   6.126953125,
+   5.755859375,
+   5.5009765625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_dedup.py --corpora natural_earth,census_zip,census_extracted && .venv/bin/python bench/run_dedup_extended.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T22:26:21-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_dedup_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/common.py": "6ba0ce769f13a7d36195004ef76e0d8c211c46f0",
+   "bench/run_dedup.py": "23168b9e3ff5e5a67a16342c2c82570c89fa11d1",
+   "bench/run_dedup_extended.py": "a51d24649923b9d8a67ef7d523d17a67ced3ca41",
+   "src/casx/chunking.py": "f82e233bf0f0896268ee6980bfea6c2f4b6743de",
+   "src/casx/datagen.py": "8407207eeba1c41f5250cc570a872afc1114af56",
+   "src/casx/hashing.py": "08be902b5b5816bc3df23e2986ac98f27554ddf7",
+   "src/casx/manifest.py": "e0a0a1eb6583cab538e3f632cb82a02fd4d1e167",
+   "src/casx/pack.py": "06476c8dff4c9de5bd5e162a2502f7b5c1d346fa"
+  },
+  "loadavg": [
+   9.74658203125,
+   6.5263671875,
+   6.384765625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_dedup.py --corpora natural_earth,census_zip,census_extracted && .venv/bin/python bench/run_dedup_extended.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:52:19-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_main_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_main.py": "708faaf9cde7e9a80d2b84dea795eade93f3ac43",
+   "bench/trial.py": "e43ee80b03c5e5fdada81eea4d0cbd177ca68cc8"
+  },
+  "loadavg": [
+   4.64892578125,
+   8.20263671875,
+   10.61669921875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_main.py --seeds 6 --repeats 2 --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:41:07-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_main_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_main.py": "708faaf9cde7e9a80d2b84dea795eade93f3ac43",
+   "bench/trial.py": "e43ee80b03c5e5fdada81eea4d0cbd177ca68cc8"
+  },
+  "loadavg": [
+   25.71435546875,
+   22.66552734375,
+   14.71533203125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_main.py --seeds 6 --repeats 2 --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:09:56-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_pack_layout_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_pack.py": "6e39cc2649003bfc8ba738cf782bf3c21f8798b0",
+   "bench/trial.py": "e43ee80b03c5e5fdada81eea4d0cbd177ca68cc8"
+  },
+  "loadavg": [
+   4.0693359375,
+   5.0478515625,
+   5.916015625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_pack.py layout --repeats 2 --real-repeats 2 --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:50:49-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_pack_layout_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_pack.py": "6e39cc2649003bfc8ba738cf782bf3c21f8798b0",
+   "bench/trial.py": "e43ee80b03c5e5fdada81eea4d0cbd177ca68cc8"
+  },
+  "loadavg": [
+   9.4501953125,
+   10.66943359375,
+   10.93408203125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_pack.py layout --repeats 2 --real-repeats 2 --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:12:49-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_pack_leakage_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_pack.py": "6e39cc2649003bfc8ba738cf782bf3c21f8798b0"
+  },
+  "loadavg": [
+   9.4501953125,
+   10.66943359375,
+   10.93408203125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_pack.py leakage --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:12:48-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_pack_leakage_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_pack.py": "6e39cc2649003bfc8ba738cf782bf3c21f8798b0"
+  },
+  "loadavg": [
+   10.67724609375,
+   10.2919921875,
+   10.8095703125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_pack.py leakage --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:01:59-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_pack_model_integrity_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_pack.py": "6e39cc2649003bfc8ba738cf782bf3c21f8798b0"
+  },
+  "loadavg": [
+   10.67724609375,
+   10.2919921875,
+   10.8095703125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_pack.py model integrity",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:01:59-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_pack_model_integrity_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_pack.py": "6e39cc2649003bfc8ba738cf782bf3c21f8798b0"
+  },
+  "loadavg": [
+   11.2802734375,
+   11.03662109375,
+   11.15478515625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_pack.py model integrity",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:00:11-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_realdata_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/fetch_census.py": "3e618593167dd508b487435fec08bce6b60b0aea",
+   "bench/fetch_real.py": "e600ea6038270b9b39e2632b85ef9d6bd42b589a"
+  },
+  "loadavg": [
+   9.74658203125,
+   6.5263671875,
+   6.384765625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/fetch_real.py && .venv/bin/python bench/fetch_census.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:52:18-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_realdata_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/fetch_census.py": "3e618593167dd508b487435fec08bce6b60b0aea",
+   "bench/fetch_real.py": "e600ea6038270b9b39e2632b85ef9d6bd42b589a"
+  },
+  "loadavg": [
+   8.59326171875,
+   6.24853515625,
+   6.287109375
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/fetch_real.py && .venv/bin/python bench/fetch_census.py",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:52:16-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_security_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_security.py": "c62a82aebd053428f89b2af22956e14c4e1b9ef2"
+  },
+  "loadavg": [
+   11.2802734375,
+   11.03662109375,
+   11.15478515625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_security.py --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T21:00:11-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_security_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {
+   "bench/run_security.py": "c62a82aebd053428f89b2af22956e14c4e1b9ef2"
+  },
+  "loadavg": [
+   4.64892578125,
+   8.20263671875,
+   10.61669921875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_security.py --wait-quiet-min 240",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:41:07-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_tests_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {},
+  "loadavg": [
+   24.849609375,
+   22.3994140625,
+   14.529296875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+  "note_correction": "file_blobs emptied after the run: the driver passed the directory 'tests', for which git hash-object gives no blob id; code_object_ids['tests'] identifies the tests",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:09:47-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "clean_tests_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "29d10e259f2e9efb8717806833d16aabd7bd6946",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+   "src": "646ec095f93e6fe9879531e35552d7d18e75c494",
+   "tests": "c9c675c5ef6ff65dc1b53e10d8a928b50421654f"
+  },
+  "file_blobs": {},
+  "loadavg": [
+   27.59716796875,
+   22.83740234375,
+   14.58935546875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+  "note_correction": "file_blobs emptied after the run: the driver passed the directory 'tests', for which git hash-object gives no blob id; code_object_ids['tests'] identifies the tests",
+  "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
+  "recorded_at": "2026-12-24T20:09:37-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ }
+}

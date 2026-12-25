@@ -1,0 +1,3521 @@
+{
+ "corpora": [
+  {
+   "derived_per_base": 3,
+   "files": [
+    {
+     "edit": "base",
+     "file": "000_pointcloud_base0.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0",
+     "parent": null,
+     "sha256": "197d8607b5067ebca8a058884b1b867b35ff0e2207d03d90966316eeb8d2bb18",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "001_pointcloud_base1.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1",
+     "parent": null,
+     "sha256": "2e9c0b131573ff792bc6258d97df2f1258d9ccedcc851889b2d09c57b6bfe8f3",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "002_pointcloud_base2.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2",
+     "parent": null,
+     "sha256": "80530b15789eecd88c185a21f283d69340ef3be1ff5e2b1fdb4849cbfc30cfc9",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "003_pointcloud_base3.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3",
+     "parent": null,
+     "sha256": "958aaa6ebcc728044678472dbd198a3c05f637222f0d8bfdcc148580948ff972",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "004_raster_base0.bin",
+     "kind": "raster",
+     "name": "raster_base0",
+     "parent": null,
+     "sha256": "3025da17a94b6da45cbb7516bffa73c57539837155c00a8902eb36faa54be553",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "005_raster_base1.bin",
+     "kind": "raster",
+     "name": "raster_base1",
+     "parent": null,
+     "sha256": "41fda5b6cc2106e78c10f52861a94b807544d2aa72af1c9eec43b16de2aa8555",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "006_raster_base2.bin",
+     "kind": "raster",
+     "name": "raster_base2",
+     "parent": null,
+     "sha256": "644bb5293b4c7c0e0b3ccb4204faf27b8064b2fe60b5a43905eb7708dc53d993",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "007_mesh_base0.bin",
+     "kind": "mesh",
+     "name": "mesh_base0",
+     "parent": null,
+     "sha256": "23211c182f405e5f05148aba28721d97b5ec8ca51d1fa8486a4326bae47385b7",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "008_mesh_base1.bin",
+     "kind": "mesh",
+     "name": "mesh_base1",
+     "parent": null,
+     "sha256": "50865b57f7bdcb1a3c6f83faf3a4cf06bcb36d565ec4de1ee44c002484d2831c",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "009_mesh_base2.bin",
+     "kind": "mesh",
+     "name": "mesh_base2",
+     "parent": null,
+     "sha256": "1ad9754727c6abfa32581180e8b6aee13f949776367458c8c09f895ae6e8a459",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "010_archive_base0.bin",
+     "kind": "archive",
+     "name": "archive_base0",
+     "parent": null,
+     "sha256": "415c6f691c18e70669a1c2f5ba604e2d74d97313502a63cd14f8f3e3913079a6",
+     "size": 583680
+    },
+    {
+     "edit": "base",
+     "file": "011_archive_base1.bin",
+     "kind": "archive",
+     "name": "archive_base1",
+     "parent": null,
+     "sha256": "7bd833a66db9b8c6c998598f27d6b0096629a0fa5ebb9ecedc86ef21600c8621",
+     "size": 542720
+    },
+    {
+     "edit": "base",
+     "file": "012_archive_base2.bin",
+     "kind": "archive",
+     "name": "archive_base2",
+     "parent": null,
+     "sha256": "52e557b654adbdea4ea17aaef86e6a59ec21d76ee774e2d650bc9891c3c27b20",
+     "size": 604160
+    },
+    {
+     "edit": "base",
+     "file": "013_archive_base3.bin",
+     "kind": "archive",
+     "name": "archive_base3",
+     "parent": null,
+     "sha256": "9cd63d3f17580ecaaa3293d92623d90efbc19bf96dbc9ff5908dbd173aba0059",
+     "size": 552960
+    },
+    {
+     "edit": "base",
+     "file": "014_binary_base0.bin",
+     "kind": "binary",
+     "name": "binary_base0",
+     "parent": null,
+     "sha256": "1abf8a7b2ccedac03a2c12eddd6cf72ad1e58191e8ef29eb176c02729c6058ee",
+     "size": 500000
+    },
+    {
+     "edit": "base",
+     "file": "015_binary_base1.bin",
+     "kind": "binary",
+     "name": "binary_base1",
+     "parent": null,
+     "sha256": "5925fccad38d0c8d780643fa034808d2a0a9be59fc74ea5f96fb046e3e0bd278",
+     "size": 500000
+    },
+    {
+     "edit": "reorder",
+     "file": "016_pointcloud_base0_v1_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v1_reorder",
+     "parent": "pointcloud_base0",
+     "sha256": "525db8a22644d6a89f3c275871ce0b6f5a236d1d761abb0c77ec70115cd160fe",
+     "size": 999987
+    },
+    {
+     "edit": "delete",
+     "file": "017_archive_base2_v2_delete.bin",
+     "kind": "archive",
+     "name": "archive_base2_v2_delete",
+     "parent": "archive_base2",
+     "sha256": "c23144c99cc748664f3d93bc29e1bef008d3657b083f350e220e4b5be1401774",
+     "size": 603159
+    },
+    {
+     "edit": "inplace",
+     "file": "018_pointcloud_base2_v1_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v1_inplace",
+     "parent": "pointcloud_base2",
+     "sha256": "4db4da81b603a6cd7bd6cd0854b3f6e076e69956cc8b7976711cdab264a74833",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "019_raster_base0_v0_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v0_append",
+     "parent": "raster_base0",
+     "sha256": "d544332149b71de7283b2c4a1b198556bc10996b13eec4bcca7fc08d5172a8cd",
+     "size": 926743
+    },
+    {
+     "edit": "append",
+     "file": "020_pointcloud_base1_v2_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v2_append",
+     "parent": "pointcloud_base1",
+     "sha256": "757c6a9a79c054029782d23eb9d0d5fa2279535e8815ab6b437700b97f084598",
+     "size": 1009986
+    },
+    {
+     "edit": "insert",
+     "file": "021_archive_base2_v0_insert.bin",
+     "kind": "archive",
+     "name": "archive_base2_v0_insert",
+     "parent": "archive_base2",
+     "sha256": "6adf03869b583a677c968d650919886ed969e22227d1cd2c5c923d8095936c5a",
+     "size": 605161
+    },
+    {
+     "edit": "append",
+     "file": "022_pointcloud_base0_v2_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v2_append",
+     "parent": "pointcloud_base0",
+     "sha256": "74f5c7228fd318d1590cd47a6a2a82fb3dc6b6d4635b950c6bdc07565ba78417",
+     "size": 1009986
+    },
+    {
+     "edit": "exact",
+     "file": "023_raster_base0_v2_exact.bin",
+     "kind": "raster",
+     "name": "raster_base0_v2_exact",
+     "parent": "raster_base0",
+     "sha256": "3025da17a94b6da45cbb7516bffa73c57539837155c00a8902eb36faa54be553",
+     "size": 917568
+    },
+    {
+     "edit": "inplace",
+     "file": "024_pointcloud_base1_v0_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v0_inplace",
+     "parent": "pointcloud_base1",
+     "sha256": "af66c298d8c374619f9154f0abe67661e27c90fa36a5e19d7486eb29aa38dfd2",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "025_archive_base0_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base0_v1_exact",
+     "parent": "archive_base0",
+     "sha256": "415c6f691c18e70669a1c2f5ba604e2d74d97313502a63cd14f8f3e3913079a6",
+     "size": 583680
+    },
+    {
+     "edit": "transform",
+     "file": "026_archive_base2_v1_transform.bin",
+     "kind": "archive",
+     "name": "archive_base2_v1_transform",
+     "parent": "archive_base2",
+     "sha256": "7c870ce0b5d7ace2ae296a4a77d4f1dcc6d2713aa6654512967d8534250c468a",
+     "size": 604160
+    },
+    {
+     "edit": "exact",
+     "file": "027_raster_base2_v2_exact.bin",
+     "kind": "raster",
+     "name": "raster_base2_v2_exact",
+     "parent": "raster_base2",
+     "sha256": "644bb5293b4c7c0e0b3ccb4204faf27b8064b2fe60b5a43905eb7708dc53d993",
+     "size": 917568
+    },
+    {
+     "edit": "header",
+     "file": "028_mesh_base1_v0_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v0_header",
+     "parent": "mesh_base1",
+     "sha256": "891554cdcfee0f9c1766110e7c639edd0cd284da882fe41f345e68257f409446",
+     "size": 749984
+    },
+    {
+     "edit": "reorder",
+     "file": "029_archive_base3_v1_reorder.bin",
+     "kind": "archive",
+     "name": "archive_base3_v1_reorder",
+     "parent": "archive_base3",
+     "sha256": "26e806533660bf3d44414f7171cf9841ee8e3d071fae1b0763b91cba5abf4231",
+     "size": 552960
+    },
+    {
+     "edit": "inplace",
+     "file": "030_binary_base1_v0_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base1_v0_inplace",
+     "parent": "binary_base1",
+     "sha256": "5000c20bf14b3418f46c01b697f2e00f4b5804e334ab5088f655d9f5be361903",
+     "size": 500000
+    },
+    {
+     "edit": "reorder",
+     "file": "031_mesh_base0_v0_reorder.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v0_reorder",
+     "parent": "mesh_base0",
+     "sha256": "2a95903c52a2581390f680b51d45ebf5b3c282420bb5a0961ea0a5807ecbde87",
+     "size": 749984
+    },
+    {
+     "edit": "reorder",
+     "file": "032_archive_base0_v2_reorder.bin",
+     "kind": "archive",
+     "name": "archive_base0_v2_reorder",
+     "parent": "archive_base0",
+     "sha256": "9e87371ffdd52ae5bdbcceb6833d1a35ea40bf7d09dd1ca6311e919ccc19aabe",
+     "size": 583680
+    },
+    {
+     "edit": "append",
+     "file": "033_archive_base3_v0_append.bin",
+     "kind": "archive",
+     "name": "archive_base3_v0_append",
+     "parent": "archive_base3",
+     "sha256": "bfcfa924a264420e6f31d4a34f4cf800ded0e808202213e461a27ad731e989cb",
+     "size": 558489
+    },
+    {
+     "edit": "reorder",
+     "file": "034_raster_base1_v1_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base1_v1_reorder",
+     "parent": "raster_base1",
+     "sha256": "648f1aacfc2385b366d737fc565fa9ddec0c35a435506b15f9132ead94cb1d7e",
+     "size": 917568
+    },
+    {
+     "edit": "insert",
+     "file": "035_binary_base1_v1_insert.bin",
+     "kind": "binary",
+     "name": "binary_base1_v1_insert",
+     "parent": "binary_base1",
+     "sha256": "2c8fac6110c2fbfbb93b7e78b7e5dc7332572faee7bdfe2c2fce8ba375e8cde4",
+     "size": 501001
+    },
+    {
+     "edit": "append",
+     "file": "036_archive_base1_v2_append.bin",
+     "kind": "archive",
+     "name": "archive_base1_v2_append",
+     "parent": "archive_base1",
+     "sha256": "c9adc48363e2498e8841edc94afe83f75aeaa19a4d068620339fff429058f4fa",
+     "size": 548147
+    },
+    {
+     "edit": "reorder",
+     "file": "037_raster_base0_v1_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base0_v1_reorder",
+     "parent": "raster_base0",
+     "sha256": "7e98f3a1ceeb1144116fb90652cbd935b428accc188e645b22c3be7855334279",
+     "size": 917568
+    },
+    {
+     "edit": "delete",
+     "file": "038_mesh_base1_v1_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v1_delete",
+     "parent": "mesh_base1",
+     "sha256": "3cf5002672c502a9eeb156f814a45aa5e461c4272e8da14856299ea680a1db67",
+     "size": 748983
+    },
+    {
+     "edit": "exact",
+     "file": "039_pointcloud_base3_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v1_exact",
+     "parent": "pointcloud_base3",
+     "sha256": "958aaa6ebcc728044678472dbd198a3c05f637222f0d8bfdcc148580948ff972",
+     "size": 999987
+    },
+    {
+     "edit": "transform",
+     "file": "040_archive_base0_v0_transform.bin",
+     "kind": "archive",
+     "name": "archive_base0_v0_transform",
+     "parent": "archive_base0",
+     "sha256": "75c6e0e0d08f8a01ff63736429182d33f853af18c47d80456c34fd4991fdb79e",
+     "size": 583680
+    },
+    {
+     "edit": "delete",
+     "file": "041_raster_base1_v0_delete.bin",
+     "kind": "raster",
+     "name": "raster_base1_v0_delete",
+     "parent": "raster_base1",
+     "sha256": "bb4175224aea544899a039f14881488452ede6ab62945ae8934a417107a34ee7",
+     "size": 916567
+    },
+    {
+     "edit": "reorder",
+     "file": "042_raster_base1_v2_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base1_v2_reorder",
+     "parent": "raster_base1",
+     "sha256": "ebc6dfe896d7fccddae01f5aa5c0f209f8d1f45a41721ff47adca443ce25f116",
+     "size": 917568
+    },
+    {
+     "edit": "transform",
+     "file": "043_pointcloud_base3_v0_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v0_transform",
+     "parent": "pointcloud_base3",
+     "sha256": "d105b9c2ebbf49053595ced89bef5cd4e4823b065c45e1433e0df2ec878054ef",
+     "size": 999987
+    },
+    {
+     "edit": "header",
+     "file": "044_mesh_base2_v2_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v2_header",
+     "parent": "mesh_base2",
+     "sha256": "256daa49bc3ffde16fc6b413daba934b068d3225f8145d78ee6513c49c108784",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "045_mesh_base0_v1_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v1_exact",
+     "parent": "mesh_base0",
+     "sha256": "23211c182f405e5f05148aba28721d97b5ec8ca51d1fa8486a4326bae47385b7",
+     "size": 749984
+    },
+    {
+     "edit": "append",
+     "file": "046_archive_base1_v1_append.bin",
+     "kind": "archive",
+     "name": "archive_base1_v1_append",
+     "parent": "archive_base1",
+     "sha256": "fdf38697e2895fae9658211f42726bd072b6dd1bb17f859089cd6a7709a85d4a",
+     "size": 548147
+    },
+    {
+     "edit": "exact",
+     "file": "047_mesh_base0_v2_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v2_exact",
+     "parent": "mesh_base0",
+     "sha256": "23211c182f405e5f05148aba28721d97b5ec8ca51d1fa8486a4326bae47385b7",
+     "size": 749984
+    },
+    {
+     "edit": "insert",
+     "file": "048_mesh_base2_v0_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v0_insert",
+     "parent": "mesh_base2",
+     "sha256": "3765ffe6a440f0a6ff4a9f891bc9ff615033b15e1f645e069ca1df53c4db0a8b",
+     "size": 750985
+    },
+    {
+     "edit": "inplace",
+     "file": "049_pointcloud_base2_v0_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v0_inplace",
+     "parent": "pointcloud_base2",
+     "sha256": "689004b48c6b61bb146b01fb7c96ef74eb8299ab561f60a315a89ff9391b104e",
+     "size": 999987
+    },
+    {
+     "edit": "inplace",
+     "file": "050_pointcloud_base2_v2_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v2_inplace",
+     "parent": "pointcloud_base2",
+     "sha256": "a0532e55e8c97e08ad62a0b3bff32a4cafc949bf73bacad03d38f2283bdfe0f0",
+     "size": 999987
+    },
+    {
+     "edit": "transform",
+     "file": "051_mesh_base2_v1_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v1_transform",
+     "parent": "mesh_base2",
+     "sha256": "8f762c13d5a63ae69e07e9e0ef8f65c9987a7147843362e0407da34237cb06ce",
+     "size": 749984
+    },
+    {
+     "edit": "delete",
+     "file": "052_binary_base1_v2_delete.bin",
+     "kind": "binary",
+     "name": "binary_base1_v2_delete",
+     "parent": "binary_base1",
+     "sha256": "2f1904e9da8b465016c55c384e9797f18a9b777854b58c4ea958c146815e7f74",
+     "size": 498999
+    },
+    {
+     "edit": "delete",
+     "file": "053_pointcloud_base3_v2_delete.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v2_delete",
+     "parent": "pointcloud_base3",
+     "sha256": "161352959f00482aa07e5e76eca76a1cfd01d38f89e426f76e50ef72455188bf",
+     "size": 998986
+    },
+    {
+     "edit": "exact",
+     "file": "054_binary_base0_v2_exact.bin",
+     "kind": "binary",
+     "name": "binary_base0_v2_exact",
+     "parent": "binary_base0",
+     "sha256": "1abf8a7b2ccedac03a2c12eddd6cf72ad1e58191e8ef29eb176c02729c6058ee",
+     "size": 500000
+    },
+    {
+     "edit": "transform",
+     "file": "055_archive_base1_v0_transform.bin",
+     "kind": "archive",
+     "name": "archive_base1_v0_transform",
+     "parent": "archive_base1",
+     "sha256": "d465a1ecb0a040325047eb7495fa391970e181c5231734233d943fd1120e6f6a",
+     "size": 542720
+    },
+    {
+     "edit": "exact",
+     "file": "056_pointcloud_base1_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v1_exact",
+     "parent": "pointcloud_base1",
+     "sha256": "2e9c0b131573ff792bc6258d97df2f1258d9ccedcc851889b2d09c57b6bfe8f3",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "057_binary_base0_v1_append.bin",
+     "kind": "binary",
+     "name": "binary_base0_v1_append",
+     "parent": "binary_base0",
+     "sha256": "7cc44fe97bc126d51be24cd46402e08ed6f7665c048ce1ebd7841dcdcabacf18",
+     "size": 505000
+    },
+    {
+     "edit": "transform",
+     "file": "058_mesh_base1_v2_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v2_transform",
+     "parent": "mesh_base1",
+     "sha256": "24aff53a1e75a824c8351ba657efe07ad3631530c2f3920f1004c458e79af244",
+     "size": 749984
+    },
+    {
+     "edit": "inplace",
+     "file": "059_pointcloud_base0_v0_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v0_inplace",
+     "parent": "pointcloud_base0",
+     "sha256": "0a4fc6e4fb55d57a2d2d988739c0fb50cad803791e8dbe03a005c9a559a381c7",
+     "size": 999987
+    },
+    {
+     "edit": "reorder",
+     "file": "060_archive_base3_v2_reorder.bin",
+     "kind": "archive",
+     "name": "archive_base3_v2_reorder",
+     "parent": "archive_base3",
+     "sha256": "0cc8c66c84dc65232c62e62475867066fb535382a2cf2b9dddebcd8073d24695",
+     "size": 552960
+    },
+    {
+     "edit": "header",
+     "file": "061_raster_base2_v0_header.bin",
+     "kind": "raster",
+     "name": "raster_base2_v0_header",
+     "parent": "raster_base2",
+     "sha256": "1c4f6a3de0f626b40125482128c2d6019b44dbab002c727460a07539fc6b5a62",
+     "size": 917568
+    },
+    {
+     "edit": "transform",
+     "file": "062_raster_base2_v1_transform.bin",
+     "kind": "raster",
+     "name": "raster_base2_v1_transform",
+     "parent": "raster_base2",
+     "sha256": "74ad428dfb939bdbcbb88ffc842f996180750333868d0a90da2d3adef1071bba",
+     "size": 917568
+    },
+    {
+     "edit": "append",
+     "file": "063_binary_base0_v0_append.bin",
+     "kind": "binary",
+     "name": "binary_base0_v0_append",
+     "parent": "binary_base0",
+     "sha256": "88eecb06330b53d036d1f1fdb3a0222ab85f44c717d764094c8557fec56f0ff3",
+     "size": 505000
+    }
+   ],
+   "generator_version": "2",
+   "logical_bytes": 49198050,
+   "p_exact": 0.2,
+   "scale": 0.5,
+   "seed": 1
+  },
+  {
+   "derived_per_base": 3,
+   "files": [
+    {
+     "edit": "base",
+     "file": "000_pointcloud_base0.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0",
+     "parent": null,
+     "sha256": "ac8f911de0b3cb8b3ee766e10bc1c5af7d7f8017780de336b42c32f9e0451dee",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "001_pointcloud_base1.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1",
+     "parent": null,
+     "sha256": "4047e717dd40753e35d12503d3edcd473590b05fcdee3006e75dd32a083b44a6",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "002_pointcloud_base2.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2",
+     "parent": null,
+     "sha256": "9a43f724d176ef4f5349b4252aada11a47cd25fd8ef348793bd3f91c62ebb220",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "003_pointcloud_base3.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3",
+     "parent": null,
+     "sha256": "041a71ff9dded6d48a9f6f80d3cbcb758c90966e3ea29e713acf472191e4c912",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "004_raster_base0.bin",
+     "kind": "raster",
+     "name": "raster_base0",
+     "parent": null,
+     "sha256": "5acd5e606bf6f524bd15bae4bf7131345bb4d7b669dcdf1a246bab7b19354a96",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "005_raster_base1.bin",
+     "kind": "raster",
+     "name": "raster_base1",
+     "parent": null,
+     "sha256": "62e2fca01614f62c7721269f2450e4d9acc01e886a32a04ca3806306816fdf1d",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "006_raster_base2.bin",
+     "kind": "raster",
+     "name": "raster_base2",
+     "parent": null,
+     "sha256": "d938fe3bd9a261c3a712b2d901d7dcb0f40d30e49aaf542080270bad311a8524",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "007_mesh_base0.bin",
+     "kind": "mesh",
+     "name": "mesh_base0",
+     "parent": null,
+     "sha256": "b877cc193502ab2c2898f062cdca6fd5031ed82ec03ffc5b1f2e43eddee17ca3",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "008_mesh_base1.bin",
+     "kind": "mesh",
+     "name": "mesh_base1",
+     "parent": null,
+     "sha256": "e67e6de9a315215b15224dcf47e87475b2141ca0c8ba784b3c290aad3f0f2137",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "009_mesh_base2.bin",
+     "kind": "mesh",
+     "name": "mesh_base2",
+     "parent": null,
+     "sha256": "981cf6c75ac39ed6c1f8d0f14c4bd923bf13fdfc9b7a51de9d640c637040c1d4",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "010_archive_base0.bin",
+     "kind": "archive",
+     "name": "archive_base0",
+     "parent": null,
+     "sha256": "e0117e44bbc4548385450317a3a9e9fc23e08ab13bae01e905927ffa1c1bac1f",
+     "size": 542720
+    },
+    {
+     "edit": "base",
+     "file": "011_archive_base1.bin",
+     "kind": "archive",
+     "name": "archive_base1",
+     "parent": null,
+     "sha256": "fb257914fe428c445de896b796d51424ac7378ba2ae102a3edb9bd740ef6179a",
+     "size": 593920
+    },
+    {
+     "edit": "base",
+     "file": "012_archive_base2.bin",
+     "kind": "archive",
+     "name": "archive_base2",
+     "parent": null,
+     "sha256": "277b6bcaeaf0c1f152bb7d3f30657031c5525ba07440f6f5f21f3970f78231f3",
+     "size": 552960
+    },
+    {
+     "edit": "base",
+     "file": "013_archive_base3.bin",
+     "kind": "archive",
+     "name": "archive_base3",
+     "parent": null,
+     "sha256": "05d5e0940a36378521d650ba93fbed339301f053772f4ad1922aef7d4ca46580",
+     "size": 512000
+    },
+    {
+     "edit": "base",
+     "file": "014_binary_base0.bin",
+     "kind": "binary",
+     "name": "binary_base0",
+     "parent": null,
+     "sha256": "eed1c8c4724a854929e6323c1d11b01fe4f4677618a6f65006b56472d048a893",
+     "size": 500000
+    },
+    {
+     "edit": "base",
+     "file": "015_binary_base1.bin",
+     "kind": "binary",
+     "name": "binary_base1",
+     "parent": null,
+     "sha256": "d72b61caa06ba8e426fe8b29aa6d80217bfdb1516c79a553213a2fa07f29f9bc",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "016_mesh_base0_v2_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v2_header",
+     "parent": "mesh_base0",
+     "sha256": "9f88873223a2718235f4c99f69bd1c6f0b7c4a473a3984c4706bd337676077e9",
+     "size": 749984
+    },
+    {
+     "edit": "delete",
+     "file": "017_mesh_base0_v1_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v1_delete",
+     "parent": "mesh_base0",
+     "sha256": "a661b5ce87f4a57854193813d034959a5fdac7abad96e4669566d3891a23a698",
+     "size": 748983
+    },
+    {
+     "edit": "exact",
+     "file": "018_mesh_base2_v1_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v1_exact",
+     "parent": "mesh_base2",
+     "sha256": "981cf6c75ac39ed6c1f8d0f14c4bd923bf13fdfc9b7a51de9d640c637040c1d4",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "019_binary_base1_v0_exact.bin",
+     "kind": "binary",
+     "name": "binary_base1_v0_exact",
+     "parent": "binary_base1",
+     "sha256": "d72b61caa06ba8e426fe8b29aa6d80217bfdb1516c79a553213a2fa07f29f9bc",
+     "size": 500000
+    },
+    {
+     "edit": "exact",
+     "file": "020_archive_base3_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base3_v1_exact",
+     "parent": "archive_base3",
+     "sha256": "05d5e0940a36378521d650ba93fbed339301f053772f4ad1922aef7d4ca46580",
+     "size": 512000
+    },
+    {
+     "edit": "transform",
+     "file": "021_archive_base1_v2_transform.bin",
+     "kind": "archive",
+     "name": "archive_base1_v2_transform",
+     "parent": "archive_base1",
+     "sha256": "183cb2f25ea6dc44f553783f11c62c4f00426a378af5e171b92df467943d4aae",
+     "size": 593920
+    },
+    {
+     "edit": "header",
+     "file": "022_mesh_base0_v0_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v0_header",
+     "parent": "mesh_base0",
+     "sha256": "d10eb6ada8b978fa88123547ba3fc71fc90d530f16bf5b7e3c2da0e74103c07a",
+     "size": 749984
+    },
+    {
+     "edit": "insert",
+     "file": "023_pointcloud_base0_v0_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v0_insert",
+     "parent": "pointcloud_base0",
+     "sha256": "4229a5aee595b3ef614063cb1d7aa426ab411d61acf0d9b7e404474fe8bfbfb0",
+     "size": 1000988
+    },
+    {
+     "edit": "exact",
+     "file": "024_raster_base2_v2_exact.bin",
+     "kind": "raster",
+     "name": "raster_base2_v2_exact",
+     "parent": "raster_base2",
+     "sha256": "d938fe3bd9a261c3a712b2d901d7dcb0f40d30e49aaf542080270bad311a8524",
+     "size": 917568
+    },
+    {
+     "edit": "header",
+     "file": "025_binary_base0_v2_header.bin",
+     "kind": "binary",
+     "name": "binary_base0_v2_header",
+     "parent": "binary_base0",
+     "sha256": "e3f4baf37a9a6f3250cc0a7f0a8cad1475634603602a1e370fff1b7ff7f66981",
+     "size": 500000
+    },
+    {
+     "edit": "exact",
+     "file": "026_mesh_base2_v2_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v2_exact",
+     "parent": "mesh_base2",
+     "sha256": "981cf6c75ac39ed6c1f8d0f14c4bd923bf13fdfc9b7a51de9d640c637040c1d4",
+     "size": 749984
+    },
+    {
+     "edit": "append",
+     "file": "027_raster_base1_v2_append.bin",
+     "kind": "raster",
+     "name": "raster_base1_v2_append",
+     "parent": "raster_base1",
+     "sha256": "54ac43edc53228377d67467c9ee25b8bdfdea3925712044c353fe44b725165dd",
+     "size": 926743
+    },
+    {
+     "edit": "inplace",
+     "file": "028_archive_base0_v2_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base0_v2_inplace",
+     "parent": "archive_base0",
+     "sha256": "90ba29c1b24495c67f2ede98f8291f5616a5340dae453533c24601e113022264",
+     "size": 542720
+    },
+    {
+     "edit": "transform",
+     "file": "029_pointcloud_base2_v1_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v1_transform",
+     "parent": "pointcloud_base2",
+     "sha256": "e7cf484ef7850e729c4b5689fc467d35fbbb625d5545b4fe0776a2d4c8b1a58a",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "030_raster_base0_v0_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v0_append",
+     "parent": "raster_base0",
+     "sha256": "9b13b748362b7279025e22646738699f612b2c6e52807056f624dc9f7e8b4a6b",
+     "size": 926743
+    },
+    {
+     "edit": "inplace",
+     "file": "031_pointcloud_base1_v2_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v2_inplace",
+     "parent": "pointcloud_base1",
+     "sha256": "b751666b7f0b5437b151cf59af76d37aa8c0b60bc12f8be4f778ad082d35157c",
+     "size": 999987
+    },
+    {
+     "edit": "insert",
+     "file": "032_pointcloud_base1_v0_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v0_insert",
+     "parent": "pointcloud_base1",
+     "sha256": "ea945139a31e4c356c60647a5654db60a3c4b29cdbe6b926017c69ac3c06866b",
+     "size": 1000988
+    },
+    {
+     "edit": "append",
+     "file": "033_archive_base0_v1_append.bin",
+     "kind": "archive",
+     "name": "archive_base0_v1_append",
+     "parent": "archive_base0",
+     "sha256": "bbc63049da61040e2f6458853cc7c6f288db5359e96fd03cbafb8420d6d9b113",
+     "size": 548147
+    },
+    {
+     "edit": "inplace",
+     "file": "034_binary_base1_v2_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base1_v2_inplace",
+     "parent": "binary_base1",
+     "sha256": "ff11adf40326ad2c274364825aad237e0b831837d62235ab5212607f6f85b29d",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "035_raster_base2_v0_header.bin",
+     "kind": "raster",
+     "name": "raster_base2_v0_header",
+     "parent": "raster_base2",
+     "sha256": "c4046d8498d1d7457aa830c1a161368a36198bc1b7489765a0da8c62e6c41a84",
+     "size": 917568
+    },
+    {
+     "edit": "exact",
+     "file": "036_mesh_base1_v2_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v2_exact",
+     "parent": "mesh_base1",
+     "sha256": "e67e6de9a315215b15224dcf47e87475b2141ca0c8ba784b3c290aad3f0f2137",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "037_pointcloud_base3_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v1_exact",
+     "parent": "pointcloud_base3",
+     "sha256": "041a71ff9dded6d48a9f6f80d3cbcb758c90966e3ea29e713acf472191e4c912",
+     "size": 999987
+    },
+    {
+     "edit": "inplace",
+     "file": "038_mesh_base1_v0_inplace.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v0_inplace",
+     "parent": "mesh_base1",
+     "sha256": "8b3b997d6d98afcf7ab25b52e60d1263f8b775028e22b77dbf6463d9ab1151b3",
+     "size": 749984
+    },
+    {
+     "edit": "delete",
+     "file": "039_mesh_base1_v1_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v1_delete",
+     "parent": "mesh_base1",
+     "sha256": "5d0ecaa1a43a8bf2d821644504bbad4df1e14384baff81e6bf49abe943b7248d",
+     "size": 748983
+    },
+    {
+     "edit": "exact",
+     "file": "040_archive_base3_v0_exact.bin",
+     "kind": "archive",
+     "name": "archive_base3_v0_exact",
+     "parent": "archive_base3",
+     "sha256": "05d5e0940a36378521d650ba93fbed339301f053772f4ad1922aef7d4ca46580",
+     "size": 512000
+    },
+    {
+     "edit": "insert",
+     "file": "041_pointcloud_base0_v1_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v1_insert",
+     "parent": "pointcloud_base0",
+     "sha256": "28f0ac736d8cd7c513849b18ffb38ec9b934c007f5401e98139ba6c2ee95e8f8",
+     "size": 1000988
+    },
+    {
+     "edit": "header",
+     "file": "042_pointcloud_base0_v2_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v2_header",
+     "parent": "pointcloud_base0",
+     "sha256": "346b0faf873674c8668c12fc48ebe58689c0982a49fb6f01e781d1ab63d28bd2",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "043_pointcloud_base3_v0_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v0_append",
+     "parent": "pointcloud_base3",
+     "sha256": "80e7be42ef5c1f0ac7ebe9caa3c456cf53a2f2454a0f718ab365ee6625f7fd10",
+     "size": 1009986
+    },
+    {
+     "edit": "header",
+     "file": "044_pointcloud_base2_v0_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v0_header",
+     "parent": "pointcloud_base2",
+     "sha256": "01a26eb1d034f900e2b7a5e5c022750bdefc09acb2988d813671e0eac837109b",
+     "size": 999987
+    },
+    {
+     "edit": "insert",
+     "file": "045_archive_base2_v1_insert.bin",
+     "kind": "archive",
+     "name": "archive_base2_v1_insert",
+     "parent": "archive_base2",
+     "sha256": "9d1e520e5dd0c042b3baa4999a8f74c53d3e0e2ebbee220763ebbbd59e26db55",
+     "size": 553961
+    },
+    {
+     "edit": "insert",
+     "file": "046_raster_base1_v0_insert.bin",
+     "kind": "raster",
+     "name": "raster_base1_v0_insert",
+     "parent": "raster_base1",
+     "sha256": "83d25cfa14295bd2d85e8ccdbeb22dc8d4f65f8e28e6dcf17f86ae557b55917a",
+     "size": 918569
+    },
+    {
+     "edit": "exact",
+     "file": "047_archive_base2_v0_exact.bin",
+     "kind": "archive",
+     "name": "archive_base2_v0_exact",
+     "parent": "archive_base2",
+     "sha256": "277b6bcaeaf0c1f152bb7d3f30657031c5525ba07440f6f5f21f3970f78231f3",
+     "size": 552960
+    },
+    {
+     "edit": "delete",
+     "file": "048_archive_base3_v2_delete.bin",
+     "kind": "archive",
+     "name": "archive_base3_v2_delete",
+     "parent": "archive_base3",
+     "sha256": "708fc5906bc3dd351c013d924c0a478cf00f09425ff45e6b26e2b4cc13bb9c54",
+     "size": 510999
+    },
+    {
+     "edit": "transform",
+     "file": "049_pointcloud_base2_v2_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v2_transform",
+     "parent": "pointcloud_base2",
+     "sha256": "e7cf484ef7850e729c4b5689fc467d35fbbb625d5545b4fe0776a2d4c8b1a58a",
+     "size": 999987
+    },
+    {
+     "edit": "transform",
+     "file": "050_pointcloud_base1_v1_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v1_transform",
+     "parent": "pointcloud_base1",
+     "sha256": "136c23a9ca929ec8329e28b6b4589227ef38190fd94d132776b2441063c3bf17",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "051_pointcloud_base3_v2_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v2_append",
+     "parent": "pointcloud_base3",
+     "sha256": "5007cfbb5026d0cbb415103a404b0821741832925f236e85b84ebff7df5d2492",
+     "size": 1009986
+    },
+    {
+     "edit": "append",
+     "file": "052_archive_base1_v1_append.bin",
+     "kind": "archive",
+     "name": "archive_base1_v1_append",
+     "parent": "archive_base1",
+     "sha256": "af8af82357fadd729765f1811674d7802b94e4ea6e53b931ecb6e0e7ae94ce06",
+     "size": 599859
+    },
+    {
+     "edit": "reorder",
+     "file": "053_binary_base1_v1_reorder.bin",
+     "kind": "binary",
+     "name": "binary_base1_v1_reorder",
+     "parent": "binary_base1",
+     "sha256": "b11feb2794afb157d01ee3edd4960b1f3615354cf94b03b8f809d239e7b0faac",
+     "size": 500000
+    },
+    {
+     "edit": "insert",
+     "file": "054_binary_base0_v0_insert.bin",
+     "kind": "binary",
+     "name": "binary_base0_v0_insert",
+     "parent": "binary_base0",
+     "sha256": "d09e57b9347e75e23924945542699fddd03cd85a526120478c7e71d67ff8cf9d",
+     "size": 501001
+    },
+    {
+     "edit": "insert",
+     "file": "055_mesh_base2_v0_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v0_insert",
+     "parent": "mesh_base2",
+     "sha256": "4655dc32336c15553091227d7629561ef189a8fe8331352ba4da2e7b8c2e5cad",
+     "size": 750985
+    },
+    {
+     "edit": "insert",
+     "file": "056_archive_base1_v0_insert.bin",
+     "kind": "archive",
+     "name": "archive_base1_v0_insert",
+     "parent": "archive_base1",
+     "sha256": "d030995ad7de64ae5cb3c672c565365f112c84a059d5307cbd575af1fc2932d6",
+     "size": 594921
+    },
+    {
+     "edit": "reorder",
+     "file": "057_raster_base0_v2_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base0_v2_reorder",
+     "parent": "raster_base0",
+     "sha256": "946e45c159ad42a270a9a6e0ea8fb71aa7fcf1d9efb97664b44b03a12b270f96",
+     "size": 917568
+    },
+    {
+     "edit": "transform",
+     "file": "058_binary_base0_v1_transform.bin",
+     "kind": "binary",
+     "name": "binary_base0_v1_transform",
+     "parent": "binary_base0",
+     "sha256": "32ab004da7f03666329745c083a91180549d6728e63121af10a53c794a6ec8a5",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "059_raster_base1_v1_append.bin",
+     "kind": "raster",
+     "name": "raster_base1_v1_append",
+     "parent": "raster_base1",
+     "sha256": "92539a8b404e9be9b8efa7987c83d370dd0c607dc8d4c34fb3f717c2b4411db5",
+     "size": 926743
+    },
+    {
+     "edit": "inplace",
+     "file": "060_raster_base2_v1_inplace.bin",
+     "kind": "raster",
+     "name": "raster_base2_v1_inplace",
+     "parent": "raster_base2",
+     "sha256": "3c63bcb89de416df9688f0c3007b3baf17613c57c6b94e4d36d552fc9ff7c648",
+     "size": 917568
+    },
+    {
+     "edit": "exact",
+     "file": "061_archive_base2_v2_exact.bin",
+     "kind": "archive",
+     "name": "archive_base2_v2_exact",
+     "parent": "archive_base2",
+     "sha256": "277b6bcaeaf0c1f152bb7d3f30657031c5525ba07440f6f5f21f3970f78231f3",
+     "size": 552960
+    },
+    {
+     "edit": "append",
+     "file": "062_raster_base0_v1_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v1_append",
+     "parent": "raster_base0",
+     "sha256": "8d50885932459cd146e4e839823df68e2ae328169abb74a8ee24e995a4f92f81",
+     "size": 926743
+    },
+    {
+     "edit": "header",
+     "file": "063_archive_base0_v0_header.bin",
+     "kind": "archive",
+     "name": "archive_base0_v0_header",
+     "parent": "archive_base0",
+     "sha256": "f994715155dc42460f42e09fed85ec5237fd9c1b01a132436806c1955fa573c5",
+     "size": 542720
+    }
+   ],
+   "generator_version": "2",
+   "logical_bytes": 48889885,
+   "p_exact": 0.2,
+   "scale": 0.5,
+   "seed": 2
+  },
+  {
+   "derived_per_base": 3,
+   "files": [
+    {
+     "edit": "base",
+     "file": "000_pointcloud_base0.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0",
+     "parent": null,
+     "sha256": "8fcadcc991f94457698bd8d21d0b1f775f45f65cd33be15c66ced92de54414e2",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "001_pointcloud_base1.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1",
+     "parent": null,
+     "sha256": "539208b9ecdb86e17658eb97841c8c23604e1e1146e389b2dbe0f4502bad49f7",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "002_pointcloud_base2.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2",
+     "parent": null,
+     "sha256": "e0ee6d628e6d2db169fb7731a68189853a880e9b7b85b67ecd7071381bd61f38",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "003_pointcloud_base3.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3",
+     "parent": null,
+     "sha256": "08d10b7b48a86330d59805ba333465287036f68e43ee5060db37e9155b0cc71b",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "004_raster_base0.bin",
+     "kind": "raster",
+     "name": "raster_base0",
+     "parent": null,
+     "sha256": "208c1fc95df355413e1e1fd5a3fd847900df6b7649b91e5eb8c35c8b63888fb7",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "005_raster_base1.bin",
+     "kind": "raster",
+     "name": "raster_base1",
+     "parent": null,
+     "sha256": "46746de4eb2010e63bccd88bc82f7e7b2079b67ef7e52ba3b38e4f321c0c4566",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "006_raster_base2.bin",
+     "kind": "raster",
+     "name": "raster_base2",
+     "parent": null,
+     "sha256": "9bc163a874f7cba16f9045c78c4ff01c0503189f7bcefdba3437a60e669c42a9",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "007_mesh_base0.bin",
+     "kind": "mesh",
+     "name": "mesh_base0",
+     "parent": null,
+     "sha256": "0ad8f42e122a163f0a678a1f84211f30dab493c0599b573eeb9433708d036682",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "008_mesh_base1.bin",
+     "kind": "mesh",
+     "name": "mesh_base1",
+     "parent": null,
+     "sha256": "b47997cfee511347e3b3dc27ffa64903c06ec237c5800a54ec418818ab85b94e",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "009_mesh_base2.bin",
+     "kind": "mesh",
+     "name": "mesh_base2",
+     "parent": null,
+     "sha256": "9ce4600e87573bbd97a6bd5609f351f37c3e07f8501d31cfb91e923481fadc1c",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "010_archive_base0.bin",
+     "kind": "archive",
+     "name": "archive_base0",
+     "parent": null,
+     "sha256": "0422ce6a402d8a4017d78bea6a43d9b5cd14097c3ba95640f4ea9477fc829d39",
+     "size": 532480
+    },
+    {
+     "edit": "base",
+     "file": "011_archive_base1.bin",
+     "kind": "archive",
+     "name": "archive_base1",
+     "parent": null,
+     "sha256": "86c86d574f09a5ba541a7dc635bda9ab88896927b8b66ab013940f5edc15da0a",
+     "size": 614400
+    },
+    {
+     "edit": "base",
+     "file": "012_archive_base2.bin",
+     "kind": "archive",
+     "name": "archive_base2",
+     "parent": null,
+     "sha256": "96493f2eaf4aec67d466e22809b0954a2b4d67c53ec8deb5a1d014cd89a4cf06",
+     "size": 563200
+    },
+    {
+     "edit": "base",
+     "file": "013_archive_base3.bin",
+     "kind": "archive",
+     "name": "archive_base3",
+     "parent": null,
+     "sha256": "9fcd903929c2bae03723aa69c13a491052c9446ea6da8f1fb936390ca04a3e7c",
+     "size": 583680
+    },
+    {
+     "edit": "base",
+     "file": "014_binary_base0.bin",
+     "kind": "binary",
+     "name": "binary_base0",
+     "parent": null,
+     "sha256": "d342cc55152030d3b5d0d5ef035b5faff96aeabae6aed9a91e5cd9e0490cd65c",
+     "size": 500000
+    },
+    {
+     "edit": "base",
+     "file": "015_binary_base1.bin",
+     "kind": "binary",
+     "name": "binary_base1",
+     "parent": null,
+     "sha256": "280f44df032753be49f03eecc79d7729535e439c8fed0d2da425fbb5ea0e7b2a",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "016_raster_base0_v0_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v0_append",
+     "parent": "raster_base0",
+     "sha256": "0a6318fbd7634527a3689a7f941abf048d0fa1f67fe140b727eba656b615d963",
+     "size": 926743
+    },
+    {
+     "edit": "insert",
+     "file": "017_mesh_base0_v2_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v2_insert",
+     "parent": "mesh_base0",
+     "sha256": "4700615fe00e24eea8ce3525cb33010d0153ac85250e8c723275c215395c4b44",
+     "size": 750985
+    },
+    {
+     "edit": "delete",
+     "file": "018_mesh_base0_v0_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v0_delete",
+     "parent": "mesh_base0",
+     "sha256": "bf60816679de319af58c2564f53fa1878a3f77df28702408b074a477b3141d52",
+     "size": 748983
+    },
+    {
+     "edit": "reorder",
+     "file": "019_mesh_base0_v1_reorder.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v1_reorder",
+     "parent": "mesh_base0",
+     "sha256": "435ada263d6484271ed1c2cf34d50ab0cbf22c5ef452289e35a1a2a0a673b909",
+     "size": 749984
+    },
+    {
+     "edit": "append",
+     "file": "020_raster_base0_v2_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v2_append",
+     "parent": "raster_base0",
+     "sha256": "b6092128601cf3d1327ad8dfe9ac7c4732a56361fea6383a0798a972e54b8ea4",
+     "size": 926743
+    },
+    {
+     "edit": "exact",
+     "file": "021_pointcloud_base2_v0_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v0_exact",
+     "parent": "pointcloud_base2",
+     "sha256": "e0ee6d628e6d2db169fb7731a68189853a880e9b7b85b67ecd7071381bd61f38",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "022_archive_base1_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base1_v1_exact",
+     "parent": "archive_base1",
+     "sha256": "86c86d574f09a5ba541a7dc635bda9ab88896927b8b66ab013940f5edc15da0a",
+     "size": 614400
+    },
+    {
+     "edit": "header",
+     "file": "023_binary_base1_v0_header.bin",
+     "kind": "binary",
+     "name": "binary_base1_v0_header",
+     "parent": "binary_base1",
+     "sha256": "bddac8dfe683bcfe1428e27df4187ff9d45dc493b29583c504aa7a12d2f941e9",
+     "size": 500000
+    },
+    {
+     "edit": "transform",
+     "file": "024_archive_base0_v0_transform.bin",
+     "kind": "archive",
+     "name": "archive_base0_v0_transform",
+     "parent": "archive_base0",
+     "sha256": "49981ae5aefedab95944d09bae235427dc7be28f04aed9e3d6fe7299240ad82d",
+     "size": 532480
+    },
+    {
+     "edit": "insert",
+     "file": "025_pointcloud_base3_v2_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v2_insert",
+     "parent": "pointcloud_base3",
+     "sha256": "cff2d18dd543b0c4a772c141bb9dd5e0432394f0c656b0ddafbc6ea3182a529a",
+     "size": 1000988
+    },
+    {
+     "edit": "transform",
+     "file": "026_archive_base2_v2_transform.bin",
+     "kind": "archive",
+     "name": "archive_base2_v2_transform",
+     "parent": "archive_base2",
+     "sha256": "dfec64bc928060627eaf34b36ada8b975f73cbfaa7eaa06686b2050334fc628c",
+     "size": 563200
+    },
+    {
+     "edit": "exact",
+     "file": "027_pointcloud_base3_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v1_exact",
+     "parent": "pointcloud_base3",
+     "sha256": "08d10b7b48a86330d59805ba333465287036f68e43ee5060db37e9155b0cc71b",
+     "size": 999987
+    },
+    {
+     "edit": "header",
+     "file": "028_pointcloud_base0_v2_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v2_header",
+     "parent": "pointcloud_base0",
+     "sha256": "6d8fdbfe213b5def03b34a8e73989fdda296307c0e08ff4f1011e9dba9900b96",
+     "size": 999987
+    },
+    {
+     "edit": "header",
+     "file": "029_raster_base0_v1_header.bin",
+     "kind": "raster",
+     "name": "raster_base0_v1_header",
+     "parent": "raster_base0",
+     "sha256": "03f3d30699d51ba5f8cfd2b0a88ef778fc0a2c8d6844a830ce2ad7e7b6a5e1de",
+     "size": 917568
+    },
+    {
+     "edit": "reorder",
+     "file": "030_archive_base3_v0_reorder.bin",
+     "kind": "archive",
+     "name": "archive_base3_v0_reorder",
+     "parent": "archive_base3",
+     "sha256": "bd479184641baaca3b41ecd9d45d9e9ec1c27204e4c285a60fa451359489abca",
+     "size": 583680
+    },
+    {
+     "edit": "header",
+     "file": "031_binary_base0_v2_header.bin",
+     "kind": "binary",
+     "name": "binary_base0_v2_header",
+     "parent": "binary_base0",
+     "sha256": "1440ce5aaf977ce1e0dab7434da16c307bfb4c6c6666e131e7bb3336dc418875",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "032_pointcloud_base2_v2_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v2_header",
+     "parent": "pointcloud_base2",
+     "sha256": "8b50d32e9116a2ec61a8233ef7ae503e934623db6c8fc3921e50a46f2c5d5c31",
+     "size": 999987
+    },
+    {
+     "edit": "inplace",
+     "file": "033_binary_base0_v0_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base0_v0_inplace",
+     "parent": "binary_base0",
+     "sha256": "a8af1b01454b1c17f53bd4c3c3948b88df0671073cd43ecc4f9594ed98025806",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "034_archive_base3_v2_header.bin",
+     "kind": "archive",
+     "name": "archive_base3_v2_header",
+     "parent": "archive_base3",
+     "sha256": "5142f0202811fbf87da3c0fe58c1e1859f381949414283d3867eb24d6db00c5a",
+     "size": 583680
+    },
+    {
+     "edit": "reorder",
+     "file": "035_raster_base1_v1_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base1_v1_reorder",
+     "parent": "raster_base1",
+     "sha256": "81c6f8b55060c46bf2b804d685cef4318f9e10fdb01cc815a22c39439732d0b0",
+     "size": 917568
+    },
+    {
+     "edit": "exact",
+     "file": "036_mesh_base1_v2_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v2_exact",
+     "parent": "mesh_base1",
+     "sha256": "b47997cfee511347e3b3dc27ffa64903c06ec237c5800a54ec418818ab85b94e",
+     "size": 749984
+    },
+    {
+     "edit": "delete",
+     "file": "037_mesh_base1_v0_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v0_delete",
+     "parent": "mesh_base1",
+     "sha256": "0e7be8a435e07bf721b93a998e000abd3f0f9cbf28e43e3e322e7dfa40eaeff2",
+     "size": 748983
+    },
+    {
+     "edit": "inplace",
+     "file": "038_pointcloud_base2_v1_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v1_inplace",
+     "parent": "pointcloud_base2",
+     "sha256": "8e689d15ad3639c464743e64ce6e5934f8b7963e9d9e5e0d2fe71ba9d1cfc0bc",
+     "size": 999987
+    },
+    {
+     "edit": "delete",
+     "file": "039_raster_base2_v1_delete.bin",
+     "kind": "raster",
+     "name": "raster_base2_v1_delete",
+     "parent": "raster_base2",
+     "sha256": "1176730da91505b57b2cab04ce3dba573cd6002515298926c275bde7c396836e",
+     "size": 916567
+    },
+    {
+     "edit": "transform",
+     "file": "040_pointcloud_base0_v1_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v1_transform",
+     "parent": "pointcloud_base0",
+     "sha256": "047914dbc37eb8f9565a696afbbf1227f0e42b3c95c5a4b7899ef268ce4059a1",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "041_binary_base1_v2_append.bin",
+     "kind": "binary",
+     "name": "binary_base1_v2_append",
+     "parent": "binary_base1",
+     "sha256": "a56426a9bc36cb8d3b3436f1367983d558a983254f3f1080d1a05d0108902e19",
+     "size": 505000
+    },
+    {
+     "edit": "reorder",
+     "file": "042_archive_base3_v1_reorder.bin",
+     "kind": "archive",
+     "name": "archive_base3_v1_reorder",
+     "parent": "archive_base3",
+     "sha256": "f01e7aa285a973e50f3d8a0d0e174ae03494b6e9c6b689c89f98aad1e58f6d66",
+     "size": 583680
+    },
+    {
+     "edit": "inplace",
+     "file": "043_binary_base0_v1_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base0_v1_inplace",
+     "parent": "binary_base0",
+     "sha256": "93369e95e966fb1a75b9399c274941c6c22f18b55d8e8800f177828a8e57a8d6",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "044_mesh_base2_v2_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v2_header",
+     "parent": "mesh_base2",
+     "sha256": "2676337c890a378d8b24560732f5a78143fb3c5a9516378d0476234a7c83010b",
+     "size": 749984
+    },
+    {
+     "edit": "header",
+     "file": "045_raster_base1_v0_header.bin",
+     "kind": "raster",
+     "name": "raster_base1_v0_header",
+     "parent": "raster_base1",
+     "sha256": "27f1930648f92adab9e2f11ec93dd230fed63671d56e88e81dc46436220293bd",
+     "size": 917568
+    },
+    {
+     "edit": "delete",
+     "file": "046_archive_base0_v2_delete.bin",
+     "kind": "archive",
+     "name": "archive_base0_v2_delete",
+     "parent": "archive_base0",
+     "sha256": "8d5603a5d478dd382a075b99b37634f658086dd01083b0c5010020aba700e8e2",
+     "size": 531479
+    },
+    {
+     "edit": "insert",
+     "file": "047_pointcloud_base3_v0_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v0_insert",
+     "parent": "pointcloud_base3",
+     "sha256": "578cc6c040c32c851b2af74f82eec550bbfa1224db5f5e1d9dd793fcd4512ed4",
+     "size": 1000988
+    },
+    {
+     "edit": "append",
+     "file": "048_mesh_base2_v1_append.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v1_append",
+     "parent": "mesh_base2",
+     "sha256": "0bf2a01c7fc5297eb04bbda602ec738fe8e4a1618eba14cb812056a7c1d4c4a6",
+     "size": 757483
+    },
+    {
+     "edit": "insert",
+     "file": "049_raster_base1_v2_insert.bin",
+     "kind": "raster",
+     "name": "raster_base1_v2_insert",
+     "parent": "raster_base1",
+     "sha256": "5bfdb228c5f4c4312b0692a7fa513ca9e10b76ac96669f73b868b587d299873b",
+     "size": 918569
+    },
+    {
+     "edit": "exact",
+     "file": "050_archive_base1_v0_exact.bin",
+     "kind": "archive",
+     "name": "archive_base1_v0_exact",
+     "parent": "archive_base1",
+     "sha256": "86c86d574f09a5ba541a7dc635bda9ab88896927b8b66ab013940f5edc15da0a",
+     "size": 614400
+    },
+    {
+     "edit": "delete",
+     "file": "051_archive_base2_v1_delete.bin",
+     "kind": "archive",
+     "name": "archive_base2_v1_delete",
+     "parent": "archive_base2",
+     "sha256": "4a80abd835a00f1146902f2182ac20f82f573942eee1a9743e2b7eb4f1230a24",
+     "size": 562199
+    },
+    {
+     "edit": "reorder",
+     "file": "052_pointcloud_base1_v0_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v0_reorder",
+     "parent": "pointcloud_base1",
+     "sha256": "b31ed37795001f09b6accc23c6208cc9b60978981df1e85db54614a5dcdc2c4d",
+     "size": 999987
+    },
+    {
+     "edit": "transform",
+     "file": "053_pointcloud_base1_v2_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v2_transform",
+     "parent": "pointcloud_base1",
+     "sha256": "ae94105b364f10493ba3c4c966a047699ac30d44feb23631c1d8848e7ae6d948",
+     "size": 999987
+    },
+    {
+     "edit": "delete",
+     "file": "054_pointcloud_base1_v1_delete.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v1_delete",
+     "parent": "pointcloud_base1",
+     "sha256": "580a4f5609c6e74b702b2baf0178e58538fd3d9f234e546f2cc575ce5dccb736",
+     "size": 998986
+    },
+    {
+     "edit": "exact",
+     "file": "055_archive_base2_v0_exact.bin",
+     "kind": "archive",
+     "name": "archive_base2_v0_exact",
+     "parent": "archive_base2",
+     "sha256": "96493f2eaf4aec67d466e22809b0954a2b4d67c53ec8deb5a1d014cd89a4cf06",
+     "size": 563200
+    },
+    {
+     "edit": "transform",
+     "file": "056_raster_base2_v0_transform.bin",
+     "kind": "raster",
+     "name": "raster_base2_v0_transform",
+     "parent": "raster_base2",
+     "sha256": "d4943e50049fb58ba755981e0826d5c7168977c68ce4a51d58841c6ca64f7cfb",
+     "size": 917568
+    },
+    {
+     "edit": "header",
+     "file": "057_raster_base2_v2_header.bin",
+     "kind": "raster",
+     "name": "raster_base2_v2_header",
+     "parent": "raster_base2",
+     "sha256": "5ecc3b874e92fbdd0697d8439f7796886529462f1d101703e9059bdedd5b4d44",
+     "size": 917568
+    },
+    {
+     "edit": "header",
+     "file": "058_archive_base1_v2_header.bin",
+     "kind": "archive",
+     "name": "archive_base1_v2_header",
+     "parent": "archive_base1",
+     "sha256": "dcfc9728564cc6916af560c0681db2fb9beeb7ffa981516ffb9b15f63bccfffb",
+     "size": 614400
+    },
+    {
+     "edit": "delete",
+     "file": "059_mesh_base2_v0_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v0_delete",
+     "parent": "mesh_base2",
+     "sha256": "46c8fbd7044b64c1949e8f35dd87794c47aa043bb1bec5be4f655e4ac216aeb2",
+     "size": 748983
+    },
+    {
+     "edit": "transform",
+     "file": "060_mesh_base1_v1_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v1_transform",
+     "parent": "mesh_base1",
+     "sha256": "a30aed0c89908b7a0c227d484c28e8c4a59ce4dd775195f69a228f65e1f90f7f",
+     "size": 749984
+    },
+    {
+     "edit": "append",
+     "file": "061_archive_base0_v1_append.bin",
+     "kind": "archive",
+     "name": "archive_base0_v1_append",
+     "parent": "archive_base0",
+     "sha256": "b68d4b88cf9eb26b5d3a4fce6fb3fc9037471861fc829b41f1f8e00d3b189150",
+     "size": 537804
+    },
+    {
+     "edit": "inplace",
+     "file": "062_pointcloud_base0_v0_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v0_inplace",
+     "parent": "pointcloud_base0",
+     "sha256": "e31e502f9ef2a2ec3decdd7143a7493628aa4de8776c3d68162c7164b7df8834",
+     "size": 999987
+    },
+    {
+     "edit": "transform",
+     "file": "063_binary_base1_v1_transform.bin",
+     "kind": "binary",
+     "name": "binary_base1_v1_transform",
+     "parent": "binary_base1",
+     "sha256": "f3db9772ec6a132c66f02c990d76f3415432f6540743afffeb37bae7750c8fd2",
+     "size": 500000
+    }
+   ],
+   "generator_version": "2",
+   "logical_bytes": 49218626,
+   "p_exact": 0.2,
+   "scale": 0.5,
+   "seed": 3
+  },
+  {
+   "derived_per_base": 3,
+   "files": [
+    {
+     "edit": "base",
+     "file": "000_pointcloud_base0.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0",
+     "parent": null,
+     "sha256": "62313adc82af3d055d4f927d443ed74296dc7c29261d9c8bf26bd1604543d158",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "001_pointcloud_base1.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1",
+     "parent": null,
+     "sha256": "b72254b38cfb0e77ee39e0e048aa11a517e81fb8823b67d6d917162467f40159",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "002_pointcloud_base2.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2",
+     "parent": null,
+     "sha256": "2195393c81c625d35045b9a1dce51e6c15cc88e838425539027480c746a9ed2b",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "003_pointcloud_base3.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3",
+     "parent": null,
+     "sha256": "af86c3e4bf07c8cbc7ff8905af94a82aebbc94c710fab2b462df1ffa4748114d",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "004_raster_base0.bin",
+     "kind": "raster",
+     "name": "raster_base0",
+     "parent": null,
+     "sha256": "a8995d2aa97de032cf110080ecdfdbd56a9e030b773835ac37d611038016a956",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "005_raster_base1.bin",
+     "kind": "raster",
+     "name": "raster_base1",
+     "parent": null,
+     "sha256": "1309a401ee32153a2e5d7833d4b026fadf0e8ae60215c1f65379e0ce1fcc5ebb",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "006_raster_base2.bin",
+     "kind": "raster",
+     "name": "raster_base2",
+     "parent": null,
+     "sha256": "37e3736a6eb2e7634de64722a1c825bf6dd27b5de7556b39c55cd2aefcaac821",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "007_mesh_base0.bin",
+     "kind": "mesh",
+     "name": "mesh_base0",
+     "parent": null,
+     "sha256": "38feab53c79511f44f57690bcf8df9b6e85949a53efb4f6bfa5958777361b381",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "008_mesh_base1.bin",
+     "kind": "mesh",
+     "name": "mesh_base1",
+     "parent": null,
+     "sha256": "28dc2b057beb58cf070d3c7e4e0755c08e402ad446ecf5455eed19fbdb41a997",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "009_mesh_base2.bin",
+     "kind": "mesh",
+     "name": "mesh_base2",
+     "parent": null,
+     "sha256": "728b7be3e0679fa432f03e7b2c793ba8ecde4e2015807232365ddb6c230c8ae1",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "010_archive_base0.bin",
+     "kind": "archive",
+     "name": "archive_base0",
+     "parent": null,
+     "sha256": "2d74003601974aed1f60f753217cec8229445e25cbd6d8f82869e712b62b8934",
+     "size": 563200
+    },
+    {
+     "edit": "base",
+     "file": "011_archive_base1.bin",
+     "kind": "archive",
+     "name": "archive_base1",
+     "parent": null,
+     "sha256": "5b5a12caa1b4b6b8a48258ef5f307b043e80221f804c71cdaa7b78a3b746bd93",
+     "size": 655360
+    },
+    {
+     "edit": "base",
+     "file": "012_archive_base2.bin",
+     "kind": "archive",
+     "name": "archive_base2",
+     "parent": null,
+     "sha256": "e4dcc72b79521a232e6e51110d1e949452863cb649d3c714b5ddfc64fee18fef",
+     "size": 655360
+    },
+    {
+     "edit": "base",
+     "file": "013_archive_base3.bin",
+     "kind": "archive",
+     "name": "archive_base3",
+     "parent": null,
+     "sha256": "c91c4c9902448079f1a861c756763f65d6399ce213cb60f63715e4d238e7e91e",
+     "size": 532480
+    },
+    {
+     "edit": "base",
+     "file": "014_binary_base0.bin",
+     "kind": "binary",
+     "name": "binary_base0",
+     "parent": null,
+     "sha256": "fda892fcf5ffc3405a00b19d5fb7ff6fad3ce3040bcd49e891023f79b661b1b2",
+     "size": 500000
+    },
+    {
+     "edit": "base",
+     "file": "015_binary_base1.bin",
+     "kind": "binary",
+     "name": "binary_base1",
+     "parent": null,
+     "sha256": "5923c6d4b8ee077f4f8812554c91cc984895daf51a63f899360acf343c7e5d26",
+     "size": 500000
+    },
+    {
+     "edit": "insert",
+     "file": "016_mesh_base2_v0_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v0_insert",
+     "parent": "mesh_base2",
+     "sha256": "744ff4416f317e994a959a3dba44c6045dec5dcc50d6a5628160d3672da7aaec",
+     "size": 750985
+    },
+    {
+     "edit": "exact",
+     "file": "017_archive_base2_v0_exact.bin",
+     "kind": "archive",
+     "name": "archive_base2_v0_exact",
+     "parent": "archive_base2",
+     "sha256": "e4dcc72b79521a232e6e51110d1e949452863cb649d3c714b5ddfc64fee18fef",
+     "size": 655360
+    },
+    {
+     "edit": "inplace",
+     "file": "018_archive_base0_v0_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base0_v0_inplace",
+     "parent": "archive_base0",
+     "sha256": "18f9336723148eed6aa99ecc707332cfc48ca33e6aee4f9208f111c9f9142299",
+     "size": 563200
+    },
+    {
+     "edit": "reorder",
+     "file": "019_binary_base0_v1_reorder.bin",
+     "kind": "binary",
+     "name": "binary_base0_v1_reorder",
+     "parent": "binary_base0",
+     "sha256": "eb3c74a5ec8efbc80b5f2fd22e734b3160e2bdcab32448ebe38fb22990c4fcfe",
+     "size": 500000
+    },
+    {
+     "edit": "transform",
+     "file": "020_pointcloud_base1_v0_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v0_transform",
+     "parent": "pointcloud_base1",
+     "sha256": "46230f46983696ff5ae566cd573eb591bf225ee00ad968c869eab0f261695d56",
+     "size": 999987
+    },
+    {
+     "edit": "insert",
+     "file": "021_mesh_base0_v0_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v0_insert",
+     "parent": "mesh_base0",
+     "sha256": "f4ac72b36b5d127ccfb221e4f04d3b38c399514550a1c3e8dec5d1622e732e1c",
+     "size": 750985
+    },
+    {
+     "edit": "exact",
+     "file": "022_archive_base3_v2_exact.bin",
+     "kind": "archive",
+     "name": "archive_base3_v2_exact",
+     "parent": "archive_base3",
+     "sha256": "c91c4c9902448079f1a861c756763f65d6399ce213cb60f63715e4d238e7e91e",
+     "size": 532480
+    },
+    {
+     "edit": "insert",
+     "file": "023_raster_base1_v1_insert.bin",
+     "kind": "raster",
+     "name": "raster_base1_v1_insert",
+     "parent": "raster_base1",
+     "sha256": "cf6aee2c00f1cc1c2001f4d7fb6c179fc973ff3567308358434dedef4a6f312c",
+     "size": 918569
+    },
+    {
+     "edit": "exact",
+     "file": "024_archive_base1_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base1_v1_exact",
+     "parent": "archive_base1",
+     "sha256": "5b5a12caa1b4b6b8a48258ef5f307b043e80221f804c71cdaa7b78a3b746bd93",
+     "size": 655360
+    },
+    {
+     "edit": "insert",
+     "file": "025_pointcloud_base0_v0_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v0_insert",
+     "parent": "pointcloud_base0",
+     "sha256": "b2f0284a8a6896cc537f3bdb6d487919826e9165034025e8fe00d27ccf2b5025",
+     "size": 1000988
+    },
+    {
+     "edit": "inplace",
+     "file": "026_pointcloud_base2_v1_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v1_inplace",
+     "parent": "pointcloud_base2",
+     "sha256": "69d3fa2ea163bdc38c4552447a4350c4c468e52def0b20d553638c7121578f3a",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "027_raster_base1_v2_exact.bin",
+     "kind": "raster",
+     "name": "raster_base1_v2_exact",
+     "parent": "raster_base1",
+     "sha256": "1309a401ee32153a2e5d7833d4b026fadf0e8ae60215c1f65379e0ce1fcc5ebb",
+     "size": 917568
+    },
+    {
+     "edit": "transform",
+     "file": "028_raster_base0_v1_transform.bin",
+     "kind": "raster",
+     "name": "raster_base0_v1_transform",
+     "parent": "raster_base0",
+     "sha256": "bc6af59f3df8b82dea65bfbb5777982862f6b0ac1210059c8ee5d4134c7f5c65",
+     "size": 917568
+    },
+    {
+     "edit": "delete",
+     "file": "029_pointcloud_base2_v0_delete.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v0_delete",
+     "parent": "pointcloud_base2",
+     "sha256": "f6fd7cf2c343ba07aca99f95d2b3954ef56a5a47b7752cd0fed642479869c3e9",
+     "size": 998986
+    },
+    {
+     "edit": "inplace",
+     "file": "030_mesh_base2_v1_inplace.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v1_inplace",
+     "parent": "mesh_base2",
+     "sha256": "00153a59b095feb624cdc42f6c45869debdb859f741b366911c6b104958e832a",
+     "size": 749984
+    },
+    {
+     "edit": "inplace",
+     "file": "031_mesh_base1_v1_inplace.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v1_inplace",
+     "parent": "mesh_base1",
+     "sha256": "5a3d1136d1a97b0dc234f8c56711de5645adf1c55d9819e683b2162f2c7f8a2e",
+     "size": 749984
+    },
+    {
+     "edit": "transform",
+     "file": "032_archive_base1_v2_transform.bin",
+     "kind": "archive",
+     "name": "archive_base1_v2_transform",
+     "parent": "archive_base1",
+     "sha256": "aa879e11eefa266c8ab542417e506553929027fbdef65cf7c75171387901350b",
+     "size": 655360
+    },
+    {
+     "edit": "transform",
+     "file": "033_raster_base2_v0_transform.bin",
+     "kind": "raster",
+     "name": "raster_base2_v0_transform",
+     "parent": "raster_base2",
+     "sha256": "c16ace8a4780250949ca8f3fb8e2572079bca8c638ff1b52e225ffb53312190e",
+     "size": 917568
+    },
+    {
+     "edit": "delete",
+     "file": "034_mesh_base1_v0_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v0_delete",
+     "parent": "mesh_base1",
+     "sha256": "30a51ca31f1a2db0f70f9626c8698966735717dd800bebfda6cd7b1fbfc36a34",
+     "size": 748983
+    },
+    {
+     "edit": "delete",
+     "file": "035_raster_base1_v0_delete.bin",
+     "kind": "raster",
+     "name": "raster_base1_v0_delete",
+     "parent": "raster_base1",
+     "sha256": "b6d45f79198ecdfab7994299ed3c1cf539fb2a363b6ad20567bc58138e367615",
+     "size": 916567
+    },
+    {
+     "edit": "exact",
+     "file": "036_binary_base1_v1_exact.bin",
+     "kind": "binary",
+     "name": "binary_base1_v1_exact",
+     "parent": "binary_base1",
+     "sha256": "5923c6d4b8ee077f4f8812554c91cc984895daf51a63f899360acf343c7e5d26",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "037_binary_base1_v0_append.bin",
+     "kind": "binary",
+     "name": "binary_base1_v0_append",
+     "parent": "binary_base1",
+     "sha256": "4429ef8ff3839427fc604a067390a51b0601142a674921e663d3e2d100ed75c2",
+     "size": 505000
+    },
+    {
+     "edit": "inplace",
+     "file": "038_mesh_base1_v2_inplace.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v2_inplace",
+     "parent": "mesh_base1",
+     "sha256": "e02be134656104bdc58ce3455f1a2574576ccbcdb97838bf63d8e21e57e50a77",
+     "size": 749984
+    },
+    {
+     "edit": "insert",
+     "file": "039_pointcloud_base3_v1_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v1_insert",
+     "parent": "pointcloud_base3",
+     "sha256": "a63c4636275b5d2d3924c69e5060e2908da20864cb4c4c0f2bad62db5667b0a9",
+     "size": 1000988
+    },
+    {
+     "edit": "inplace",
+     "file": "040_pointcloud_base0_v2_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v2_inplace",
+     "parent": "pointcloud_base0",
+     "sha256": "26c3602e00ad6ca24cc084b633477bad732a6c517d3dac94ef6ed0cf1e3f7a46",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "041_archive_base2_v1_append.bin",
+     "kind": "archive",
+     "name": "archive_base2_v1_append",
+     "parent": "archive_base2",
+     "sha256": "ae5becd629b5897e86377374f5ae2ca7ecaae388dbc7835662a47e3bf73cb423",
+     "size": 661913
+    },
+    {
+     "edit": "insert",
+     "file": "042_archive_base0_v2_insert.bin",
+     "kind": "archive",
+     "name": "archive_base0_v2_insert",
+     "parent": "archive_base0",
+     "sha256": "61ade073d4e303465664254ba11223d0d82ad789f3ce23357ebf951024737be8",
+     "size": 564201
+    },
+    {
+     "edit": "insert",
+     "file": "043_binary_base1_v2_insert.bin",
+     "kind": "binary",
+     "name": "binary_base1_v2_insert",
+     "parent": "binary_base1",
+     "sha256": "af34fc17353b39116f3356650e12f750e053bab0533cfbc006aebd004acc19c4",
+     "size": 501001
+    },
+    {
+     "edit": "transform",
+     "file": "044_mesh_base0_v2_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v2_transform",
+     "parent": "mesh_base0",
+     "sha256": "111cd65d3e550fbd59e3c92eeb9a2ac6f182b80ba2e17c1494adc21c09f6b579",
+     "size": 749984
+    },
+    {
+     "edit": "reorder",
+     "file": "045_raster_base2_v1_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base2_v1_reorder",
+     "parent": "raster_base2",
+     "sha256": "fc024e75d4d5561a2c8bdab1df273a3d7c820e4373cb3067cfe927c2e804b2dd",
+     "size": 917568
+    },
+    {
+     "edit": "header",
+     "file": "046_archive_base3_v0_header.bin",
+     "kind": "archive",
+     "name": "archive_base3_v0_header",
+     "parent": "archive_base3",
+     "sha256": "71462c23e215372be8e2e852a099754546a4a0e15a28a54856a180e8ae5d1fb3",
+     "size": 532480
+    },
+    {
+     "edit": "exact",
+     "file": "047_pointcloud_base1_v2_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v2_exact",
+     "parent": "pointcloud_base1",
+     "sha256": "b72254b38cfb0e77ee39e0e048aa11a517e81fb8823b67d6d917162467f40159",
+     "size": 999987
+    },
+    {
+     "edit": "delete",
+     "file": "048_pointcloud_base3_v0_delete.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v0_delete",
+     "parent": "pointcloud_base3",
+     "sha256": "8bfc8c21c2527a8ab3418a95e106198695cb2a1b1fb173ba6fe12be6aa972886",
+     "size": 998986
+    },
+    {
+     "edit": "inplace",
+     "file": "049_raster_base2_v2_inplace.bin",
+     "kind": "raster",
+     "name": "raster_base2_v2_inplace",
+     "parent": "raster_base2",
+     "sha256": "f1ab4fb6970a731b915b8e2741279291b331afdd7b890fdaf993c5940ff56151",
+     "size": 917568
+    },
+    {
+     "edit": "exact",
+     "file": "050_mesh_base2_v2_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v2_exact",
+     "parent": "mesh_base2",
+     "sha256": "728b7be3e0679fa432f03e7b2c793ba8ecde4e2015807232365ddb6c230c8ae1",
+     "size": 749984
+    },
+    {
+     "edit": "delete",
+     "file": "051_archive_base1_v0_delete.bin",
+     "kind": "archive",
+     "name": "archive_base1_v0_delete",
+     "parent": "archive_base1",
+     "sha256": "31e08474dfb56e9ea5a10e38eafbe87bb1358e0cb77d857391ec0e0e6dc4b9f5",
+     "size": 654359
+    },
+    {
+     "edit": "header",
+     "file": "052_pointcloud_base1_v1_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v1_header",
+     "parent": "pointcloud_base1",
+     "sha256": "c336ae66789e6d5740cbf0cd1025062e56c84d6d2aac35893c1416d61cd27ed8",
+     "size": 999987
+    },
+    {
+     "edit": "inplace",
+     "file": "053_binary_base0_v0_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base0_v0_inplace",
+     "parent": "binary_base0",
+     "sha256": "6ada083477a56c5d464804e3b9140ab1de67a17be11cd4e47d189155e5373e73",
+     "size": 500000
+    },
+    {
+     "edit": "exact",
+     "file": "054_archive_base3_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base3_v1_exact",
+     "parent": "archive_base3",
+     "sha256": "c91c4c9902448079f1a861c756763f65d6399ce213cb60f63715e4d238e7e91e",
+     "size": 532480
+    },
+    {
+     "edit": "append",
+     "file": "055_raster_base0_v0_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v0_append",
+     "parent": "raster_base0",
+     "sha256": "c093f356990cb3c75666d26fe1d2a4fc9af2b66430ed4bf6114e466918b13d62",
+     "size": 926743
+    },
+    {
+     "edit": "transform",
+     "file": "056_archive_base0_v1_transform.bin",
+     "kind": "archive",
+     "name": "archive_base0_v1_transform",
+     "parent": "archive_base0",
+     "sha256": "eaf2bf8ae0390f82da05ba6fda7f31134459e8e5f0c07ed802b06d9e2ef4f664",
+     "size": 563200
+    },
+    {
+     "edit": "inplace",
+     "file": "057_pointcloud_base0_v1_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v1_inplace",
+     "parent": "pointcloud_base0",
+     "sha256": "1e5acf03467e9d0088dc4e481b6583bb980a53c3630311c20283adf0d24aafb3",
+     "size": 999987
+    },
+    {
+     "edit": "delete",
+     "file": "058_mesh_base0_v1_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v1_delete",
+     "parent": "mesh_base0",
+     "sha256": "c509da35b74be319a92c08e9832be4bcda94515b9fce4dedabe1625ac51760d5",
+     "size": 748983
+    },
+    {
+     "edit": "header",
+     "file": "059_pointcloud_base3_v2_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v2_header",
+     "parent": "pointcloud_base3",
+     "sha256": "f4a781b9da2c0f1a0ffd1a38fba0075015c494ff8e16826c0338253179e88f10",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "060_raster_base0_v2_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v2_append",
+     "parent": "raster_base0",
+     "sha256": "5f9fc784d4b5287e594d94e83a2cc9a05b0d9183cea1e1da3703f86e4e6c19c8",
+     "size": 926743
+    },
+    {
+     "edit": "append",
+     "file": "061_pointcloud_base2_v2_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v2_append",
+     "parent": "pointcloud_base2",
+     "sha256": "5566edc93aadf22ab23391090f7599f361953cef5579a02089766690f880cb2b",
+     "size": 1009986
+    },
+    {
+     "edit": "header",
+     "file": "062_binary_base0_v2_header.bin",
+     "kind": "binary",
+     "name": "binary_base0_v2_header",
+     "parent": "binary_base0",
+     "sha256": "95e7d3378ccd7efcda7329f57ec3f83e948da53940b57d93ec9788254f43dd5b",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "063_archive_base2_v2_append.bin",
+     "kind": "archive",
+     "name": "archive_base2_v2_append",
+     "parent": "archive_base2",
+     "sha256": "f8ef9aac058db79d1f74f9053c52e14b64d63d5aeb588cde800ed6c7945cad66",
+     "size": 661913
+    }
+   ],
+   "generator_version": "2",
+   "logical_bytes": 49683472,
+   "p_exact": 0.2,
+   "scale": 0.5,
+   "seed": 4
+  },
+  {
+   "derived_per_base": 3,
+   "files": [
+    {
+     "edit": "base",
+     "file": "000_pointcloud_base0.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0",
+     "parent": null,
+     "sha256": "377f58a7c415cb76b077709b8b7c5b212b675364e493085bdcf5852db22a59e8",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "001_pointcloud_base1.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1",
+     "parent": null,
+     "sha256": "364ed5537c8303b49a2208531d7e372c978deef0035835c7958a4baa7df3d0d7",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "002_pointcloud_base2.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2",
+     "parent": null,
+     "sha256": "5c80ff3ae3062260da3064fe279727e6a0022c819b2fd93505b139186b6dae5e",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "003_pointcloud_base3.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3",
+     "parent": null,
+     "sha256": "8321e9ef6ee535fb6fc29a17873142a251434bce9148193b19b373c7225ce350",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "004_raster_base0.bin",
+     "kind": "raster",
+     "name": "raster_base0",
+     "parent": null,
+     "sha256": "86e38f66d9ff0f91fd753f84d2620882a89a39761916dfb75478843c655257ac",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "005_raster_base1.bin",
+     "kind": "raster",
+     "name": "raster_base1",
+     "parent": null,
+     "sha256": "508a5379ad03af07a981573d90c6dcc6a96f337ec33d90cef8f61d00df0badf7",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "006_raster_base2.bin",
+     "kind": "raster",
+     "name": "raster_base2",
+     "parent": null,
+     "sha256": "8dac0c249a2db4079e0a25e5a8a55c3d260fac4ac625c0936042e4118ec51365",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "007_mesh_base0.bin",
+     "kind": "mesh",
+     "name": "mesh_base0",
+     "parent": null,
+     "sha256": "b71f2af8e8a8c6e59234ef13341490275d13fca6e81cb81886f20ff86349dcc1",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "008_mesh_base1.bin",
+     "kind": "mesh",
+     "name": "mesh_base1",
+     "parent": null,
+     "sha256": "2a92da1edbb435733b09d0abdc32e2c78a09b460f05154b57db7330c897085be",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "009_mesh_base2.bin",
+     "kind": "mesh",
+     "name": "mesh_base2",
+     "parent": null,
+     "sha256": "a0c747e48fe1a16ca3de4c2e11f76e952e489ffff91b69f0c3187b93a9a95f1f",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "010_archive_base0.bin",
+     "kind": "archive",
+     "name": "archive_base0",
+     "parent": null,
+     "sha256": "97f392373ebe9e4267a5fe57c958b51037dd2e63c5c0860710a54056c22be412",
+     "size": 573440
+    },
+    {
+     "edit": "base",
+     "file": "011_archive_base1.bin",
+     "kind": "archive",
+     "name": "archive_base1",
+     "parent": null,
+     "sha256": "63fa46aad4e437f5224b8e6ef8fae7a8d2c2944438e50dbf5066145bcdd6c244",
+     "size": 542720
+    },
+    {
+     "edit": "base",
+     "file": "012_archive_base2.bin",
+     "kind": "archive",
+     "name": "archive_base2",
+     "parent": null,
+     "sha256": "1c1fdca5d0bf5dcc907524f47835fafd2c6853e8d089be69ea3163a8b414af4b",
+     "size": 563200
+    },
+    {
+     "edit": "base",
+     "file": "013_archive_base3.bin",
+     "kind": "archive",
+     "name": "archive_base3",
+     "parent": null,
+     "sha256": "406b13b9b6a4c81c101a72855820828260e01e0c100da730ecf73e3419835407",
+     "size": 522240
+    },
+    {
+     "edit": "base",
+     "file": "014_binary_base0.bin",
+     "kind": "binary",
+     "name": "binary_base0",
+     "parent": null,
+     "sha256": "dedccd968335be736ef21e7e9f5f3ac9c70090f9349f9e851805e1229aac6bb6",
+     "size": 500000
+    },
+    {
+     "edit": "base",
+     "file": "015_binary_base1.bin",
+     "kind": "binary",
+     "name": "binary_base1",
+     "parent": null,
+     "sha256": "198f157ab254e827a5e0c5aceaefaf29587be23761cbc9a4bf927de3d4440610",
+     "size": 500000
+    },
+    {
+     "edit": "insert",
+     "file": "016_pointcloud_base2_v1_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v1_insert",
+     "parent": "pointcloud_base2",
+     "sha256": "0b17de5e3508edaa8155a178bc810822696a476309eda228ffe052be1e19cdb2",
+     "size": 1000988
+    },
+    {
+     "edit": "header",
+     "file": "017_binary_base0_v1_header.bin",
+     "kind": "binary",
+     "name": "binary_base0_v1_header",
+     "parent": "binary_base0",
+     "sha256": "b0ef947a7d0f956c14c4d234edf8b6fbff17d2e4d015cc34f307b6d346231f5e",
+     "size": 500000
+    },
+    {
+     "edit": "exact",
+     "file": "018_raster_base1_v0_exact.bin",
+     "kind": "raster",
+     "name": "raster_base1_v0_exact",
+     "parent": "raster_base1",
+     "sha256": "508a5379ad03af07a981573d90c6dcc6a96f337ec33d90cef8f61d00df0badf7",
+     "size": 917568
+    },
+    {
+     "edit": "inplace",
+     "file": "019_archive_base1_v2_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base1_v2_inplace",
+     "parent": "archive_base1",
+     "sha256": "d5057cbfb3c18ee758f59adb2e7db0ee068dc7321ff2d0a4c81d75d8b415943a",
+     "size": 542720
+    },
+    {
+     "edit": "reorder",
+     "file": "020_binary_base1_v1_reorder.bin",
+     "kind": "binary",
+     "name": "binary_base1_v1_reorder",
+     "parent": "binary_base1",
+     "sha256": "1cdd7aadf4ab957fb0e70f023c9073fc295a82332833f6ff90cfb9a8873e18a4",
+     "size": 500000
+    },
+    {
+     "edit": "delete",
+     "file": "021_archive_base2_v1_delete.bin",
+     "kind": "archive",
+     "name": "archive_base2_v1_delete",
+     "parent": "archive_base2",
+     "sha256": "7137e274c9173c99a6662aa1b0da14c1fd1bafe975be5308cdc12c45cf1cc237",
+     "size": 562199
+    },
+    {
+     "edit": "insert",
+     "file": "022_raster_base1_v1_insert.bin",
+     "kind": "raster",
+     "name": "raster_base1_v1_insert",
+     "parent": "raster_base1",
+     "sha256": "d1deb0f79c93a5ce520f62495022b50ac03156f6955109aeac9459b58b126207",
+     "size": 918569
+    },
+    {
+     "edit": "delete",
+     "file": "023_mesh_base2_v0_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v0_delete",
+     "parent": "mesh_base2",
+     "sha256": "cefecf00f720c9c0590f50549780dcc9c30da074e7117da98aca23e5f9316618",
+     "size": 748983
+    },
+    {
+     "edit": "delete",
+     "file": "024_binary_base1_v0_delete.bin",
+     "kind": "binary",
+     "name": "binary_base1_v0_delete",
+     "parent": "binary_base1",
+     "sha256": "24abbd19f66c86647c771ee22d52fd0c126dff974d91c4406f887bf5123526cd",
+     "size": 498999
+    },
+    {
+     "edit": "reorder",
+     "file": "025_pointcloud_base1_v0_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v0_reorder",
+     "parent": "pointcloud_base1",
+     "sha256": "0a3676fd64a9296039f48a9b31c183f9c1aff5f1521690d50c8931c9d6fe5cc0",
+     "size": 999987
+    },
+    {
+     "edit": "inplace",
+     "file": "026_pointcloud_base2_v2_inplace.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v2_inplace",
+     "parent": "pointcloud_base2",
+     "sha256": "366665af9180263e7e2bb678d1c47a68c01f037e3372a36865d9721cc2d8c0a7",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "027_mesh_base0_v0_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v0_exact",
+     "parent": "mesh_base0",
+     "sha256": "b71f2af8e8a8c6e59234ef13341490275d13fca6e81cb81886f20ff86349dcc1",
+     "size": 749984
+    },
+    {
+     "edit": "delete",
+     "file": "028_pointcloud_base3_v1_delete.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v1_delete",
+     "parent": "pointcloud_base3",
+     "sha256": "90d0114096b6a52b47641148b1913ef7a0d84249ae9582c1cfa8df48b6238a53",
+     "size": 998986
+    },
+    {
+     "edit": "insert",
+     "file": "029_pointcloud_base0_v2_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v2_insert",
+     "parent": "pointcloud_base0",
+     "sha256": "a77b095fc7f41da21ea966af057943ac1d602ed7b0385e84fbe4c6c846beb3bb",
+     "size": 1000988
+    },
+    {
+     "edit": "append",
+     "file": "030_archive_base3_v2_append.bin",
+     "kind": "archive",
+     "name": "archive_base3_v2_append",
+     "parent": "archive_base3",
+     "sha256": "e94256385d50d1e65f9676d96a4737afca4b79d62398e66409cbc4c85540d985",
+     "size": 527462
+    },
+    {
+     "edit": "append",
+     "file": "031_raster_base2_v0_append.bin",
+     "kind": "raster",
+     "name": "raster_base2_v0_append",
+     "parent": "raster_base2",
+     "sha256": "d3d742b6cca2da88af9fd8ce676f6aa4ee125f08c4ca68b868b315e0b43b51c5",
+     "size": 926743
+    },
+    {
+     "edit": "insert",
+     "file": "032_mesh_base1_v1_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v1_insert",
+     "parent": "mesh_base1",
+     "sha256": "20a9583b7fa47c44750ddee46b24db0b4b50086a3f1ecdc4cd28f9dc22608b89",
+     "size": 750985
+    },
+    {
+     "edit": "exact",
+     "file": "033_archive_base3_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base3_v1_exact",
+     "parent": "archive_base3",
+     "sha256": "406b13b9b6a4c81c101a72855820828260e01e0c100da730ecf73e3419835407",
+     "size": 522240
+    },
+    {
+     "edit": "delete",
+     "file": "034_raster_base0_v0_delete.bin",
+     "kind": "raster",
+     "name": "raster_base0_v0_delete",
+     "parent": "raster_base0",
+     "sha256": "49d0072b1c81c0902c9b0dcbf204fa89f0ff1ec5dfc1f1d7b9ac2ca42f3e007c",
+     "size": 916567
+    },
+    {
+     "edit": "header",
+     "file": "035_binary_base0_v0_header.bin",
+     "kind": "binary",
+     "name": "binary_base0_v0_header",
+     "parent": "binary_base0",
+     "sha256": "8a9cc26ec85531ce78dc2ec45c5c0f1325bdf7b6d5f9db6d5cfe28eabfe05b39",
+     "size": 500000
+    },
+    {
+     "edit": "transform",
+     "file": "036_raster_base2_v1_transform.bin",
+     "kind": "raster",
+     "name": "raster_base2_v1_transform",
+     "parent": "raster_base2",
+     "sha256": "30c8a6e32debd685453a509983c3dd72117f163a0dc12aa05e5afb26203e6e45",
+     "size": 917568
+    },
+    {
+     "edit": "header",
+     "file": "037_mesh_base1_v2_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v2_header",
+     "parent": "mesh_base1",
+     "sha256": "17d981c62ef01a46fab022a73126361ffc6fcdf90b22df931e5072e396f7bf3b",
+     "size": 749984
+    },
+    {
+     "edit": "inplace",
+     "file": "038_raster_base1_v2_inplace.bin",
+     "kind": "raster",
+     "name": "raster_base1_v2_inplace",
+     "parent": "raster_base1",
+     "sha256": "9fcb2300029aa081cee3a6505cba75b9b69bf4500898d84adf84edb917643152",
+     "size": 917568
+    },
+    {
+     "edit": "insert",
+     "file": "039_archive_base1_v0_insert.bin",
+     "kind": "archive",
+     "name": "archive_base1_v0_insert",
+     "parent": "archive_base1",
+     "sha256": "1e414267be83eb288a421427f3cb30a2b928fb9644430fc37a06be5a3b918c82",
+     "size": 543721
+    },
+    {
+     "edit": "insert",
+     "file": "040_archive_base0_v1_insert.bin",
+     "kind": "archive",
+     "name": "archive_base0_v1_insert",
+     "parent": "archive_base0",
+     "sha256": "1a5e67ce4120dd5cc60b89275311b7344b64c020f27a206d2473b959736d3a81",
+     "size": 574441
+    },
+    {
+     "edit": "exact",
+     "file": "041_raster_base2_v2_exact.bin",
+     "kind": "raster",
+     "name": "raster_base2_v2_exact",
+     "parent": "raster_base2",
+     "sha256": "8dac0c249a2db4079e0a25e5a8a55c3d260fac4ac625c0936042e4118ec51365",
+     "size": 917568
+    },
+    {
+     "edit": "append",
+     "file": "042_pointcloud_base3_v0_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v0_append",
+     "parent": "pointcloud_base3",
+     "sha256": "da404bb5b78510dadce89351f368486dbb52a8c79890fad47036d088cbf18a87",
+     "size": 1009986
+    },
+    {
+     "edit": "inplace",
+     "file": "043_archive_base0_v2_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base0_v2_inplace",
+     "parent": "archive_base0",
+     "sha256": "44d4481f037786ff8a5885fb48b14f8286c332f049260d01b7a0f598f9958935",
+     "size": 573440
+    },
+    {
+     "edit": "inplace",
+     "file": "044_binary_base0_v2_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base0_v2_inplace",
+     "parent": "binary_base0",
+     "sha256": "e9b26a4e90101652c57de1325109b529bca347150d8910282eaa3f9b3a8e6b77",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "045_raster_base0_v1_append.bin",
+     "kind": "raster",
+     "name": "raster_base0_v1_append",
+     "parent": "raster_base0",
+     "sha256": "92b41cc7e223faae23fafef348b533973c3a5d3b07d4506b6001939f3354c5c2",
+     "size": 926743
+    },
+    {
+     "edit": "header",
+     "file": "046_pointcloud_base1_v2_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v2_header",
+     "parent": "pointcloud_base1",
+     "sha256": "cad5e337bbbbf2f580bd227bcd06070b7127f26a53fe6b5048f66720a05d20f6",
+     "size": 999987
+    },
+    {
+     "edit": "transform",
+     "file": "047_mesh_base0_v1_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v1_transform",
+     "parent": "mesh_base0",
+     "sha256": "36fdfc166b87693dab795e913749b94c299d08de7df8e4c43ea5ed215cd2d9ad",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "048_mesh_base2_v1_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v1_exact",
+     "parent": "mesh_base2",
+     "sha256": "a0c747e48fe1a16ca3de4c2e11f76e952e489ffff91b69f0c3187b93a9a95f1f",
+     "size": 749984
+    },
+    {
+     "edit": "transform",
+     "file": "049_mesh_base2_v2_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v2_transform",
+     "parent": "mesh_base2",
+     "sha256": "5a316d9b58105490875243099ebe5b27b14a922b9d95df64297509890cbcacab",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "050_pointcloud_base0_v0_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v0_exact",
+     "parent": "pointcloud_base0",
+     "sha256": "377f58a7c415cb76b077709b8b7c5b212b675364e493085bdcf5852db22a59e8",
+     "size": 999987
+    },
+    {
+     "edit": "inplace",
+     "file": "051_archive_base0_v0_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base0_v0_inplace",
+     "parent": "archive_base0",
+     "sha256": "a2c63fe7cd69d1ce794a0afa9da3fd4f2364b331f799f25aa27dc8288905b080",
+     "size": 573440
+    },
+    {
+     "edit": "header",
+     "file": "052_mesh_base1_v0_header.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v0_header",
+     "parent": "mesh_base1",
+     "sha256": "8432d0643311d44b69cc615e14c27be6bcb9a78182287de6b11ff363925a059e",
+     "size": 749984
+    },
+    {
+     "edit": "reorder",
+     "file": "053_pointcloud_base3_v2_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v2_reorder",
+     "parent": "pointcloud_base3",
+     "sha256": "1cfdf7e044fa2ff9850c7e1038b82d5dae82aa0593568a98cc13cd126526c7d8",
+     "size": 999987
+    },
+    {
+     "edit": "insert",
+     "file": "054_raster_base0_v2_insert.bin",
+     "kind": "raster",
+     "name": "raster_base0_v2_insert",
+     "parent": "raster_base0",
+     "sha256": "1a2feee26553fafd55f69697c38dee7a55d16001e42bb91e9a6bb3d599f48966",
+     "size": 918569
+    },
+    {
+     "edit": "insert",
+     "file": "055_mesh_base0_v2_insert.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v2_insert",
+     "parent": "mesh_base0",
+     "sha256": "ed43ebd4cc978f18d620f9221a4862480e163450ec9fbb367e5a3b209ffe2eaf",
+     "size": 750985
+    },
+    {
+     "edit": "transform",
+     "file": "056_pointcloud_base2_v0_transform.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v0_transform",
+     "parent": "pointcloud_base2",
+     "sha256": "f226fb5d4d3c2cf19ae0d8346bf1020a2bc06dca7754d6a72403732b07a14f62",
+     "size": 999987
+    },
+    {
+     "edit": "header",
+     "file": "057_archive_base1_v1_header.bin",
+     "kind": "archive",
+     "name": "archive_base1_v1_header",
+     "parent": "archive_base1",
+     "sha256": "e4b7dcda3d5d76512d7cdbe7e33fece32a44d913630be852c2abba7d56d4f33e",
+     "size": 542720
+    },
+    {
+     "edit": "delete",
+     "file": "058_archive_base3_v0_delete.bin",
+     "kind": "archive",
+     "name": "archive_base3_v0_delete",
+     "parent": "archive_base3",
+     "sha256": "0690009cffda6628567f61eb7a41abc879eb1b758ad30c3c2b137eab55e9f965",
+     "size": 521239
+    },
+    {
+     "edit": "header",
+     "file": "059_pointcloud_base1_v1_header.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v1_header",
+     "parent": "pointcloud_base1",
+     "sha256": "f5baa4c304c253f59561f4d9106fbc94faf1036e95f05bbfef1d48fe1a508872",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "060_archive_base2_v0_append.bin",
+     "kind": "archive",
+     "name": "archive_base2_v0_append",
+     "parent": "archive_base2",
+     "sha256": "4821941bbc229efada74eb7ed86db4a93dbe91292ea0f35715ee07f11815259c",
+     "size": 568832
+    },
+    {
+     "edit": "exact",
+     "file": "061_binary_base1_v2_exact.bin",
+     "kind": "binary",
+     "name": "binary_base1_v2_exact",
+     "parent": "binary_base1",
+     "sha256": "198f157ab254e827a5e0c5aceaefaf29587be23761cbc9a4bf927de3d4440610",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "062_archive_base2_v2_header.bin",
+     "kind": "archive",
+     "name": "archive_base2_v2_header",
+     "parent": "archive_base2",
+     "sha256": "0ed920b4cb169259f91396f0d55f2d0179d80c3aeeff49866b3ec3922a0f6dda",
+     "size": 563200
+    },
+    {
+     "edit": "reorder",
+     "file": "063_pointcloud_base0_v1_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v1_reorder",
+     "parent": "pointcloud_base0",
+     "sha256": "ac28af30507073a093cb267a6880e64517c8ac7375d29bb115a06467e52e7011",
+     "size": 999987
+    }
+   ],
+   "generator_version": "2",
+   "logical_bytes": 48858021,
+   "p_exact": 0.2,
+   "scale": 0.5,
+   "seed": 5
+  },
+  {
+   "derived_per_base": 3,
+   "files": [
+    {
+     "edit": "base",
+     "file": "000_pointcloud_base0.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0",
+     "parent": null,
+     "sha256": "808085c799ca9b19c33c25920ccd5fdad0ab10aed79ef90237d904511728c707",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "001_pointcloud_base1.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1",
+     "parent": null,
+     "sha256": "d7e2c5c05051069f1aab790df38c7f45e3edc17688cd8c721c083ac0291c4c0d",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "002_pointcloud_base2.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2",
+     "parent": null,
+     "sha256": "dbcf992d596e8dadb4777824afc653f15875b18d7e802662c24552c68d22babc",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "003_pointcloud_base3.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3",
+     "parent": null,
+     "sha256": "efcb2df546a3d9b959e0f608e8b86f8c040199bdf6870addd9fc71d5b2bfefe6",
+     "size": 999987
+    },
+    {
+     "edit": "base",
+     "file": "004_raster_base0.bin",
+     "kind": "raster",
+     "name": "raster_base0",
+     "parent": null,
+     "sha256": "abafc1f8a5d4bd25bac3b6859449af858a43c717a8e18fc4ed6caf5252728203",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "005_raster_base1.bin",
+     "kind": "raster",
+     "name": "raster_base1",
+     "parent": null,
+     "sha256": "cfd2cd601754c71b66c6f6e4a9e08cdab452e8051162013ea1dafcfa4857f552",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "006_raster_base2.bin",
+     "kind": "raster",
+     "name": "raster_base2",
+     "parent": null,
+     "sha256": "ccc5289f59221563fde14164787ae445d7edc8c556348432a0d79a79cd8668e0",
+     "size": 917568
+    },
+    {
+     "edit": "base",
+     "file": "007_mesh_base0.bin",
+     "kind": "mesh",
+     "name": "mesh_base0",
+     "parent": null,
+     "sha256": "f658f246bfdc54a7b81d25220893095def36b601ccaf398045d63a2351c38a22",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "008_mesh_base1.bin",
+     "kind": "mesh",
+     "name": "mesh_base1",
+     "parent": null,
+     "sha256": "5db953bcfde78e72b3320085ebf1b4abbcbc33417e7036e5cb4dc7bfde821ab4",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "009_mesh_base2.bin",
+     "kind": "mesh",
+     "name": "mesh_base2",
+     "parent": null,
+     "sha256": "5758cffd0059fa087abac7806f85ff279d116ac491a3e167a5302de5a3a58498",
+     "size": 749984
+    },
+    {
+     "edit": "base",
+     "file": "010_archive_base0.bin",
+     "kind": "archive",
+     "name": "archive_base0",
+     "parent": null,
+     "sha256": "92286620a5c48ee2bbe6fb821b3d4f435b64db174e6683732a9791fdfc590d81",
+     "size": 593920
+    },
+    {
+     "edit": "base",
+     "file": "011_archive_base1.bin",
+     "kind": "archive",
+     "name": "archive_base1",
+     "parent": null,
+     "sha256": "523919e2c1559abc86f17a1e25bed08a275fec9545afee0f7679931233f1ecf6",
+     "size": 542720
+    },
+    {
+     "edit": "base",
+     "file": "012_archive_base2.bin",
+     "kind": "archive",
+     "name": "archive_base2",
+     "parent": null,
+     "sha256": "9aeae81c285b0d1938c4b96a0c3fb9a945ecc149b5069cb23eac621aea390a5e",
+     "size": 604160
+    },
+    {
+     "edit": "base",
+     "file": "013_archive_base3.bin",
+     "kind": "archive",
+     "name": "archive_base3",
+     "parent": null,
+     "sha256": "f6dd5a7b6f9df46e04b77378e564dbadf4090d6edcfa83f6cba1c5f9e734dcf1",
+     "size": 542720
+    },
+    {
+     "edit": "base",
+     "file": "014_binary_base0.bin",
+     "kind": "binary",
+     "name": "binary_base0",
+     "parent": null,
+     "sha256": "515d0f0284dd9e488c14c889332ffb84a07bb8eec767889118566945948ecdff",
+     "size": 500000
+    },
+    {
+     "edit": "base",
+     "file": "015_binary_base1.bin",
+     "kind": "binary",
+     "name": "binary_base1",
+     "parent": null,
+     "sha256": "90cfe62d0f682d40cc20d820883843d085e6ab60c60b902942a925cf143e650c",
+     "size": 500000
+    },
+    {
+     "edit": "delete",
+     "file": "016_archive_base2_v2_delete.bin",
+     "kind": "archive",
+     "name": "archive_base2_v2_delete",
+     "parent": "archive_base2",
+     "sha256": "d4a6c9ebff4d831866333312c659a7ebc03436dd292288a5eb002e6853d144fc",
+     "size": 603159
+    },
+    {
+     "edit": "exact",
+     "file": "017_mesh_base0_v0_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v0_exact",
+     "parent": "mesh_base0",
+     "sha256": "f658f246bfdc54a7b81d25220893095def36b601ccaf398045d63a2351c38a22",
+     "size": 749984
+    },
+    {
+     "edit": "reorder",
+     "file": "018_raster_base2_v0_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base2_v0_reorder",
+     "parent": "raster_base2",
+     "sha256": "654654b41fb9d44dbcdef7c0735150c44053b7f515bb5fed740f634b53a4bb51",
+     "size": 917568
+    },
+    {
+     "edit": "insert",
+     "file": "019_archive_base1_v2_insert.bin",
+     "kind": "archive",
+     "name": "archive_base1_v2_insert",
+     "parent": "archive_base1",
+     "sha256": "7f9b483690c14e2044e2406582ac9edaeb0f5e1e49886337aa999fe4596049c7",
+     "size": 543721
+    },
+    {
+     "edit": "insert",
+     "file": "020_archive_base2_v1_insert.bin",
+     "kind": "archive",
+     "name": "archive_base2_v1_insert",
+     "parent": "archive_base2",
+     "sha256": "83a77860ebabdbae6e5a80bed853d02b14d918c0a84a9a7ac29c2fd2317d1bcd",
+     "size": 605161
+    },
+    {
+     "edit": "transform",
+     "file": "021_archive_base0_v1_transform.bin",
+     "kind": "archive",
+     "name": "archive_base0_v1_transform",
+     "parent": "archive_base0",
+     "sha256": "481513f3bed91db8312b2b7529203d5bb112bef1d299f816816459ad0eaf181b",
+     "size": 593920
+    },
+    {
+     "edit": "inplace",
+     "file": "022_binary_base0_v0_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base0_v0_inplace",
+     "parent": "binary_base0",
+     "sha256": "73477dd8bfd43612958fc4919915a7b551a8f462a83ac6c79f0c1e03f36250cb",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "023_mesh_base2_v0_append.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v0_append",
+     "parent": "mesh_base2",
+     "sha256": "2b660e22e9f46a7d4c07b22284d9e5cc58c9b25af2db7a03b0c7f6ad238b07e6",
+     "size": 757483
+    },
+    {
+     "edit": "exact",
+     "file": "024_pointcloud_base3_v0_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v0_exact",
+     "parent": "pointcloud_base3",
+     "sha256": "efcb2df546a3d9b959e0f608e8b86f8c040199bdf6870addd9fc71d5b2bfefe6",
+     "size": 999987
+    },
+    {
+     "edit": "reorder",
+     "file": "025_pointcloud_base1_v0_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v0_reorder",
+     "parent": "pointcloud_base1",
+     "sha256": "25677b7059bd1e75299387c51af61345828da6ef7090508158d7be34a04871a0",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "026_pointcloud_base3_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v1_exact",
+     "parent": "pointcloud_base3",
+     "sha256": "efcb2df546a3d9b959e0f608e8b86f8c040199bdf6870addd9fc71d5b2bfefe6",
+     "size": 999987
+    },
+    {
+     "edit": "insert",
+     "file": "027_archive_base0_v0_insert.bin",
+     "kind": "archive",
+     "name": "archive_base0_v0_insert",
+     "parent": "archive_base0",
+     "sha256": "4e0d27dc9334d9f4e3da3647248b28e270d965b3a39ebb5dce96cea06f86620f",
+     "size": 594921
+    },
+    {
+     "edit": "reorder",
+     "file": "028_mesh_base1_v1_reorder.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v1_reorder",
+     "parent": "mesh_base1",
+     "sha256": "f71421daa22514b76472a7670d98f01fd81ec32de7af75c2d3ce5ac6d7cadd77",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "029_binary_base1_v2_exact.bin",
+     "kind": "binary",
+     "name": "binary_base1_v2_exact",
+     "parent": "binary_base1",
+     "sha256": "90cfe62d0f682d40cc20d820883843d085e6ab60c60b902942a925cf143e650c",
+     "size": 500000
+    },
+    {
+     "edit": "append",
+     "file": "030_mesh_base1_v0_append.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v0_append",
+     "parent": "mesh_base1",
+     "sha256": "7d797b72c054892581284bea827a3031d4c1d0f7a8093d692695f7d191e30046",
+     "size": 757483
+    },
+    {
+     "edit": "exact",
+     "file": "031_raster_base1_v2_exact.bin",
+     "kind": "raster",
+     "name": "raster_base1_v2_exact",
+     "parent": "raster_base1",
+     "sha256": "cfd2cd601754c71b66c6f6e4a9e08cdab452e8051162013ea1dafcfa4857f552",
+     "size": 917568
+    },
+    {
+     "edit": "append",
+     "file": "032_binary_base0_v1_append.bin",
+     "kind": "binary",
+     "name": "binary_base0_v1_append",
+     "parent": "binary_base0",
+     "sha256": "d210e3716fcfc04305ac3932db53bf8c73c36cc11ebd9d086238aaec03a06011",
+     "size": 505000
+    },
+    {
+     "edit": "header",
+     "file": "033_binary_base1_v1_header.bin",
+     "kind": "binary",
+     "name": "binary_base1_v1_header",
+     "parent": "binary_base1",
+     "sha256": "a38439a0dd807f3ef67012384e6db54fa866f738aab7bc38be65f57dc2fd69c4",
+     "size": 500000
+    },
+    {
+     "edit": "reorder",
+     "file": "034_pointcloud_base1_v2_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v2_reorder",
+     "parent": "pointcloud_base1",
+     "sha256": "96feca4615f28fbb2407e7e3d0bbbd11679476412f69e40e50095555499a36c8",
+     "size": 999987
+    },
+    {
+     "edit": "reorder",
+     "file": "035_raster_base0_v0_reorder.bin",
+     "kind": "raster",
+     "name": "raster_base0_v0_reorder",
+     "parent": "raster_base0",
+     "sha256": "4007da4646a8e51c792d42ea6fe06032a7e312ac59adf82971331b5fec2437fd",
+     "size": 917568
+    },
+    {
+     "edit": "transform",
+     "file": "036_mesh_base0_v1_transform.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v1_transform",
+     "parent": "mesh_base0",
+     "sha256": "e255ef713b0c7d00182c19abc539f8d17a8952ca6d736f82dcb77c28c3d8272f",
+     "size": 749984
+    },
+    {
+     "edit": "reorder",
+     "file": "037_pointcloud_base2_v0_reorder.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v0_reorder",
+     "parent": "pointcloud_base2",
+     "sha256": "2b5d30b9dc95dbb01bbe00cce29d2d56ba955b170f52a6d7463e75ca65b6c2b5",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "038_mesh_base0_v2_exact.bin",
+     "kind": "mesh",
+     "name": "mesh_base0_v2_exact",
+     "parent": "mesh_base0",
+     "sha256": "f658f246bfdc54a7b81d25220893095def36b601ccaf398045d63a2351c38a22",
+     "size": 749984
+    },
+    {
+     "edit": "exact",
+     "file": "039_pointcloud_base2_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v1_exact",
+     "parent": "pointcloud_base2",
+     "sha256": "dbcf992d596e8dadb4777824afc653f15875b18d7e802662c24552c68d22babc",
+     "size": 999987
+    },
+    {
+     "edit": "append",
+     "file": "040_raster_base2_v2_append.bin",
+     "kind": "raster",
+     "name": "raster_base2_v2_append",
+     "parent": "raster_base2",
+     "sha256": "f79dab45307969a625635019dcbddd43a387804e1db86c0ce71718a0398e01b9",
+     "size": 926743
+    },
+    {
+     "edit": "delete",
+     "file": "041_mesh_base2_v1_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v1_delete",
+     "parent": "mesh_base2",
+     "sha256": "f35b6983d209956c091a02d2612dd92c802a864ba1608137818bc7fde1fad709",
+     "size": 748983
+    },
+    {
+     "edit": "exact",
+     "file": "042_pointcloud_base1_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base1_v1_exact",
+     "parent": "pointcloud_base1",
+     "sha256": "d7e2c5c05051069f1aab790df38c7f45e3edc17688cd8c721c083ac0291c4c0d",
+     "size": 999987
+    },
+    {
+     "edit": "insert",
+     "file": "043_raster_base0_v2_insert.bin",
+     "kind": "raster",
+     "name": "raster_base0_v2_insert",
+     "parent": "raster_base0",
+     "sha256": "5c9cd86781df1e5ea25a14444e9862b58e55b22db94035ce257175b6089a80d0",
+     "size": 918569
+    },
+    {
+     "edit": "exact",
+     "file": "044_binary_base0_v2_exact.bin",
+     "kind": "binary",
+     "name": "binary_base0_v2_exact",
+     "parent": "binary_base0",
+     "sha256": "515d0f0284dd9e488c14c889332ffb84a07bb8eec767889118566945948ecdff",
+     "size": 500000
+    },
+    {
+     "edit": "exact",
+     "file": "045_archive_base3_v2_exact.bin",
+     "kind": "archive",
+     "name": "archive_base3_v2_exact",
+     "parent": "archive_base3",
+     "sha256": "f6dd5a7b6f9df46e04b77378e564dbadf4090d6edcfa83f6cba1c5f9e734dcf1",
+     "size": 542720
+    },
+    {
+     "edit": "exact",
+     "file": "046_pointcloud_base0_v1_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v1_exact",
+     "parent": "pointcloud_base0",
+     "sha256": "808085c799ca9b19c33c25920ccd5fdad0ab10aed79ef90237d904511728c707",
+     "size": 999987
+    },
+    {
+     "edit": "header",
+     "file": "047_raster_base0_v1_header.bin",
+     "kind": "raster",
+     "name": "raster_base0_v1_header",
+     "parent": "raster_base0",
+     "sha256": "55c2303ed40d46ae3b457c35c56f597b3e031d5bf60c05e4bbf686877371a341",
+     "size": 917568
+    },
+    {
+     "edit": "delete",
+     "file": "048_raster_base1_v0_delete.bin",
+     "kind": "raster",
+     "name": "raster_base1_v0_delete",
+     "parent": "raster_base1",
+     "sha256": "1682e846f6f34962fd20670790d5a72a7cedcb51f4c67331230d5f5125a937e3",
+     "size": 916567
+    },
+    {
+     "edit": "inplace",
+     "file": "049_archive_base0_v2_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base0_v2_inplace",
+     "parent": "archive_base0",
+     "sha256": "af602814c6de26406f02b0117842cc7376685d696287ead0fe2cf438e482d681",
+     "size": 593920
+    },
+    {
+     "edit": "inplace",
+     "file": "050_archive_base3_v0_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base3_v0_inplace",
+     "parent": "archive_base3",
+     "sha256": "d31b7493e0921124b397d5e62c510169b8f97cd3f89f001b77c7999a81cb03db",
+     "size": 542720
+    },
+    {
+     "edit": "inplace",
+     "file": "051_mesh_base1_v2_inplace.bin",
+     "kind": "mesh",
+     "name": "mesh_base1_v2_inplace",
+     "parent": "mesh_base1",
+     "sha256": "c1eecf0ee9ce9272c8a2f3f4b45b44ddaf551c5e0efbd1241d6e66ae02597da8",
+     "size": 749984
+    },
+    {
+     "edit": "inplace",
+     "file": "052_archive_base2_v0_inplace.bin",
+     "kind": "archive",
+     "name": "archive_base2_v0_inplace",
+     "parent": "archive_base2",
+     "sha256": "0390a2e9eb0348fd0ca2794f4d237f0e0099855fa575fd2fafade67512c6d1fc",
+     "size": 604160
+    },
+    {
+     "edit": "insert",
+     "file": "053_archive_base1_v0_insert.bin",
+     "kind": "archive",
+     "name": "archive_base1_v0_insert",
+     "parent": "archive_base1",
+     "sha256": "50fe947ee09a0f3b93122227ba8648c981cd7c54ca8080b7e0f1e81d5178a914",
+     "size": 543721
+    },
+    {
+     "edit": "exact",
+     "file": "054_archive_base1_v1_exact.bin",
+     "kind": "archive",
+     "name": "archive_base1_v1_exact",
+     "parent": "archive_base1",
+     "sha256": "523919e2c1559abc86f17a1e25bed08a275fec9545afee0f7679931233f1ecf6",
+     "size": 542720
+    },
+    {
+     "edit": "delete",
+     "file": "055_mesh_base2_v2_delete.bin",
+     "kind": "mesh",
+     "name": "mesh_base2_v2_delete",
+     "parent": "mesh_base2",
+     "sha256": "0d82fec6a4937637258bed2132c0cb42da84d0875aebdaed695a6ac005cdcc57",
+     "size": 748983
+    },
+    {
+     "edit": "append",
+     "file": "056_raster_base1_v1_append.bin",
+     "kind": "raster",
+     "name": "raster_base1_v1_append",
+     "parent": "raster_base1",
+     "sha256": "daa44c83aad1430dde620e0e9a1f2a645c266f44aff6ecad8d0ab6c4bba5f1a6",
+     "size": 926743
+    },
+    {
+     "edit": "exact",
+     "file": "057_pointcloud_base0_v2_exact.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v2_exact",
+     "parent": "pointcloud_base0",
+     "sha256": "808085c799ca9b19c33c25920ccd5fdad0ab10aed79ef90237d904511728c707",
+     "size": 999987
+    },
+    {
+     "edit": "exact",
+     "file": "058_raster_base2_v1_exact.bin",
+     "kind": "raster",
+     "name": "raster_base2_v1_exact",
+     "parent": "raster_base2",
+     "sha256": "ccc5289f59221563fde14164787ae445d7edc8c556348432a0d79a79cd8668e0",
+     "size": 917568
+    },
+    {
+     "edit": "insert",
+     "file": "059_pointcloud_base2_v2_insert.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base2_v2_insert",
+     "parent": "pointcloud_base2",
+     "sha256": "1c653c56aba957fd7d6cac7b310d068159feeddb1218628704fbeb9c04f54df3",
+     "size": 1000988
+    },
+    {
+     "edit": "inplace",
+     "file": "060_binary_base1_v0_inplace.bin",
+     "kind": "binary",
+     "name": "binary_base1_v0_inplace",
+     "parent": "binary_base1",
+     "sha256": "d5ec05c612aeeb751811f7a53cd1d2d4239bdbff064f0a61f291729f2063b0ef",
+     "size": 500000
+    },
+    {
+     "edit": "header",
+     "file": "061_archive_base3_v1_header.bin",
+     "kind": "archive",
+     "name": "archive_base3_v1_header",
+     "parent": "archive_base3",
+     "sha256": "a02d30d60cef13bf25cd4cda69e2fd56f487a13e2a6edee334956f670fe85ef0",
+     "size": 542720
+    },
+    {
+     "edit": "append",
+     "file": "062_pointcloud_base0_v0_append.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base0_v0_append",
+     "parent": "pointcloud_base0",
+     "sha256": "d0c33d102dd35e678594327543a0de6e921c4ecfc53d154f11694d9a25d50f99",
+     "size": 1009986
+    },
+    {
+     "edit": "delete",
+     "file": "063_pointcloud_base3_v2_delete.bin",
+     "kind": "pointcloud",
+     "name": "pointcloud_base3_v2_delete",
+     "parent": "pointcloud_base3",
+     "sha256": "1d096f5bd79d8796d988ce814569c992358000237cf4e33f5ca3a136efe320f2",
+     "size": 998986
+    }
+   ],
+   "generator_version": "2",
+   "logical_bytes": 49193844,
+   "p_exact": 0.2,
+   "scale": 0.5,
+   "seed": 6
+  }
+ ],
+ "scale": 0.5
+}

@@ -1,0 +1,878 @@
+{
+ "source": "https://github.com/nvkelso/natural-earth-vector",
+ "license": "Public domain (https://www.naturalearthdata.com/about/terms-of-use/)",
+ "tags": {
+  "v4.1.0": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+  "v5.0.0": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+  "v5.0.1": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+  "v5.1.0": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+  "v5.1.1": "9380cca83db5f9aef52d5e762765100745f84b27",
+  "v5.1.2": "f1890d9f152c896d250a77557a5751a93d494776"
+ },
+ "files": [
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_admin_0_countries.dbf",
+   "size": 536502,
+   "git_blob": "4d032c4e99553683df3690aff72ff8d41bc45b3d",
+   "sha256": "e429cd0c8c02a91798160959d8245a05ae59a003ff42ae5f2a6a1963853810df"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shp",
+   "size": 8800376,
+   "git_blob": "c7f002023affaf0d1ed02cfc8ce757e29a22f9d6",
+   "sha256": "15ac9e8f6be81acd954aa91976fbb0590a96aebe462b1da38ba7c407500a7edf"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shx",
+   "size": 2140,
+   "git_blob": "8f9e0c8efe50b2d912d09c4eb8ea91ed20a62e47",
+   "sha256": "cac55dac62647d3ddbee3d08afbba9014d2a1d33bfdbfcdef3691ca0badcffbc"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.dbf",
+   "size": 11556600,
+   "git_blob": "080ff0232b752b8a6339649846570706cda6f4c6",
+   "sha256": "533fb4da04bd45ba13048dca3890320d6f906ee3df4b2ebece86070fc7918d08"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shp",
+   "size": 20997380,
+   "git_blob": "13eda8330ebe8c84f0797d31b6aa763f79c72aff",
+   "sha256": "a535e9ea5f206e2c9bb5b3b94aa9c7c4835487a4b7f7c7da577f32c460176cc2"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shx",
+   "size": 36852,
+   "git_blob": "6c1b598a596f75fb3666eda22d0802b2f660dbc6",
+   "sha256": "203eff0c1ee8df4668645807ebf7fa2eeda3f2e424375ac0cda1e02f42e2b77c"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_populated_places.dbf",
+   "size": 71612777,
+   "git_blob": "9d0b90799ef5ed2ab53c265985cd37b2869c509a",
+   "sha256": "49ea6b6fcdc2e993b37a91b41c3780dc5df45ece1cd0fa89f879f3192608609b"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_populated_places.shp",
+   "size": 205704,
+   "git_blob": "94aae5c8d07fbabad49b430c3e0a18dd84fcbe57",
+   "sha256": "4bf343e18903ad6920364a80318224477a91dc651c847554493e0fe476c627e7"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_populated_places.shx",
+   "size": 58844,
+   "git_blob": "770e46c2ee6b2ad7d8361bc3322443494db8672b",
+   "sha256": "10c20044802e9de9aa8a2af686020c8920e16b8559c8bbc81ddce3e89a866986"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_railroads.dbf",
+   "size": 4676409,
+   "git_blob": "ae2cddb0d981974f64c9803d5432f3e69d34ada7",
+   "sha256": "bfe275b4ca9fffbe7f66c7cfd894518960cee835111001f090d570b130a379b3"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_railroads.shp",
+   "size": 23766908,
+   "git_blob": "585a6d70d1ae96a07cc9bb62823109d9f2125932",
+   "sha256": "91bf879cd8d20720ebf548e31e66c7c4187b1b1821bc16b7f162b5f3df94d150"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_railroads.shx",
+   "size": 203404,
+   "git_blob": "7aaa53d68c17dafb4704222a7773d9e44237acb7",
+   "sha256": "f787617918f2a0923ecd4833fafbdfa86d5dc251f19dc7b9fdf143317ce9a313"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_roads.dbf",
+   "size": 41942366,
+   "git_blob": "a0d9efeca85c2ac13ec244af0daed0f52ea9964e",
+   "sha256": "d585ef8c958c49e9730398a19710c219065d9ec13517f328008e92282e7706e5"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_roads.shp",
+   "size": 14516880,
+   "git_blob": "beeb232c52de8c3605c912d83a3424b3136c6e39",
+   "sha256": "a0882dd045ad090cf4d94e44b4f5a09c4cfe76b6f39abb8927fa559e29c575e1"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_cultural/ne_10m_roads.shx",
+   "size": 452908,
+   "git_blob": "53af201de6ccc71de470b96d9169bcdee0946f40",
+   "sha256": "98fc873c783494317a0d415c7804a773fd1ef7f523ec607254010da3d309055f"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.dbf",
+   "size": 28112363,
+   "git_blob": "f65b142703bc1c5e5e686da0e90e675bd63f54a4",
+   "sha256": "0cde347faf0838026fe79e1375fb9682bbda4d2d4002d3ecde2da465f011b44f"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shp",
+   "size": 4383552,
+   "git_blob": "ec13549b9e819524d9e0f2704938eb72ed832720",
+   "sha256": "db6728ebfb383bfbb4f4c4c203b996cd793ff60b0d55158eef4051465629dd3c"
+  },
+  {
+   "tag": "v4.1.0",
+   "commit": "bf7720b54dd9ac2d4d7f735174901b3862b5362a",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shx",
+   "size": 33516,
+   "git_blob": "16569c06c495a80288c6027658714abcee9f927f",
+   "sha256": "452f41e34bc5c7f712fbd544d9e0a41a7f0d477789cc93c178ae49d0f29721d7"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_admin_0_countries.dbf",
+   "size": 814016,
+   "git_blob": "00bc55a8747ff03daed1d67d8c914fa71155fe7d",
+   "sha256": "cf49eb7d38258d2bfe7d80d620fedf8a8c778f5fbf7b98c2967fe10aa2a9cae9"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shp",
+   "size": 8806160,
+   "git_blob": "1e9808f80837bddb21e69f4a03baeb120b18b05a",
+   "sha256": "a7e8841ff463e6b222e261218ea502429c711838a0cc4b77a175821219a5762a"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shx",
+   "size": 2164,
+   "git_blob": "d74226e90f4218ebabd74929d7e4075668510f32",
+   "sha256": "0edcbefa207cf2cda272947b7efeaa419d080e4f45178e98f5fdaa0cb824c6f1"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.dbf",
+   "size": 13961926,
+   "git_blob": "373474105986bfdaa866e6af8c67f288746819bd",
+   "sha256": "f7ffd8cf4cff26f5e99d3a4742fdaef2ee1ced7003ade810a376ca1d51202a9c"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shp",
+   "size": 20998780,
+   "git_blob": "ac068f655c53e4dc984a28585b8888824cecbf3f",
+   "sha256": "ae1592e736d7f76b38a5351636d42dd3fca1daa7bddf2dfaa12e4cd19160f3b0"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shx",
+   "size": 36868,
+   "git_blob": "81ffaba183f152e9ef7afc7ab3337a0ca8e8241a",
+   "sha256": "c8be4d3f9fea302cca40dd31a3641bb0f30ffc59596dd23667530246233436f8"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_populated_places.dbf",
+   "size": 46413168,
+   "git_blob": "89f1398e85ea4808041dd77e8fc5dd5c9e303f11",
+   "sha256": "ab7fcc65334d0ad426c429a7f144765731021761ef53044ec95f467b6bc6add0"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_populated_places.shp",
+   "size": 205676,
+   "git_blob": "6139bd96e3ceeb03300f01b7ad3c22799efa3cb8",
+   "sha256": "db741d00d1797ae7339a9e1f1007a4d2045951c1f12672ae05a26e625a58c883"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_populated_places.shx",
+   "size": 58836,
+   "git_blob": "11bfc4d74ed3702437852f4b7084cec71162b897",
+   "sha256": "cdbad984f9e40948f2b77c87f73319477775d7bc95d47112455abea30ad39757"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_railroads.dbf",
+   "size": 4676409,
+   "git_blob": "ae2cddb0d981974f64c9803d5432f3e69d34ada7",
+   "sha256": "bfe275b4ca9fffbe7f66c7cfd894518960cee835111001f090d570b130a379b3"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_railroads.shp",
+   "size": 23766908,
+   "git_blob": "585a6d70d1ae96a07cc9bb62823109d9f2125932",
+   "sha256": "91bf879cd8d20720ebf548e31e66c7c4187b1b1821bc16b7f162b5f3df94d150"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_railroads.shx",
+   "size": 203404,
+   "git_blob": "7aaa53d68c17dafb4704222a7773d9e44237acb7",
+   "sha256": "f787617918f2a0923ecd4833fafbdfa86d5dc251f19dc7b9fdf143317ce9a313"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_roads.dbf",
+   "size": 41941626,
+   "git_blob": "b433ce49e9ebf99c093c693661b6a63b94a15f3b",
+   "sha256": "b7b8ca994d4f9edd91baa307b242e6ce6e3353d8f706e872be0138c223d70513"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_roads.shp",
+   "size": 14516536,
+   "git_blob": "ff344b283b1291ffea6125d52f6ab45f07f4712f",
+   "sha256": "b609e6b86218bd0822c0bb251749eed7ac6bc01675381a35ae3bab7a916544b2"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_cultural/ne_10m_roads.shx",
+   "size": 452900,
+   "git_blob": "5a7d432630a8e4b149a946f57bfce6cdf15b6d88",
+   "sha256": "32e9f52d6c43632a34b5a690f871fd0a6c3bd26f6402cf52beb517ab2a9c46f7"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.dbf",
+   "size": 30114178,
+   "git_blob": "cf572bc5235094d90a9eb88fb9b74de60c8c561e",
+   "sha256": "f1892653e38570e993492cf705de24de778bcb22737b85451be95e6bcebc1271"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shp",
+   "size": 4402940,
+   "git_blob": "ee0a3cdced1406dbf9e1272f468048f2ab6e3113",
+   "sha256": "b2f8aa8e34ef131f72af2f7e9006e6e22d5b5390dc3eb9d92524b1444459bfd0"
+  },
+  {
+   "tag": "v5.0.0",
+   "commit": "b70b7b8766c3c83d5f5145cb6f1c93921d383d3f",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shx",
+   "size": 33892,
+   "git_blob": "24da73a8c80daf2a5c54e9ad62bc05b71ebf2863",
+   "sha256": "680e7f288dabe74c09301d5a5b7181b7032e9ef51de848b4664a8d1a2090a7f7"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_admin_0_countries.dbf",
+   "size": 817112,
+   "git_blob": "c0fdeba8a6d314d7237a61fbf56aa45522218f96",
+   "sha256": "11a4c21ed3f5397e61a8e171f6a3d9e5ea111c44ffda521770298359db767b05"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shp",
+   "size": 8806208,
+   "git_blob": "1d5f463af20d0fdbde1200cd764a92e0b1bbd5a8",
+   "sha256": "6b8b799b39ddd3bfdfc47672f7474c5bf1b982112c5498bd7b9e37cf1d8a3d34"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shx",
+   "size": 2164,
+   "git_blob": "85e87cc2d0cfea405c8a9e29098b858c60a1397a",
+   "sha256": "fae0ac62a8175469aae1200796e7abba2602491a3152fef8f22b28a6799b3218"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.dbf",
+   "size": 15064966,
+   "git_blob": "c8e026ad7ca348ab7aed33863c24fcd25c644d3f",
+   "sha256": "27c4f04fada5c0d5dfb9f28e72c309cbcfe55ba11764b699dfcac30f88f92db2"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shp",
+   "size": 20998780,
+   "git_blob": "f97a631c6784f4097304a83668df51ec803b0072",
+   "sha256": "c6f5c8b4b1320d9417033762419c6df1eb423989cd880fba78ea0b1e3522cbe4"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shx",
+   "size": 36868,
+   "git_blob": "710af4895e4b4bef697fe7104456f002517682ee",
+   "sha256": "37a9e2bc79ed31d3bdea3cb62d928f77281a1c88d645cd33430231c75dbcf350"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_populated_places.dbf",
+   "size": 46413168,
+   "git_blob": "9bb459094c397a6a66de741389cbb1e3f9bc51f0",
+   "sha256": "686bb1e1c520a60e5015eda22862a84b97eeff127a3e1704a3ff21d3b3bfd78e"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_populated_places.shp",
+   "size": 205676,
+   "git_blob": "6139bd96e3ceeb03300f01b7ad3c22799efa3cb8",
+   "sha256": "db741d00d1797ae7339a9e1f1007a4d2045951c1f12672ae05a26e625a58c883"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_populated_places.shx",
+   "size": 58836,
+   "git_blob": "11bfc4d74ed3702437852f4b7084cec71162b897",
+   "sha256": "cdbad984f9e40948f2b77c87f73319477775d7bc95d47112455abea30ad39757"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_railroads.dbf",
+   "size": 4676409,
+   "git_blob": "ae2cddb0d981974f64c9803d5432f3e69d34ada7",
+   "sha256": "bfe275b4ca9fffbe7f66c7cfd894518960cee835111001f090d570b130a379b3"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_railroads.shp",
+   "size": 23766908,
+   "git_blob": "585a6d70d1ae96a07cc9bb62823109d9f2125932",
+   "sha256": "91bf879cd8d20720ebf548e31e66c7c4187b1b1821bc16b7f162b5f3df94d150"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_railroads.shx",
+   "size": 203404,
+   "git_blob": "7aaa53d68c17dafb4704222a7773d9e44237acb7",
+   "sha256": "f787617918f2a0923ecd4833fafbdfa86d5dc251f19dc7b9fdf143317ce9a313"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_roads.dbf",
+   "size": 41941626,
+   "git_blob": "b433ce49e9ebf99c093c693661b6a63b94a15f3b",
+   "sha256": "b7b8ca994d4f9edd91baa307b242e6ce6e3353d8f706e872be0138c223d70513"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_roads.shp",
+   "size": 14516536,
+   "git_blob": "ff344b283b1291ffea6125d52f6ab45f07f4712f",
+   "sha256": "b609e6b86218bd0822c0bb251749eed7ac6bc01675381a35ae3bab7a916544b2"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_cultural/ne_10m_roads.shx",
+   "size": 452900,
+   "git_blob": "5a7d432630a8e4b149a946f57bfce6cdf15b6d88",
+   "sha256": "32e9f52d6c43632a34b5a690f871fd0a6c3bd26f6402cf52beb517ab2a9c46f7"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.dbf",
+   "size": 30114178,
+   "git_blob": "cf572bc5235094d90a9eb88fb9b74de60c8c561e",
+   "sha256": "f1892653e38570e993492cf705de24de778bcb22737b85451be95e6bcebc1271"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shp",
+   "size": 4402940,
+   "git_blob": "ee0a3cdced1406dbf9e1272f468048f2ab6e3113",
+   "sha256": "b2f8aa8e34ef131f72af2f7e9006e6e22d5b5390dc3eb9d92524b1444459bfd0"
+  },
+  {
+   "tag": "v5.0.1",
+   "commit": "e6fd44e64780e9724e2c663594dafcc4da5b1cc1",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shx",
+   "size": 33892,
+   "git_blob": "24da73a8c80daf2a5c54e9ad62bc05b71ebf2863",
+   "sha256": "680e7f288dabe74c09301d5a5b7181b7032e9ef51de848b4664a8d1a2090a7f7"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_admin_0_countries.dbf",
+   "size": 888544,
+   "git_blob": "5ce842d7eac6fd578decefcc84170a1ac75074b4",
+   "sha256": "3dc2ec3272385a94e7553213e92a8bf38996628d2df1ad02d1239152f3aa607c"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shp",
+   "size": 8806224,
+   "git_blob": "a10056b74ef4ba38e4af7f7f127ea8f48124b2da",
+   "sha256": "7ce119ef6342e43cff7c0c3004e0911ab7ec1988a14734372031d2012180e7bc"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shx",
+   "size": 2164,
+   "git_blob": "9e417c2af62695b2d6a0d68cd1059135bd9e1862",
+   "sha256": "ca19ec112d054c77bc8f7ac00e3b110d5dff32cc9bcf4cd1b8b66bdd0f611d32"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.dbf",
+   "size": 15138534,
+   "git_blob": "6232b989c15c7a2f7640ccf2e923dbc2a3c67228",
+   "sha256": "c2f1479e7f8c0ae277541be88e4238defd0391b43b6419ab838a9e93efbd5cab"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shp",
+   "size": 20998780,
+   "git_blob": "f97a631c6784f4097304a83668df51ec803b0072",
+   "sha256": "c6f5c8b4b1320d9417033762419c6df1eb423989cd880fba78ea0b1e3522cbe4"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shx",
+   "size": 36868,
+   "git_blob": "710af4895e4b4bef697fe7104456f002517682ee",
+   "sha256": "37a9e2bc79ed31d3bdea3cb62d928f77281a1c88d645cd33430231c75dbcf350"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_populated_places.dbf",
+   "size": 48278068,
+   "git_blob": "ddb605e830f9ce104759ecdc9f606ade4a5f3dc0",
+   "sha256": "d5c63e4a6072b32c2d16b2a5f46cd02624414f2d92a6a8a0947b5f3494705639"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_populated_places.shp",
+   "size": 205676,
+   "git_blob": "55ca08fdb9757c0c5b119c39670f2e5add335554",
+   "sha256": "f4073365d248dfe35a44cca6715bf5b4812fa723294ed6a37043d7a3e09cc998"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_populated_places.shx",
+   "size": 58836,
+   "git_blob": "11bfc4d74ed3702437852f4b7084cec71162b897",
+   "sha256": "cdbad984f9e40948f2b77c87f73319477775d7bc95d47112455abea30ad39757"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_railroads.dbf",
+   "size": 4676409,
+   "git_blob": "ae2cddb0d981974f64c9803d5432f3e69d34ada7",
+   "sha256": "bfe275b4ca9fffbe7f66c7cfd894518960cee835111001f090d570b130a379b3"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_railroads.shp",
+   "size": 23766908,
+   "git_blob": "585a6d70d1ae96a07cc9bb62823109d9f2125932",
+   "sha256": "91bf879cd8d20720ebf548e31e66c7c4187b1b1821bc16b7f162b5f3df94d150"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_railroads.shx",
+   "size": 203404,
+   "git_blob": "7aaa53d68c17dafb4704222a7773d9e44237acb7",
+   "sha256": "f787617918f2a0923ecd4833fafbdfa86d5dc251f19dc7b9fdf143317ce9a313"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_roads.dbf",
+   "size": 41941626,
+   "git_blob": "b433ce49e9ebf99c093c693661b6a63b94a15f3b",
+   "sha256": "b7b8ca994d4f9edd91baa307b242e6ce6e3353d8f706e872be0138c223d70513"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_roads.shp",
+   "size": 14516536,
+   "git_blob": "ff344b283b1291ffea6125d52f6ab45f07f4712f",
+   "sha256": "b609e6b86218bd0822c0bb251749eed7ac6bc01675381a35ae3bab7a916544b2"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_cultural/ne_10m_roads.shx",
+   "size": 452900,
+   "git_blob": "5a7d432630a8e4b149a946f57bfce6cdf15b6d88",
+   "sha256": "32e9f52d6c43632a34b5a690f871fd0a6c3bd26f6402cf52beb517ab2a9c46f7"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.dbf",
+   "size": 30114178,
+   "git_blob": "cf572bc5235094d90a9eb88fb9b74de60c8c561e",
+   "sha256": "f1892653e38570e993492cf705de24de778bcb22737b85451be95e6bcebc1271"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shp",
+   "size": 4402940,
+   "git_blob": "ee0a3cdced1406dbf9e1272f468048f2ab6e3113",
+   "sha256": "b2f8aa8e34ef131f72af2f7e9006e6e22d5b5390dc3eb9d92524b1444459bfd0"
+  },
+  {
+   "tag": "v5.1.0",
+   "commit": "6a9da465f6f05b9936e34340d6a81a00f79ac1a2",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shx",
+   "size": 33892,
+   "git_blob": "24da73a8c80daf2a5c54e9ad62bc05b71ebf2863",
+   "sha256": "680e7f288dabe74c09301d5a5b7181b7032e9ef51de848b4664a8d1a2090a7f7"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_admin_0_countries.dbf",
+   "size": 878482,
+   "git_blob": "0d66afaf65fa81968afa449516daf2fd65cbb28a",
+   "sha256": "c5dbd3dd5fd7e2ef49051fc88562c03819e8ea63a382642df6eadd1243bf4b49"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shp",
+   "size": 8806224,
+   "git_blob": "a10056b74ef4ba38e4af7f7f127ea8f48124b2da",
+   "sha256": "7ce119ef6342e43cff7c0c3004e0911ab7ec1988a14734372031d2012180e7bc"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shx",
+   "size": 2164,
+   "git_blob": "9e417c2af62695b2d6a0d68cd1059135bd9e1862",
+   "sha256": "ca19ec112d054c77bc8f7ac00e3b110d5dff32cc9bcf4cd1b8b66bdd0f611d32"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.dbf",
+   "size": 15161514,
+   "git_blob": "83821576779dd93b32ab6b56993071f3ce1ba0cb",
+   "sha256": "445a8a9bea889634faf0af18081830df0b05b8471fc6af8dc42aecdd7a71bba1"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shp",
+   "size": 20998780,
+   "git_blob": "f97a631c6784f4097304a83668df51ec803b0072",
+   "sha256": "c6f5c8b4b1320d9417033762419c6df1eb423989cd880fba78ea0b1e3522cbe4"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shx",
+   "size": 36868,
+   "git_blob": "710af4895e4b4bef697fe7104456f002517682ee",
+   "sha256": "37a9e2bc79ed31d3bdea3cb62d928f77281a1c88d645cd33430231c75dbcf350"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_populated_places.dbf",
+   "size": 48278068,
+   "git_blob": "ddb605e830f9ce104759ecdc9f606ade4a5f3dc0",
+   "sha256": "d5c63e4a6072b32c2d16b2a5f46cd02624414f2d92a6a8a0947b5f3494705639"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_populated_places.shp",
+   "size": 205676,
+   "git_blob": "55ca08fdb9757c0c5b119c39670f2e5add335554",
+   "sha256": "f4073365d248dfe35a44cca6715bf5b4812fa723294ed6a37043d7a3e09cc998"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_populated_places.shx",
+   "size": 58836,
+   "git_blob": "11bfc4d74ed3702437852f4b7084cec71162b897",
+   "sha256": "cdbad984f9e40948f2b77c87f73319477775d7bc95d47112455abea30ad39757"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_railroads.dbf",
+   "size": 4676409,
+   "git_blob": "ae2cddb0d981974f64c9803d5432f3e69d34ada7",
+   "sha256": "bfe275b4ca9fffbe7f66c7cfd894518960cee835111001f090d570b130a379b3"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_railroads.shp",
+   "size": 23766908,
+   "git_blob": "585a6d70d1ae96a07cc9bb62823109d9f2125932",
+   "sha256": "91bf879cd8d20720ebf548e31e66c7c4187b1b1821bc16b7f162b5f3df94d150"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_railroads.shx",
+   "size": 203404,
+   "git_blob": "7aaa53d68c17dafb4704222a7773d9e44237acb7",
+   "sha256": "f787617918f2a0923ecd4833fafbdfa86d5dc251f19dc7b9fdf143317ce9a313"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_roads.dbf",
+   "size": 41941626,
+   "git_blob": "b433ce49e9ebf99c093c693661b6a63b94a15f3b",
+   "sha256": "b7b8ca994d4f9edd91baa307b242e6ce6e3353d8f706e872be0138c223d70513"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_roads.shp",
+   "size": 14516536,
+   "git_blob": "ff344b283b1291ffea6125d52f6ab45f07f4712f",
+   "sha256": "b609e6b86218bd0822c0bb251749eed7ac6bc01675381a35ae3bab7a916544b2"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_cultural/ne_10m_roads.shx",
+   "size": 452900,
+   "git_blob": "5a7d432630a8e4b149a946f57bfce6cdf15b6d88",
+   "sha256": "32e9f52d6c43632a34b5a690f871fd0a6c3bd26f6402cf52beb517ab2a9c46f7"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.dbf",
+   "size": 30114178,
+   "git_blob": "cf572bc5235094d90a9eb88fb9b74de60c8c561e",
+   "sha256": "f1892653e38570e993492cf705de24de778bcb22737b85451be95e6bcebc1271"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shp",
+   "size": 4402940,
+   "git_blob": "ee0a3cdced1406dbf9e1272f468048f2ab6e3113",
+   "sha256": "b2f8aa8e34ef131f72af2f7e9006e6e22d5b5390dc3eb9d92524b1444459bfd0"
+  },
+  {
+   "tag": "v5.1.1",
+   "commit": "9380cca83db5f9aef52d5e762765100745f84b27",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shx",
+   "size": 33892,
+   "git_blob": "24da73a8c80daf2a5c54e9ad62bc05b71ebf2863",
+   "sha256": "680e7f288dabe74c09301d5a5b7181b7032e9ef51de848b4664a8d1a2090a7f7"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_admin_0_countries.dbf",
+   "size": 878482,
+   "git_blob": "0d66afaf65fa81968afa449516daf2fd65cbb28a",
+   "sha256": "c5dbd3dd5fd7e2ef49051fc88562c03819e8ea63a382642df6eadd1243bf4b49"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shp",
+   "size": 8806224,
+   "git_blob": "a10056b74ef4ba38e4af7f7f127ea8f48124b2da",
+   "sha256": "7ce119ef6342e43cff7c0c3004e0911ab7ec1988a14734372031d2012180e7bc"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_admin_0_countries.shx",
+   "size": 2164,
+   "git_blob": "9e417c2af62695b2d6a0d68cd1059135bd9e1862",
+   "sha256": "ca19ec112d054c77bc8f7ac00e3b110d5dff32cc9bcf4cd1b8b66bdd0f611d32"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.dbf",
+   "size": 15161514,
+   "git_blob": "83821576779dd93b32ab6b56993071f3ce1ba0cb",
+   "sha256": "445a8a9bea889634faf0af18081830df0b05b8471fc6af8dc42aecdd7a71bba1"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shp",
+   "size": 20998780,
+   "git_blob": "f97a631c6784f4097304a83668df51ec803b0072",
+   "sha256": "c6f5c8b4b1320d9417033762419c6df1eb423989cd880fba78ea0b1e3522cbe4"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_admin_1_states_provinces.shx",
+   "size": 36868,
+   "git_blob": "710af4895e4b4bef697fe7104456f002517682ee",
+   "sha256": "37a9e2bc79ed31d3bdea3cb62d928f77281a1c88d645cd33430231c75dbcf350"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_populated_places.dbf",
+   "size": 48278068,
+   "git_blob": "6012da0faa7a20b55548c286b9e55a2522b43593",
+   "sha256": "eff834a8727e06f28fc52b04393c462d074aecf9a7acd1b870e766240a995b6c"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_populated_places.shp",
+   "size": 205676,
+   "git_blob": "55ca08fdb9757c0c5b119c39670f2e5add335554",
+   "sha256": "f4073365d248dfe35a44cca6715bf5b4812fa723294ed6a37043d7a3e09cc998"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_populated_places.shx",
+   "size": 58836,
+   "git_blob": "11bfc4d74ed3702437852f4b7084cec71162b897",
+   "sha256": "cdbad984f9e40948f2b77c87f73319477775d7bc95d47112455abea30ad39757"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_railroads.dbf",
+   "size": 4676409,
+   "git_blob": "ae2cddb0d981974f64c9803d5432f3e69d34ada7",
+   "sha256": "bfe275b4ca9fffbe7f66c7cfd894518960cee835111001f090d570b130a379b3"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_railroads.shp",
+   "size": 23766908,
+   "git_blob": "585a6d70d1ae96a07cc9bb62823109d9f2125932",
+   "sha256": "91bf879cd8d20720ebf548e31e66c7c4187b1b1821bc16b7f162b5f3df94d150"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_railroads.shx",
+   "size": 203404,
+   "git_blob": "7aaa53d68c17dafb4704222a7773d9e44237acb7",
+   "sha256": "f787617918f2a0923ecd4833fafbdfa86d5dc251f19dc7b9fdf143317ce9a313"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_roads.dbf",
+   "size": 41941626,
+   "git_blob": "b433ce49e9ebf99c093c693661b6a63b94a15f3b",
+   "sha256": "b7b8ca994d4f9edd91baa307b242e6ce6e3353d8f706e872be0138c223d70513"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_roads.shp",
+   "size": 14516536,
+   "git_blob": "ff344b283b1291ffea6125d52f6ab45f07f4712f",
+   "sha256": "b609e6b86218bd0822c0bb251749eed7ac6bc01675381a35ae3bab7a916544b2"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_cultural/ne_10m_roads.shx",
+   "size": 452900,
+   "git_blob": "5a7d432630a8e4b149a946f57bfce6cdf15b6d88",
+   "sha256": "32e9f52d6c43632a34b5a690f871fd0a6c3bd26f6402cf52beb517ab2a9c46f7"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.dbf",
+   "size": 30114178,
+   "git_blob": "cf572bc5235094d90a9eb88fb9b74de60c8c561e",
+   "sha256": "f1892653e38570e993492cf705de24de778bcb22737b85451be95e6bcebc1271"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shp",
+   "size": 4402940,
+   "git_blob": "ee0a3cdced1406dbf9e1272f468048f2ab6e3113",
+   "sha256": "b2f8aa8e34ef131f72af2f7e9006e6e22d5b5390dc3eb9d92524b1444459bfd0"
+  },
+  {
+   "tag": "v5.1.2",
+   "commit": "f1890d9f152c896d250a77557a5751a93d494776",
+   "path": "10m_physical/ne_10m_rivers_lake_centerlines_scale_rank.shx",
+   "size": 33892,
+   "git_blob": "24da73a8c80daf2a5c54e9ad62bc05b71ebf2863",
+   "sha256": "680e7f288dabe74c09301d5a5b7181b7032e9ef51de848b4664a8d1a2090a7f7"
+  }
+ ]
+}

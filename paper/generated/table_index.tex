@@ -1,0 +1,19 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Strategy & Index (KiB) & Manifests (KiB) & Index lookup p50/p99 ($\mu$s) & Catalog lookup p50/p99 ($\mu$s) & Index+manifest / phys.\ (\%)\\
+\midrule
+whole & 4\,{\scriptsize$\pm$0} & 8\,{\scriptsize$\pm$0} & 3.2 / 4.5 & 8.2 / 14.1 & 0.03\,{\scriptsize$\pm$0.00}\\
+fixed-4k & 279\,{\scriptsize$\pm$30} & 754\,{\scriptsize$\pm$48} & 4.1 / 6.3 & 9.5 / 12.4 & 4.26\,{\scriptsize$\pm$0.27}\\
+fixed-8k & 140\,{\scriptsize$\pm$14} & 381\,{\scriptsize$\pm$24} & 4.0 / 6.3 & 9.6 / 14.0 & 2.17\,{\scriptsize$\pm$0.14}\\
+fixed-16k & 77\,{\scriptsize$\pm$7} & 197\,{\scriptsize$\pm$12} & 3.5 / 5.8 & 9.5 / 13.9 & 1.13\,{\scriptsize$\pm$0.07}\\
+fixed-64k & 27\,{\scriptsize$\pm$2} & 55\,{\scriptsize$\pm$3} & 3.4 / 5.1 & 8.4 / 14.6 & 0.31\,{\scriptsize$\pm$0.02}\\
+cdc-4k & 166\,{\scriptsize$\pm$18} & 619\,{\scriptsize$\pm$38} & 4.0 / 8.2 & 9.6 / 17.0 & 4.53\,{\scriptsize$\pm$0.17}\\
+cdc-8k & 87\,{\scriptsize$\pm$9} & 318\,{\scriptsize$\pm$21} & 3.6 / 5.6 & 9.3 / 12.2 & 2.29\,{\scriptsize$\pm$0.12}\\
+cdc-16k & 49\,{\scriptsize$\pm$6} & 162\,{\scriptsize$\pm$12} & 3.4 / 5.1 & 8.3 / 13.9 & 1.11\,{\scriptsize$\pm$0.04}\\
+cdc-64k & 19\,{\scriptsize$\pm$2} & 48\,{\scriptsize$\pm$4} & 3.4 / 4.7 & 8.3 / 16.2 & 0.27\,{\scriptsize$\pm$0.02}\\
+cdcm-8k & 103\,{\scriptsize$\pm$14} & 388\,{\scriptsize$\pm$24} & 3.9 / 7.0 & 9.6 / 15.9 & 2.81\,{\scriptsize$\pm$0.12}\\
+fastcdc-8k & 104\,{\scriptsize$\pm$10} & 384\,{\scriptsize$\pm$24} & 3.8 / 5.4 & 9.5 / 13.6 & 2.77\,{\scriptsize$\pm$0.12}\\
+rabin-8k & 107\,{\scriptsize$\pm$13} & 392\,{\scriptsize$\pm$30} & 3.9 / 6.7 & 9.6 / 14.2 & 2.86\,{\scriptsize$\pm$0.11}\\
+cdc-8k{+}bin & 87\,{\scriptsize$\pm$9} & 147\,{\scriptsize$\pm$10} & 3.6 / 5.6 & 9.5 / 15.0 & 1.33\,{\scriptsize$\pm$0.07}\\
+\bottomrule
+\end{tabular}

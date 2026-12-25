@@ -1,0 +1,534 @@
+{
+ "source": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+ "license": "US Census Bureau data: a US Government work, for which US copyright protection is not available (17 U.S.C. 105); no separate Census licence text was located",
+ "files": [
+  {
+   "year": 2018,
+   "layer": "state",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2018/shp/cb_2018_us_state_500k.zip",
+   "size": 3304931,
+   "sha256": "b37b0aede4378d85adc6fcdbd7ef67a3e2449b82025a499ddbe8a857dada8a5d",
+   "members": [
+    {
+     "member": "cb_2018_us_state_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2018_us_state_500k.dbf",
+     "size": 9058,
+     "sha256": "89eb50d0ae403c7d2efef682b4fb7e70842056935e5afd1e0e889d79f5ad4da8"
+    },
+    {
+     "member": "cb_2018_us_state_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2018_us_state_500k.shp",
+     "size": 4721868,
+     "sha256": "910ca4d7d6490ce286800ac857fcd384e001b140bc59b5c2c363c065645209c7"
+    },
+    {
+     "member": "cb_2018_us_state_500k.shp.ea.iso.xml",
+     "size": 17905,
+     "sha256": "eaa5c2b46932f1e4aa44cb83add8d18ea37b6b6805f377f063b4f16fffe0246c"
+    },
+    {
+     "member": "cb_2018_us_state_500k.shp.iso.xml",
+     "size": 32982,
+     "sha256": "5190ce1c3ff5f0f946e028fe9958d857c42c6d6e6504734a1f1659d99947148a"
+    },
+    {
+     "member": "cb_2018_us_state_500k.shx",
+     "size": 548,
+     "sha256": "81917f840e9868d2eda20e38b3922a67f1c709112f7efe58402337d50e8afd5f"
+    }
+   ]
+  },
+  {
+   "year": 2018,
+   "layer": "county",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2018/shp/cb_2018_us_county_500k.zip",
+   "size": 11530479,
+   "sha256": "aaa866af327754e1b80aa87bfb97b04a7209f4f871075aef84affb8f0b3afe67",
+   "members": [
+    {
+     "member": "cb_2018_us_county_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2018_us_county_500k.dbf",
+     "size": 527301,
+     "sha256": "762951580a761afeb267d9af7505985ccecbe07341b6ea762f4f12a87559bb51"
+    },
+    {
+     "member": "cb_2018_us_county_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2018_us_county_500k.shp",
+     "size": 16869220,
+     "sha256": "bad177d45a8daaad7a7a1cc99caf7173d035947f1b87f112bbd1526c58624887"
+    },
+    {
+     "member": "cb_2018_us_county_500k.shp.ea.iso.xml",
+     "size": 21756,
+     "sha256": "5b5b44641d15d6102754ffcb1ec393a833dd9be2ebd8ea4b0a9505884a2cc9c9"
+    },
+    {
+     "member": "cb_2018_us_county_500k.shp.iso.xml",
+     "size": 35636,
+     "sha256": "426704e0d24bc38e95cdd9c4fd71fdf66bc2e8a5fb9ad1eea62a5a5b4e3cf511"
+    },
+    {
+     "member": "cb_2018_us_county_500k.shx",
+     "size": 25964,
+     "sha256": "519c6d2f05a847e4d2972933677a3399d78bbbecc7cc9cde1adbf104de1d2598"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "layer": "state",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_us_state_500k.zip",
+   "size": 3301403,
+   "sha256": "22ed6c5050c6481bd375ad7b4fa4b1b741a90f8ac550e301555629ee5fa1b497",
+   "members": [
+    {
+     "member": "cb_2019_us_state_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2019_us_state_500k.dbf",
+     "size": 9058,
+     "sha256": "f76e5ffc9104dc6459f92bb876c2ae191a1a3d245d68c1bb39b7bf17305c8e30"
+    },
+    {
+     "member": "cb_2019_us_state_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2019_us_state_500k.shp",
+     "size": 4717872,
+     "sha256": "f5df082199d51e8d871d08e7ba45ad3f52d8d377665b588ae3c21e0e99644c60"
+    },
+    {
+     "member": "cb_2019_us_state_500k.shp.ea.iso.xml",
+     "size": 17905,
+     "sha256": "9801e29f83226f3e3dfaa2626da7dc7d2b4a476d942147cb7ab6a885fca4ea42"
+    },
+    {
+     "member": "cb_2019_us_state_500k.shp.iso.xml",
+     "size": 31538,
+     "sha256": "77150ea1b18b492d2335695d7a2928cd31602f86b34866902c94968352a8bdb8"
+    },
+    {
+     "member": "cb_2019_us_state_500k.shx",
+     "size": 548,
+     "sha256": "5624061289bf8a0c6a971a9a518489b4b6bbd5ddeb66d707f15648d44ace9b7b"
+    }
+   ]
+  },
+  {
+   "year": 2019,
+   "layer": "county",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_us_county_500k.zip",
+   "size": 11495204,
+   "sha256": "1c4b703cd34c3f5e5e6368f91f1bd80de9281ef81ad91e005844848df9976c4b",
+   "members": [
+    {
+     "member": "cb_2019_us_county_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2019_us_county_500k.dbf",
+     "size": 527301,
+     "sha256": "ea9dfa3874fbf2bd7be80fff05ad55631e143812597cc98162fc93b93add8cbf"
+    },
+    {
+     "member": "cb_2019_us_county_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2019_us_county_500k.shp",
+     "size": 16840972,
+     "sha256": "f13c65bd3e8d8c079fd254170221bc24889589656b3fcbc791f7b5848f7020e7"
+    },
+    {
+     "member": "cb_2019_us_county_500k.shp.ea.iso.xml",
+     "size": 21756,
+     "sha256": "7ffee7476d237c597c8b8696e8deb190046b65fca93b8bf84184135f49b4f077"
+    },
+    {
+     "member": "cb_2019_us_county_500k.shp.iso.xml",
+     "size": 34192,
+     "sha256": "4a4da063a0df3e45bca981f03be6f471d313888dda21c2221f045e311ed989c1"
+    },
+    {
+     "member": "cb_2019_us_county_500k.shx",
+     "size": 25964,
+     "sha256": "715688ce6dedbc13096e6eeeeac6aad3bdcca0913e57e5ea78509639cf485399"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "layer": "state",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_state_500k.zip",
+   "size": 3548589,
+   "sha256": "dcc877984a3e4d59c1ee8d068b6681517c545e0c1827b7e78a7c2c7cbb167da6",
+   "members": [
+    {
+     "member": "cb_2020_us_state_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2020_us_state_500k.dbf",
+     "size": 9058,
+     "sha256": "ac05070acffb1fade17094de2be5c5bc69ffe7b0f00e97e97a4991f34f2a180b"
+    },
+    {
+     "member": "cb_2020_us_state_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2020_us_state_500k.shp",
+     "size": 4948612,
+     "sha256": "b546282f12757621a42f8905d6ad2cb060f437776eecfd7243f6283df3556dbe"
+    },
+    {
+     "member": "cb_2020_us_state_500k.shp.ea.iso.xml",
+     "size": 16154,
+     "sha256": "65aa619821ab6f427bdec73aa12eb583e6a34cf3281698c870433fb17176cd35"
+    },
+    {
+     "member": "cb_2020_us_state_500k.shp.iso.xml",
+     "size": 44966,
+     "sha256": "18d4b57d53320bb88dd491c1a2d4d02ac382a000e9c3200718dd84cd1d296a4f"
+    },
+    {
+     "member": "cb_2020_us_state_500k.shx",
+     "size": 548,
+     "sha256": "25a68d04c74b474a992e4092a4e32aa1f75674c2b41157b537927df3c6674d1a"
+    }
+   ]
+  },
+  {
+   "year": 2020,
+   "layer": "county",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2020/shp/cb_2020_us_county_500k.zip",
+   "size": 12587934,
+   "sha256": "1a45c87a5a0c322514c9d5c9ebcba5eb9df313bd38962f6db56107ba0ccacc6f",
+   "members": [
+    {
+     "member": "cb_2020_us_county_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2020_us_county_500k.dbf",
+     "size": 1180828,
+     "sha256": "72a2dad5514aaf5476b42d8c5395130851a6692086b872d088fc65e404ca616f"
+    },
+    {
+     "member": "cb_2020_us_county_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2020_us_county_500k.shp",
+     "size": 18032348,
+     "sha256": "6338e1d5b9093370eb66345f70c6d2198e526247666453e6e959bb055125f05a"
+    },
+    {
+     "member": "cb_2020_us_county_500k.shp.ea.iso.xml",
+     "size": 26800,
+     "sha256": "cd1c8fb75f13be6aa81a72bac624c40448a423a76ac08d2db0f124700d7183f6"
+    },
+    {
+     "member": "cb_2020_us_county_500k.shp.iso.xml",
+     "size": 47626,
+     "sha256": "ee10bb8d48a618d54ddb78883313f29dd0881f275241798d81cf7719027678fe"
+    },
+    {
+     "member": "cb_2020_us_county_500k.shx",
+     "size": 25972,
+     "sha256": "93a856ebbb639724de450117a324870be1a3fb7f30d5a045e7cd382b7ae7276b"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "layer": "state",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2021/shp/cb_2021_us_state_500k.zip",
+   "size": 3321661,
+   "sha256": "6566a14a837c4f102371aca18babb0ae2305cdc86e0ac40298eb3d41066f1a8f",
+   "members": [
+    {
+     "member": "cb_2021_us_state_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2021_us_state_500k.dbf",
+     "size": 9058,
+     "sha256": "d20ab2d8b762816430781318a4f312b66aa351eb167c668c817c54a9c780ddc1"
+    },
+    {
+     "member": "cb_2021_us_state_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2021_us_state_500k.shp",
+     "size": 4697740,
+     "sha256": "4041681e91991640e1e0554cb8014592922bd3aeb39a050a806c38c427ef9532"
+    },
+    {
+     "member": "cb_2021_us_state_500k.shp.ea.iso.xml",
+     "size": 15908,
+     "sha256": "577948fee1e14acc0783269973a345571212a5e9371b3517b3ce25512261550e"
+    },
+    {
+     "member": "cb_2021_us_state_500k.shp.iso.xml",
+     "size": 32423,
+     "sha256": "5f074fee265fb7e5644fda6acd773fe014e8b3aee03e17f708a2b2fe0e56a513"
+    },
+    {
+     "member": "cb_2021_us_state_500k.shx",
+     "size": 548,
+     "sha256": "9d45a7e54d02331a5c58686cef16e0ffa53bc7fa6ec4cdb1162e1ce69ed7bec8"
+    }
+   ]
+  },
+  {
+   "year": 2021,
+   "layer": "county",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2021/shp/cb_2021_us_county_500k.zip",
+   "size": 11838247,
+   "sha256": "0262e163a6b2effa8e73863912814d499f6bdd07a05726960e0f4135ca62df1e",
+   "members": [
+    {
+     "member": "cb_2021_us_county_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2021_us_county_500k.dbf",
+     "size": 1180828,
+     "sha256": "263406c27466b8dd41ed22c1d498fbad59bea10415cc47a4f77f270c6cef0909"
+    },
+    {
+     "member": "cb_2021_us_county_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2021_us_county_500k.shp",
+     "size": 16837620,
+     "sha256": "d78457ade3064b7628623602da8b71e908b4fa97a3d2edbaaa780ad3c770a23f"
+    },
+    {
+     "member": "cb_2021_us_county_500k.shp.ea.iso.xml",
+     "size": 26550,
+     "sha256": "36c48969f84a9be6f3bca6d54e5bca7b699c23a3bf6530790f766ca04984070b"
+    },
+    {
+     "member": "cb_2021_us_county_500k.shp.iso.xml",
+     "size": 35074,
+     "sha256": "62b05547e097151a1d80e9dae7cc7b3edc2bf38f37daa525e11d2b4e6f17a1f9"
+    },
+    {
+     "member": "cb_2021_us_county_500k.shx",
+     "size": 25972,
+     "sha256": "7f60297a50eccab3e210f6eb7123a42db387837b29a8a17c81fb529e0bd3f140"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "layer": "state",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2022/shp/cb_2022_us_state_500k.zip",
+   "size": 3249727,
+   "sha256": "e9f6d897c8a75ccc98f07db2bf1cfa839e5f587ccf227401fa91e08026794b49",
+   "members": [
+    {
+     "member": "cb_2022_us_state_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2022_us_state_500k.dbf",
+     "size": 9058,
+     "sha256": "47b3d04db6c0408851b4c75d2635e9d06764fa18fc9cd9d6be54755334a0df35"
+    },
+    {
+     "member": "cb_2022_us_state_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2022_us_state_500k.shp",
+     "size": 4580628,
+     "sha256": "438b67af3be55c210f70789a0ba4eb8ac2518ee4424f633590ead19d1f962c3e"
+    },
+    {
+     "member": "cb_2022_us_state_500k.shp.ea.iso.xml",
+     "size": 16154,
+     "sha256": "ee65148de141cd960f383dec8ae06afdedb59b9a41f5d4d127d9e8dce8c9f4ac"
+    },
+    {
+     "member": "cb_2022_us_state_500k.shp.iso.xml",
+     "size": 44966,
+     "sha256": "3ac09d61cd43181965beb4708030cf5ef9ded0938b3249522c4bfaf7dfa58848"
+    },
+    {
+     "member": "cb_2022_us_state_500k.shx",
+     "size": 548,
+     "sha256": "58cded58f24356e50135efe7f44b69b17ae5492b8a644fdd34292c2a16b46851"
+    }
+   ]
+  },
+  {
+   "year": 2022,
+   "layer": "county",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2022/shp/cb_2022_us_county_500k.zip",
+   "size": 11656552,
+   "sha256": "4a2c23c5486916115137fed7e84a32a4dcfeae453d02840d3e3f1fd8efc3ba58",
+   "members": [
+    {
+     "member": "cb_2022_us_county_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2022_us_county_500k.dbf",
+     "size": 1181193,
+     "sha256": "465be482a7bbf16070e0af6b087dbd2edc332182a34725581a63b7160e8d6d3e"
+    },
+    {
+     "member": "cb_2022_us_county_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2022_us_county_500k.shp",
+     "size": 16739644,
+     "sha256": "eda039434f2e64f4ee5324b36c5fe5216e8911f489767a8fc17dc4875742c924"
+    },
+    {
+     "member": "cb_2022_us_county_500k.shp.ea.iso.xml",
+     "size": 26800,
+     "sha256": "e085d235b10bfe3461f542df0f1008f42b1d1321565c802ab346e50b65354b7e"
+    },
+    {
+     "member": "cb_2022_us_county_500k.shp.iso.xml",
+     "size": 47626,
+     "sha256": "c375cdb0c52fb28f86dc55da55fa268b8bc7b6b29ffb1e9e6c349d2a00e11653"
+    },
+    {
+     "member": "cb_2022_us_county_500k.shx",
+     "size": 25980,
+     "sha256": "5ef30b33c6080876c166cdd6f730fcc5522bafb69f1c2bf4e567cf74435d450d"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "layer": "state",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_500k.zip",
+   "size": 3249332,
+   "sha256": "4a9b4f5cf993cd23738ac49b58fbb556f1f097fcf5e404a9dc10348dd41f7432",
+   "members": [
+    {
+     "member": "cb_2023_us_state_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2023_us_state_500k.dbf",
+     "size": 9058,
+     "sha256": "7dacbc91d3b1264dbb5f87e953cf998dd6d66a6ed3213e8c3a2da6b0c2f1511f"
+    },
+    {
+     "member": "cb_2023_us_state_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2023_us_state_500k.shp",
+     "size": 4579236,
+     "sha256": "5ab16009ac3be5093302530a9f6b70099c0a981065730a85176560d8cc4e6b16"
+    },
+    {
+     "member": "cb_2023_us_state_500k.shp.ea.iso.xml",
+     "size": 16296,
+     "sha256": "f764ff3fbeafe5c525c14d35f36824f77a878205678752a9417ebaccb05d5a3d"
+    },
+    {
+     "member": "cb_2023_us_state_500k.shp.iso.xml",
+     "size": 44850,
+     "sha256": "fde2dc0d4f5b201ed882babcf6d3d92fbf0dcbbef4c5a907af7330561cce1683"
+    },
+    {
+     "member": "cb_2023_us_state_500k.shx",
+     "size": 548,
+     "sha256": "08f716b26a28eb2df97c1b9a2dee94ca2e2123d2459c14a4a383e5abb816b97f"
+    }
+   ]
+  },
+  {
+   "year": 2023,
+   "layer": "county",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_500k.zip",
+   "size": 11630077,
+   "sha256": "99d6597b1fc7767deef62e01d28d8b5dcbd578e151855f7dc0d173cbf5bf0868",
+   "members": [
+    {
+     "member": "cb_2023_us_county_500k.cpg",
+     "size": 5,
+     "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+     "member": "cb_2023_us_county_500k.dbf",
+     "size": 1181193,
+     "sha256": "c4871e89eee267954eb2ca1c6950377b6106d5baba2811adf7bcd542ac0f3c37"
+    },
+    {
+     "member": "cb_2023_us_county_500k.prj",
+     "size": 165,
+     "sha256": "0b9041e921d9ebb43247d314608fe9e38a0b008ee793067fc1806199ea1fb9dd"
+    },
+    {
+     "member": "cb_2023_us_county_500k.shp",
+     "size": 16728876,
+     "sha256": "b1e70f56324d8f6fdc2a3d6c8c114bb5424bae7a86e029a647ccbdddf581ecdb"
+    },
+    {
+     "member": "cb_2023_us_county_500k.shp.ea.iso.xml",
+     "size": 26929,
+     "sha256": "41ba8f834e03d423cddb979a106c6b4aae5005156881f95d9b49146d90e09b8c"
+    },
+    {
+     "member": "cb_2023_us_county_500k.shp.iso.xml",
+     "size": 47488,
+     "sha256": "07fc013d480c4aa9a9d2fc699187d5dba8c13182df64c8fe2aca9bed7c5ee534"
+    },
+    {
+     "member": "cb_2023_us_county_500k.shx",
+     "size": 25980,
+     "sha256": "b2d883586af561832873abf9054eb64a5fc6b979ee389aa82356ea25a837e070"
+    }
+   ]
+  }
+ ]
+}

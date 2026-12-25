@@ -1,0 +1,7 @@
+detected_by_scrub,detected_on_read,layout,read_ok,records_unparseable_after,region,silent_wrong_bytes_without_verify,strategy,trials
+300,300,file,0,0,payload,300,fixed-8k,300
+300,300,pack,0,0,payload,300,fixed-8k,300
+300,0,pack,300,21162,header,0,fixed-8k,300
+300,300,file,0,0,payload,300,cdcm-8k,300
+300,300,pack,0,0,payload,300,cdcm-8k,300
+300,0,pack,300,20388,header,0,cdcm-8k,300

@@ -1,0 +1,49 @@
+{
+ "description": "Frozen workload, concurrency levels and exclusion rules for bench/run_concurrency.py and bench/run_failures.py. Fixed before the final runs; the scripts read only this file.",
+ "store": {"chunker": "cdcm-8k", "manifest_format": "json", "durable": false, "dedup_scope": "global", "pack_bytes": 67108864},
+ "throughput": {
+  "tenants": ["ta", "tb", "tc", "td"],
+  "corpus_scale": 0.2,
+  "shared_seed_ingest": 9100,
+  "shared_seed_mixed": 9101,
+  "private_seed_base_ingest": 9200,
+  "private_seed_base_mixed": 9300,
+  "layouts": ["file", "pack"],
+  "writers": [1, 2, 4, 8],
+  "mixed_readers": [0, 4],
+  "reads_per_reader_readonly": 60,
+  "repeats": 3,
+  "plan_seed": 20261229,
+  "monitor_interval_s": 0.25
+ },
+ "leakage": {
+  "configs": {
+   "global+hidden": {"dedup_scope": "global", "expose_dedup_stats": false},
+   "global+constant-work": {"dedup_scope": "global", "expose_dedup_stats": false, "leak_mitigation": "constant_work"},
+   "global+random-threshold": {"dedup_scope": "global", "expose_dedup_stats": false, "leak_mitigation": "random_threshold", "threshold_max": 4},
+   "tenant-scoped": {"dedup_scope": "tenant", "expose_dedup_stats": false}
+  },
+  "layouts": ["file", "pack"],
+  "background_workers": [0, 2, 6],
+  "background_object_bytes": 262144,
+  "background_warmup_s": 0.5,
+  "runs": 5,
+  "sizes": [65536, 262144, 1048576],
+  "probes_per_class": 20,
+  "plan_seed": 20261230,
+  "n_perm": 5000,
+  "n_boot": 2000
+ },
+ "failures": {
+  "seeds": [1, 2, 3],
+  "prepopulate": {"tenants": ["ta", "tb", "tc"], "objects_per_tenant": 4, "object_bytes": 262144, "shared_fraction": 0.5},
+  "victim_bytes": 262144,
+  "durable": true,
+  "concurrent_kill": {"writers": 4, "delays_s": [0.3, 0.6, 1.0, 1.5, 2.0]}
+ },
+ "exclusion": {
+  "rule": "A throughput trial, a leakage (run, object size) block or a failure seed is valid when the one-minute load average at its start and at its end is at most 2 per logical core. Invalid units are kept in the raw files with valid=0 and are excluded from the reported statistics; no other exclusion is applied.",
+  "load_limit_per_core": 2.0,
+  "gate_wait_min_per_unit": 240
+ }
+}

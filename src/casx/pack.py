@@ -6,6 +6,11 @@ Appended bytes become reachable only when the service inserts their locations in
 transaction, so a crash before the commit leaves unreferenced bytes at the tail of a pack, which
 `recover` truncates. A known object written again (constant-work ingest) is appended again and the
 first location is kept, so the second copy is dead space until a compaction, which is not implemented.
+
+With `shared=True` several processes on one host may append to the same store: each append takes an
+exclusive flock on a per-(kind, scope) lock file, finds the newest pack and its current size under that
+lock, and writes the whole record before releasing it, so records never interleave. Two processes that
+append the same unknown chunk both write it; the first committed location wins and the other copy is dead.
 """
 
 from __future__ import annotations
@@ -17,6 +22,7 @@ from pathlib import Path
 
 from .errors import IntegrityError, InvalidInput
 from .hashing import ALGO_NAMES, ALGOS, digest, valid_hex
+from .locks import FileLock
 from .store import Fault, _F_NOCACHE, check_scope, fcntl
 
 MAGIC = b"CXR1"
@@ -39,7 +45,7 @@ class PackStore:
     layout = "pack"
 
     def __init__(self, root: str | os.PathLike, db: sqlite3.Connection, durable: bool = False, fault: Fault | None = None,
-                 pack_bytes: int = DEFAULT_PACK_BYTES):
+                 pack_bytes: int = DEFAULT_PACK_BYTES, shared: bool = False):
         if pack_bytes < HEADER.size + 1:
             raise InvalidInput("pack size too small")
         self.root = Path(root).resolve()
@@ -54,6 +60,10 @@ class PackStore:
         self._active: dict[tuple[int, str], tuple[int, int, int]] = {}
         self._dirty: set[int] = set()
         self._rfd: dict[tuple[str, bool], int] = {}
+        self.shared = shared
+        self._locks: dict[tuple[int, str], FileLock] = {}
+        self.append_lock_wait_s = 0.0
+        self._nrec = 0
 
     def _key(self, kind: str, scope: str, algo: str, hexd: str) -> tuple[int, str, int, bytes]:
         check_scope(scope)
@@ -93,20 +103,78 @@ class PackStore:
     def write(self, kind: str, scope: str, algo: str, hexd: str, data: bytes) -> None:
         k = self._key(kind, scope, algo, hexd)
         rec = HEADER.pack(MAGIC, k[0], k[2], len(data), k[3]) + data
-        n, fd = self._open_active(k[0], scope, len(rec))
-        start = self._active[(k[0], scope)][2]
-        done = 0
-        while done < len(rec):
-            done += os.write(fd, rec[done:])
-        self._active[(k[0], scope)] = (n, fd, start + len(rec))
-        self._dirty.add(fd)
+        if self.shared:
+            n, start = self._append_shared(k[0], scope, rec)
+        else:
+            n, fd = self._open_active(k[0], scope, len(rec))
+            start = self._active[(k[0], scope)][2]
+            self._write_all(fd, rec)
+            self._active[(k[0], scope)] = (n, fd, start + len(rec))
+            self._dirty.add(fd)
         self._pending.setdefault(k, (n, start + HEADER.size, len(data)))
 
+    def _write_all(self, fd: int, rec: bytes) -> None:
+        hook = self.fault
+        if hook is None:
+            done = 0
+            while done < len(rec):
+                done += os.write(fd, rec[done:])
+            return
+        i = self._nrec
+        self._nrec += 1
+        half = HEADER.size + (len(rec) - HEADER.size) // 2
+        for lo, hi in ((0, half), (half, len(rec))):
+            done = lo
+            while done < hi:
+                done += os.write(fd, rec[done:hi])
+            if hi == half:
+                hook("pack_mid_record", i)
+        hook("pack_after_record", i)
+
+    def _append_shared(self, kind: int, scope: str, rec: bytes) -> tuple[int, int]:
+        """Append one record under the (kind, scope) append lock; return (pack number, record start offset)."""
+        lock = self._locks.get((kind, scope))
+        if lock is None:
+            lock = self._locks[(kind, scope)] = FileLock(self.root / "packs" / KIND_NAMES[kind] / (scope or "_global") / ".append.lock")
+        self.append_lock_wait_s += lock.acquire(exclusive=True)
+        try:
+            cur = self._active.get((kind, scope))
+            if cur is None:
+                d = self.root / "packs" / KIND_NAMES[kind] / (scope or "_global")
+                nums = sorted(int(p.stem.split("-")[1]) for p in d.glob("pack-*.dat"))
+                n, fd = (nums[-1] if nums else 0), -1
+            else:
+                n, fd, _ = cur
+            while self.pack_path(kind, scope, n + 1).exists():
+                n += 1
+            if cur is None or cur[0] != n:
+                if fd >= 0:
+                    os.close(fd)
+                    self._dirty.discard(fd)
+                fd = os.open(self.pack_path(kind, scope, n), os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+            size = os.fstat(fd).st_size
+            if size > 0 and size + len(rec) > self.pack_bytes:
+                os.close(fd)
+                self._dirty.discard(fd)
+                n += 1
+                fd = os.open(self.pack_path(kind, scope, n), os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
+                size = os.fstat(fd).st_size
+            self._write_all(fd, rec)
+            self._active[(kind, scope)] = (n, fd, size + len(rec))
+            self._dirty.add(fd)
+            return n, size
+        finally:
+            lock.release()
+
     def prepare_commit(self) -> None:
+        if self.fault is not None:
+            self.fault("pack_before_fsync", 0)
         if self.durable:
             for fd in self._dirty:
                 os.fsync(fd)
         self._dirty.clear()
+        if self.fault is not None:
+            self.fault("pack_after_fsync", 0)
 
     def commit_locations(self, db: sqlite3.Connection) -> None:
         for k, (n, off, ln) in self._pending.items():
@@ -257,6 +325,9 @@ class PackStore:
             os.close(fd)
         self._active.clear()
         self._dirty.clear()
+        for lock in self._locks.values():
+            lock.close()
+        self._locks.clear()
 
 
 __all__ = ["PackStore", "HEADER", "MAGIC", "DEFAULT_PACK_BYTES"]

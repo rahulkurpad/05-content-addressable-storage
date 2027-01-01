@@ -1,0 +1,97 @@
+{
+ "as_expected": 138,
+ "cases": 138,
+ "mode": "full",
+ "provenance_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "provenance_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "silent_wrong_total": 0,
+ "units": [
+  {
+   "as_expected": 22,
+   "cases": 22,
+   "elapsed_s": 49.38242697715759,
+   "layout": "file",
+   "load1m_end": 15.23779296875,
+   "load1m_start": 11.24755859375,
+   "seed": 1,
+   "valid": 1
+  },
+  {
+   "as_expected": 24,
+   "cases": 24,
+   "elapsed_s": 24.19227123260498,
+   "layout": "pack",
+   "load1m_end": 15.2275390625,
+   "load1m_start": 15.23779296875,
+   "seed": 1,
+   "valid": 1
+  },
+  {
+   "as_expected": 22,
+   "cases": 22,
+   "elapsed_s": 49.3555121421814,
+   "layout": "file",
+   "load1m_end": 18.70654296875,
+   "load1m_start": 15.2275390625,
+   "seed": 2,
+   "valid": 1
+  },
+  {
+   "as_expected": 24,
+   "cases": 24,
+   "elapsed_s": 24.23646068572998,
+   "layout": "pack",
+   "load1m_end": 16.57470703125,
+   "load1m_start": 18.70654296875,
+   "seed": 2,
+   "valid": 1
+  },
+  {
+   "as_expected": 22,
+   "cases": 22,
+   "elapsed_s": 48.33861780166626,
+   "layout": "file",
+   "load1m_end": 18.466796875,
+   "load1m_start": 16.57470703125,
+   "seed": 3,
+   "valid": 1
+  },
+  {
+   "as_expected": 24,
+   "cases": 24,
+   "elapsed_s": 23.4478120803833,
+   "layout": "pack",
+   "load1m_end": 16.2705078125,
+   "load1m_start": 18.466796875,
+   "seed": 3,
+   "valid": 1
+  }
+ ],
+ "workload_sha256": "8030cc2aec293bd35900118470b0c91e3aa392ed87bdf369db43248a058ea8e8"
+}

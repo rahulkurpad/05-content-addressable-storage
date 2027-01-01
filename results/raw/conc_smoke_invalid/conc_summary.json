@@ -1,0 +1,97 @@
+{
+ "host": {
+  "cpu": "Apple M1 Pro",
+  "dedicated": false,
+  "logical_cpus": 10,
+  "memory_bytes": "34359738368",
+  "platform": "darwin",
+  "python": "3.13.13",
+  "sqlite": "3.51.0"
+ },
+ "leakage": {
+  "allow_loaded": false,
+  "background_levels": [
+   0,
+   2
+  ],
+  "elapsed_s": 63.57338905334473,
+  "load_max": 353.15625,
+  "load_min": 330.13037109375,
+  "mode": "quick",
+  "probes_per_class": 4,
+  "provenance_end": {
+   "code_dirty_vs_parent": true,
+   "code_object_ids": {
+    "bench": "aec4272231026d7521c2dfe7aae302fbb84cc7a3",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "9ff65dcf130cbd14a761d8c7225d9dee053cdb0b"
+   },
+   "parent_commit": "2c83a928a864803ab2a0d1e4eb9b93f27b5690f6",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "provenance_start": {
+   "code_dirty_vs_parent": true,
+   "code_object_ids": {
+    "bench": "aec4272231026d7521c2dfe7aae302fbb84cc7a3",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "9ff65dcf130cbd14a761d8c7225d9dee053cdb0b"
+   },
+   "parent_commit": "2c83a928a864803ab2a0d1e4eb9b93f27b5690f6",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "runs": 2,
+  "sizes": [
+   65536
+  ]
+ },
+ "throughput": {
+  "allow_loaded": false,
+  "elapsed_s": 274.84240198135376,
+  "load_max": 340.18896484375,
+  "load_min": 223.037109375,
+  "logical_bytes_per_phase": {
+   "ingest": 49929417,
+   "mixed": 46960387
+  },
+  "mode": "quick",
+  "provenance_end": {
+   "code_dirty_vs_parent": true,
+   "code_object_ids": {
+    "bench": "aec4272231026d7521c2dfe7aae302fbb84cc7a3",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "9ff65dcf130cbd14a761d8c7225d9dee053cdb0b"
+   },
+   "parent_commit": "2c83a928a864803ab2a0d1e4eb9b93f27b5690f6",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "provenance_start": {
+   "code_dirty_vs_parent": true,
+   "code_object_ids": {
+    "bench": "aec4272231026d7521c2dfe7aae302fbb84cc7a3",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "6d7f0062fabe751a134fa133f6e9f20cc956c0ec",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "9ff65dcf130cbd14a761d8c7225d9dee053cdb0b"
+   },
+   "parent_commit": "2c83a928a864803ab2a0d1e4eb9b93f27b5690f6",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "scale": 0.05,
+  "trials": 8
+ },
+ "workload_sha256": "8030cc2aec293bd35900118470b0c91e3aa392ed87bdf369db43248a058ea8e8"
+}

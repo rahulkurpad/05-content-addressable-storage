@@ -582,5 +582,271 @@
   "parent_commit": "e43eb85274c1882e66533c98e2635fd9c5bad551",
   "recorded_at": "2026-12-24T20:09:37-0800",
   "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_analyze_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/analyze_concurrency.py": "71090b135de7696cee312636340f5d4ff453da9e",
+   "bench/stats_extra.py": "594edb35edbb6b109d10c1e4c690a0d25878750c"
+  },
+  "loadavg": [
+   11.41455078125,
+   15.1123046875,
+   17.60595703125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/analyze_concurrency.py",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T10:13:23-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_analyze_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/analyze_concurrency.py": "71090b135de7696cee312636340f5d4ff453da9e",
+   "bench/stats_extra.py": "594edb35edbb6b109d10c1e4c690a0d25878750c"
+  },
+  "loadavg": [
+   14.2373046875,
+   15.89599609375,
+   17.9482421875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/analyze_concurrency.py",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T10:12:55-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_failures_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+   "bench/failure_child.py": "425a778fd4ed2253ffb802c2bfa4f9559a9a3132",
+   "bench/run_failures.py": "663b77658b0f10e4e3141e1ba686dea27f0f0d6d"
+  },
+  "loadavg": [
+   16.2705078125,
+   13.75634765625,
+   10.37353515625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_failures.py",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:11:53-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_failures_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+   "bench/failure_child.py": "425a778fd4ed2253ffb802c2bfa4f9559a9a3132",
+   "bench/run_failures.py": "663b77658b0f10e4e3141e1ba686dea27f0f0d6d"
+  },
+  "loadavg": [
+   11.24755859375,
+   9.74462890625,
+   8.25830078125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_failures.py",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:08:12-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_leakage_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/conc_workers.py": "e1f14ab1de6a819125c79e9075f8e53700d2570d",
+   "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+   "bench/run_concurrency.py": "672d874ab7f479a438b2944c60b1841b879f9d39"
+  },
+  "loadavg": [
+   14.95458984375,
+   16.0634765625,
+   18.01904296875
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_concurrency.py leakage",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T10:12:54-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_leakage_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/conc_workers.py": "e1f14ab1de6a819125c79e9075f8e53700d2570d",
+   "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+   "bench/run_concurrency.py": "672d874ab7f479a438b2944c60b1841b879f9d39"
+  },
+  "loadavg": [
+   19.62158203125,
+   18.71630859375,
+   16.27490234375
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_concurrency.py leakage",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:29:04-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_tests_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "tests/test_concurrency.py": "38eb59664de881a9ca61aa66d5492d90da40ef9d",
+   "tests/test_failures.py": "527735972dccc4458ed9ca61d1fca29a7c73b865"
+  },
+  "loadavg": [
+   11.24755859375,
+   9.74462890625,
+   8.25830078125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:08:11-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_tests_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "tests/test_concurrency.py": "38eb59664de881a9ca61aa66d5492d90da40ef9d",
+   "tests/test_failures.py": "527735972dccc4458ed9ca61d1fca29a7c73b865"
+  },
+  "loadavg": [
+   10.2470703125,
+   9.5419921875,
+   8.11376953125
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:07:20-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_throughput_end": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/conc_workers.py": "e1f14ab1de6a819125c79e9075f8e53700d2570d",
+   "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+   "bench/run_concurrency.py": "672d874ab7f479a438b2944c60b1841b879f9d39"
+  },
+  "loadavg": [
+   19.62158203125,
+   18.71630859375,
+   16.27490234375
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_concurrency.py throughput",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:29:03-0800",
+  "study_path": "studies/05-content-addressable-storage"
+ },
+ "conc_throughput_start": {
+  "code_dirty_vs_parent": false,
+  "code_object_ids": {
+   "bench": "dd03d9157604274991c47b79f223d3749124fa99",
+   "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+   "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+   "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+   "scripts": "3bed348e1c1595ed7c672ea5fa42081fcd2eca69",
+   "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+   "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+  },
+  "file_blobs": {
+   "bench/conc_workers.py": "e1f14ab1de6a819125c79e9075f8e53700d2570d",
+   "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+   "bench/run_concurrency.py": "672d874ab7f479a438b2944c60b1841b879f9d39"
+  },
+  "loadavg": [
+   16.2705078125,
+   13.75634765625,
+   10.37353515625
+  ],
+  "ncpu": 10,
+  "note": ".venv/bin/python bench/run_concurrency.py throughput",
+  "parent_commit": "a6362d622aa9be57a970b2104b38123bcaeffc98",
+  "recorded_at": "2026-12-31T09:11:53-0800",
+  "study_path": "studies/05-content-addressable-storage"
  }
 }

@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Build the named manuscript, the anonymous manuscript and the supplement with the pinned Tectonic engine, copy them
-# to submission/, and write submission/SHA256SUMS. The build is deterministic: same engine, same inputs, same bytes.
+# to submission/, and write submission/SHA256SUMS over every package file except itself and READINESS_CHECKLIST.md (a
+# status record, not a submitted file). The build is deterministic: same engine, same inputs, same bytes.
 # Usage: TECTONIC=/path/to/tectonic scripts/build_submission.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -17,6 +18,6 @@ done
 cp paper/paper.pdf submission/manuscript_named.pdf
 cp paper/paper_anonymous.pdf submission/manuscript_anonymous.pdf
 cp paper/supplement.pdf submission/supplement.pdf
-(cd submission && shasum -a 256 manuscript_named.pdf manuscript_anonymous.pdf supplement.pdf > SHA256SUMS)
+(cd submission && LC_ALL=C ls | grep -v -x -e SHA256SUMS -e READINESS_CHECKLIST.md | xargs shasum -a 256 > SHA256SUMS)
 cat submission/SHA256SUMS
 "$TECTONIC" --version

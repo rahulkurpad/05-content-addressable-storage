@@ -1,0 +1,221 @@
+{
+ "what": "Final run of scripts/concurrency_rerun.sh (concurrency throughput, contention leakage, simulated failures) from the clean committed tree 221f9a0, stopped before any gated unit ran because the host never passed the load gate.",
+ "limit_load1m": 20.0,
+ "ncpu": 10,
+ "gate_rule": "bench/concurrency_workload.json exclusion: a unit is valid only when the one-minute load at its start and end is at most 2 per logical core; each unit waits up to 240 minutes for the gate",
+ "stages_completed": [
+  "conc_tests (158 passed; start and end records in rerun_provenance.json)"
+ ],
+ "stage_waiting_when_stopped": "conc_failures: bench/run_failures.py was blocked in the load gate before its first unit (seed 1, file layout); no case ran and no fail_cases.csv was written",
+ "stages_not_started": [
+  "conc_throughput",
+  "conc_leakage",
+  "conc_analyze"
+ ],
+ "started": "2026-12-29T21:21:19-0800",
+ "stopped": "2026-12-30T01:14-0800",
+ "stopped_by": "the agent (SIGTERM to its own scripts/concurrency_rerun.sh and bench/run_failures.py); at the observed load the frozen 240-minute wait per unit would have taken about nine days before every unit ran, all of them invalid",
+ "load1m_observations": [
+  [
+   "2026-12-29T21:21",
+   317.4,
+   "rerun_provenance.json conc_tests_start"
+  ],
+  [
+   "2026-12-29T21:24",
+   334.1,
+   "rerun_provenance.json conc_failures_start"
+  ],
+  [
+   "2026-12-29T21:46",
+   384.3,
+   "uptime"
+  ],
+  [
+   "2026-12-29T21:52",
+   352.0,
+   "uptime"
+  ],
+  [
+   "2026-12-29T21:58",
+   350.0,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:03",
+   493.5,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:09",
+   490.8,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:15",
+   504.7,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:21",
+   491.8,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:26",
+   414.8,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:32",
+   326.7,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:38",
+   325.9,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:44",
+   345.1,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:50",
+   315.2,
+   "uptime"
+  ],
+  [
+   "2026-12-29T22:56",
+   398.6,
+   "uptime"
+  ],
+  [
+   "2026-12-29T23:01",
+   370.8,
+   "uptime"
+  ],
+  [
+   "2026-12-29T23:07",
+   403.8,
+   "uptime"
+  ],
+  [
+   "2026-12-29T23:13",
+   415.8,
+   "uptime"
+  ],
+  [
+   "2026-12-29T23:42",
+   313.6,
+   "uptime"
+  ],
+  [
+   "2026-12-29T23:44",
+   329.7,
+   "uptime"
+  ],
+  [
+   "2026-12-30T00:17",
+   326.1,
+   "uptime"
+  ],
+  [
+   "2026-12-30T00:46",
+   374.4,
+   "uptime"
+  ],
+  [
+   "2026-12-30T01:14",
+   554.2,
+   "uptime"
+  ]
+ ],
+ "load1m_min_observed": 313.6,
+ "valid_units": 0,
+ "smoke_runs": "results/raw/conc_smoke_invalid/ holds the earlier --quick smoke runs (2026-12-29 20:53-21:09, uncommitted code, load 220-361). They are invalid under the gate and are kept only as evidence that the harness runs; no number from them is reported.",
+ "attempt_provenance": {
+  "conc_failures_start": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "1e3cb91b578fda551678a4f9eb7b52e9b5486d48",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "e4c19cfb500f7552098025c7b4bb5afa42b61b60",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+   },
+   "file_blobs": {
+    "bench/concurrency_workload.json": "f5a33b8507a6ef85189efa11aa9b48a63f59a70f",
+    "bench/failure_child.py": "425a778fd4ed2253ffb802c2bfa4f9559a9a3132",
+    "bench/run_failures.py": "663b77658b0f10e4e3141e1ba686dea27f0f0d6d"
+   },
+   "loadavg": [
+    334.08642578125,
+    333.7109375,
+    300.58154296875
+   ],
+   "ncpu": 10,
+   "note": ".venv/bin/python bench/run_failures.py",
+   "parent_commit": "221f9a0c0006e49cf9b82535157a0deef1c7911b",
+   "recorded_at": "2026-12-29T21:24:52-0800",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "conc_tests_end": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "1e3cb91b578fda551678a4f9eb7b52e9b5486d48",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "e4c19cfb500f7552098025c7b4bb5afa42b61b60",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+   },
+   "file_blobs": {
+    "tests/test_concurrency.py": "38eb59664de881a9ca61aa66d5492d90da40ef9d",
+    "tests/test_failures.py": "527735972dccc4458ed9ca61d1fca29a7c73b865"
+   },
+   "loadavg": [
+    330.525390625,
+    333.01416015625,
+    300.14306640625
+   ],
+   "ncpu": 10,
+   "note": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+   "parent_commit": "221f9a0c0006e49cf9b82535157a0deef1c7911b",
+   "recorded_at": "2026-12-29T21:24:48-0800",
+   "study_path": "studies/05-content-addressable-storage"
+  },
+  "conc_tests_start": {
+   "code_dirty_vs_parent": false,
+   "code_object_ids": {
+    "bench": "1e3cb91b578fda551678a4f9eb7b52e9b5486d48",
+    "pyproject.toml": "e857fd1ecb6a10c00e0a6afe7f383c67d9230b64",
+    "requirements.in": "fbd7d04aaee4156fa648b84553682d40cb61215f",
+    "requirements.lock": "43bb5d5ae537c5612f67cb5132c460cc462d46c8",
+    "scripts": "e4c19cfb500f7552098025c7b4bb5afa42b61b60",
+    "src": "f949255ab48bcd97c611899bf9bdb18bdb6e708f",
+    "tests": "1e18b026921e3d9115c8d8f3550690b31f43ef9c"
+   },
+   "file_blobs": {
+    "tests/test_concurrency.py": "38eb59664de881a9ca61aa66d5492d90da40ef9d",
+    "tests/test_failures.py": "527735972dccc4458ed9ca61d1fca29a7c73b865"
+   },
+   "loadavg": [
+    317.408203125,
+    320.205078125,
+    286.66162109375
+   ],
+   "ncpu": 10,
+   "note": ".venv/bin/python -m pytest -q -p no:cacheprovider",
+   "parent_commit": "221f9a0c0006e49cf9b82535157a0deef1c7911b",
+   "recorded_at": "2026-12-29T21:21:19-0800",
+   "study_path": "studies/05-content-addressable-storage"
+  }
+ },
+ "attempt_provenance_note": "Start and end records written by scripts/concurrency_rerun.sh for the stages that began, moved here from rerun_provenance.json because no reported result depends on them. They were taken at local commit 221f9a0, which was later squashed into the commit that adds this file; that commit differs from 221f9a0 in code only in scripts/reproduce.sh (quick-mode smoke steps).",
+ "superseded_by": "The benchmark was rerun from clean commit 7016e6a on 2026-12-30 09:21-11:34 (records conc_*_start/_end in rerun_provenance.json); that run produced the reported results. This file documents the earlier attempt only."
+}

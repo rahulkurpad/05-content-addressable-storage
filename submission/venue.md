@@ -9,7 +9,7 @@ Basis (read from the MSST 2026 call for papers, https://www.msstconference.org/2
 - Review is double-blind and submission is through EasyChair. `manuscript_anonymous.pdf` is built for that.
 - No abstract word limit is stated in the 2026 call (re-read 2026-12-24) or visible on its public EasyChair page, so no venue limit could be verified. The abstract was shortened from 290 to about 200 words, and is now about 220 after the direction-neutral leakage measure was added. Re-check the 2027 call and the EasyChair submission form.
 - Formatting follows the standard IEEE conference proceedings format (US Letter), which the manuscript uses (`IEEEtran`, `conference` option).
-- MSST 2027 is announced for the week of May 17-21, 2027. **The 2027 call for papers was not yet published when this was checked.** The 2026 research-track deadline was April 2026, so a 2027 deadline in about April 2027 is plausible but unconfirmed. Re-check the site before submitting.
+- Re-read 2026-12-30 with `curl`: the 2026 call still states the 4-6 and 14-page limits excluding references, double-blind review, EasyChair, the IEEE conference format in US Letter, and the AI policy quoted below; `https://www.msstconference.org/2027/research-cfp.html` returned HTTP 404 and the home page text no longer mentions 2027. On 2026-12-24 MSST 2027 had been announced for the week of May 17-21, 2027. **The 2027 call for papers was not yet published when this was checked.** The 2026 research-track deadline was April 2026, so a 2027 deadline in about April 2027 is plausible but unconfirmed. Re-check the site before submitting.
 
 Fit and risk:
 

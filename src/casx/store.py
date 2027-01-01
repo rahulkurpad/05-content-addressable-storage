@@ -39,6 +39,7 @@ class BlobStore:
         for sub in ("chunks", "manifests", "tmp"):
             (self.root / sub).mkdir(parents=True, exist_ok=True)
         self._root_str = str(self.root) + os.sep
+        self._nwrites = 0
 
     def _path(self, kind: str, scope: str, algo: str, hexd: str) -> Path:
         check_scope(scope)
@@ -57,13 +58,28 @@ class BlobStore:
         final.parent.mkdir(parents=True, exist_ok=True)
         tmp = self.root / "tmp" / (os.urandom(8).hex() + ".part")
         fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        hook = self.fault
         try:
             with os.fdopen(fd, "wb") as f:
-                f.write(data)
+                if hook is None:
+                    f.write(data)
+                else:
+                    i = self._nwrites
+                    self._nwrites += 1
+                    f.write(data[: len(data) // 2])
+                    f.flush()
+                    hook("blob_mid_write", i)
+                    f.write(data[len(data) // 2 :])
+                    f.flush()
+                    hook("blob_before_fsync", i)
                 if self.durable:
                     f.flush()
                     os.fsync(f.fileno())
+                if hook is not None:
+                    hook("blob_after_fsync", i)
             os.replace(tmp, final)
+            if hook is not None:
+                hook("blob_after_rename", i)
         except BaseException:
             try:
                 os.unlink(tmp)
@@ -141,8 +157,8 @@ class BlobStore:
         return total
 
 
-def open_db(path: Path) -> sqlite3.Connection:
-    conn = sqlite3.connect(path, isolation_level=None)
+def open_db(path: Path, busy_timeout_s: float | None = None) -> sqlite3.Connection:
+    conn = sqlite3.connect(path, isolation_level=None) if busy_timeout_s is None else sqlite3.connect(path, isolation_level=None, timeout=busy_timeout_s)
     conn.execute("PRAGMA journal_mode=WAL")
     conn.execute("PRAGMA synchronous=NORMAL")
     conn.executescript(

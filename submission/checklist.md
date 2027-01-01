@@ -14,13 +14,15 @@ Status is as of the commit that adds this file. "Done" means a script or a read 
 | `data_code_statement.md` | Data and code availability | Done |
 | `ai_disclosure.md` | Long-form AI disclosure (short form is in the Acknowledgments) | Done; Owner must confirm three statements |
 | `venue.md` | Primary and fallback venue with sources | Done |
-| `SHA256SUMS` | Hashes of the three PDFs | Done |
+| `SHA256SUMS` | Hashes of every package file except itself and `READINESS_CHECKLIST.md` | Done |
+| `READINESS_CHECKLIST.md` | 20-row final readiness checklist; checked by `scripts/check_readiness.py` | Not submission-ready, see that file |
 
 ## Checks run
 
 | Check | Command | Result |
 |---|---|---|
-| Unit and property tests | `.venv/bin/python -m pytest -q -p no:cacheprovider` | 142 passed (140 in the clean rerun's tests stage; two tests for the direction-neutral AUC were added afterwards) |
+| Unit and property tests | `.venv/bin/python -m pytest -q -p no:cacheprovider` | 158 passed on 2026-12-30 (140 in the clean rerun's tests stage; two tests for the direction-neutral AUC and 16 for the shared multi-process mode and the failure harness were added afterwards) |
+| Concurrency and failure benchmark | `scripts/concurrency_rerun.sh` from clean commit a6362d6 on 2026-12-31 | Valid under the frozen gate: 43 of 48 throughput trials, 13 of 15 leakage blocks, 6 of 6 failure units; every cell of the plan has a valid unit; excluded units kept as `valid=0`; `verify_provenance.py b070181 --conc-commit a6362d6` exits 0 |
 | Leakage metrics | `.venv/bin/python bench/analyze.py` | Signed AUC and direction-neutral AUC A* = max(AUC, 1 - AUC) regenerated from `results/raw/security_leakage_probes.csv` and `results/raw/pack_leakage_probes.csv` for every configuration, first probe and second tenant, both layouts; no experiment was rerun and every other file in `results/raw/` is byte-identical |
 | Quick reproduction | `scripts/reproduce.sh --quick` | Completed into a scratch directory, including the packed-layout experiments; real-corpus stages skipped there because the corpora are not downloaded in quick mode |
 | Clean rerun | `scripts/clean_rerun.sh` (`WAIT_QUIET_MIN=240`), then the sweep and analysis stages in the README | Every timed and leakage experiment rerun from a clean committed tree on a quiet shared host; 22 stage records, all `code_dirty_vs_parent=false`; no load gate overridden; dedup-sweep CSVs and synthetic corpora reproduced byte for byte |

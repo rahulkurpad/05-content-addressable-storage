@@ -2,6 +2,7 @@
 # One-command reproduction: environment, tests, data, experiments, tables/figures, PDFs (named, anonymous, supplement).
 # Usage: scripts/reproduce.sh [--quick]
 #   --quick  2 seeds, 1 repeat, reduced experiments; every output goes to a scratch directory (printed at the end) and tracked files are not touched.
+#            Quick mode also smoke-runs the concurrency and failure benchmark; its full, gated run is scripts/concurrency_rerun.sh.
 # Environment: PYTHON (default python3.13; tested version is 3.13), TECTONIC (pinned engine 0.17.0),
 #   ALLOW_LOADED=1 to run timing while load exceeds 2 per core (results are then diagnostic), WAIT_QUIET_MIN=<minutes> to wait for a quiet host.
 set -euo pipefail
@@ -41,6 +42,11 @@ if [[ "$MODE" == "quick" || "${ALLOW_LOADED:-0}" == "1" ]]; then PACK_EXTRA="--a
 .venv/bin/python bench/run_security.py $QUICK_FLAG $PACK_EXTRA > /dev/null
 .venv/bin/python bench/run_pack.py $QUICK_FLAG $PACK_EXTRA
 .venv/bin/python bench/analyze.py
+if [[ "$MODE" == "quick" ]]; then
+  .venv/bin/python bench/run_failures.py --quick
+  .venv/bin/python bench/run_concurrency.py throughput leakage --quick
+  .venv/bin/python bench/analyze_concurrency.py --diagnostic-include-invalid
+fi
 .venv/bin/python bench/record_env.py --stage end
 
 if [[ "$MODE" == "quick" ]]; then

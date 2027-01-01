@@ -9,6 +9,7 @@
 \usepackage[hidelinks]{hyperref}
 \newif\ifanon\anonfalse
 \input{generated/macros.tex}
+\input{generated/macros_conc.tex}
 \graphicspath{{../results/figures/}}
 \newcommand{\sysname}{\textsc{casx}}
 \newcommand{\fit}[1]{\resizebox{\textwidth}{!}{\input{generated/#1.tex}}}
@@ -136,5 +137,28 @@ The layout benchmark ran from the same clean tree, after the load gate passed, e
 \centering\caption{Partial-overlap probes: first-probe AUC (present faster) / $A^{\ast}=\max(\mathrm{AUC}, 1-\mathrm{AUC})$ against fresh objects, and the fraction of the object the receipt reports as deduplicated.}
 \footnotesize\fit{table_partial}
 \end{table}
+
+\section{Concurrency}
+Valid trials only (\ConcTrialsValid{} of \ConcTrials{}); the exclusion rule and workload are in \texttt{bench/concurrency\_workload.json}, and excluded units stay in \texttt{results/raw/} with \texttt{valid=0}.
+
+\begin{table}[h]
+\centering\caption{Storage and recovery after each concurrent trial. Stored / unique: chunk bytes on disk over the bytes of unique chunks (median, maximum in brackets). Dead MiB: records no location points to. Recover, scrub and verify are run by one process after the writers finish.}
+\footnotesize\fit{table_conc_storage}
+\end{table}
+
+\begin{figure}[h]
+\centering\includegraphics[width=0.9\textwidth]{fig_conc_throughput.pdf}
+\caption{Ingest and read-only throughput (left; grey points are single trials) and per-object ingest latency (right) against the number of concurrent processes.}
+\end{figure}
+
+\begin{figure}[h]
+\centering\includegraphics[width=0.45\textwidth]{fig_conc_index.pdf}
+\caption{Chunk-index entries against committed logical bytes, sampled every 0.25\,s during the first valid trial of the smallest and largest valid $W$ per layout.}
+\end{figure}
+
+\begin{figure}[h]
+\centering\includegraphics[width=0.9\textwidth]{fig_conc_leakage.pdf}
+\caption{First-probe $A^{\ast}$ with $B$ background tenant processes (three object sizes pooled, run-bootstrap intervals). Dotted: mean $A^{\ast}$ under the permutation null.}
+\end{figure}
 
 \end{document}

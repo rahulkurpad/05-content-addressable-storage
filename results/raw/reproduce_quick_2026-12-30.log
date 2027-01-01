@@ -1,0 +1,75 @@
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3.1
+[notice] To update, run: ~/workspace/research-artifacts-wt-dd03ed4c8574fe00/studies/05-content-addressable-storage/.venv/bin/python -m pip install --upgrade pip
+........................................................................ [ 45%]
+........................................................................ [ 91%]
+..............                                                           [100%]
+158 passed in 51.31s
+seed 1: 9.7 MiB, 64 files
+seed 2: 10.6 MiB, 64 files
+[1/16] cdc-8k seed=1 rep=0 load=4.0
+[2/16] whole seed=2 rep=0 load=4.0
+[3/16] rabin-8k seed=1 rep=0 load=3.6
+[4/16] fastcdc-8k seed=1 rep=0 load=3.7
+[5/16] rabin-8k seed=2 rep=0 load=3.5
+[6/16] none seed=1 rep=0 load=3.5
+[7/16] cdc-8k+bin seed=1 rep=0 load=3.4
+[8/16] cdcm-8k seed=1 rep=0 load=3.5
+[9/16] cdc-8k+bin seed=2 rep=0 load=3.4
+[10/16] fixed-8k seed=2 rep=0 load=3.7
+[11/16] fastcdc-8k seed=2 rep=0 load=3.4
+[12/16] whole seed=1 rep=0 load=3.4
+[13/16] cdcm-8k seed=2 rep=0 load=3.2
+[14/16] cdc-8k seed=2 rep=0 load=3.0
+[15/16] none seed=2 rep=0 load=3.0
+[16/16] fixed-8k seed=1 rep=0 load=3.3
+wrote $TMPDIR/casx_quick.BxcLzg/raw/dedup_edit_sensitivity.csv 1560
+wrote $TMPDIR/casx_quick.BxcLzg/raw/dedup_chunk_sweep.csv 20
+wrote $TMPDIR/casx_quick.BxcLzg/raw/dedup_by_kind.csv 100
+wrote $TMPDIR/casx_quick.BxcLzg/raw/dedup_dup_rate.csv 40
+wrote $TMPDIR/casx_quick.BxcLzg/raw/dedup_tenant_scope.csv 16
+natural_earth: not downloaded; run the fetch script
+census_zip: not downloaded; run the fetch script
+census_extracted: not downloaded; run the fetch script
+usgs_dem: not downloaded; run bench/fetch_extended.py
+usgs_lpc: not downloaded; run bench/fetch_extended.py
+nist_cad_zip: not downloaded; run bench/fetch_extended.py
+nist_cad_ext: not downloaded; run bench/fetch_extended.py
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_corruption.csv 6
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_interrupted.csv 143
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_leakage_probes.csv 240
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_leakage_storage.csv 12
+[1/16] seed_2 pack cdcm-64k rep=0 load=6.9
+[2/16] seed_2 pack fixed-64k rep=0 load=6.9
+[3/16] seed_2 file cdcm-64k rep=0 load=6.6
+[4/16] seed_1 file cdcm-8k rep=0 load=6.4
+[5/16] seed_2 file fixed-64k rep=0 load=6.4
+[6/16] seed_1 pack cdcm-8k rep=0 load=6.4
+[7/16] seed_1 file fixed-64k rep=0 load=7.9
+[8/16] seed_1 file fixed-8k rep=0 load=7.3
+[9/16] seed_1 pack fixed-8k rep=0 load=7.3
+[10/16] seed_2 file fixed-8k rep=0 load=7.2
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_layout_trials.csv 10
+[11/16] seed_2 file cdcm-8k rep=0 load=6.9
+[12/16] seed_1 pack cdcm-64k rep=0 load=6.9
+[13/16] seed_2 pack fixed-8k rep=0 load=6.9
+[14/16] seed_2 pack cdcm-8k rep=0 load=6.9
+[15/16] seed_1 pack fixed-64k rep=0 load=6.9
+[16/16] seed_1 file cdcm-64k rep=0 load=6.5
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_layout_trials.csv 16
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_layout_trials.csv 16
+wrote $TMPDIR/casx_quick.BxcLzg/raw/pack_layout_real_trials.csv 0
+tables -> $TMPDIR/casx_quick.BxcLzg/paper_generated, figures -> $TMPDIR/casx_quick.BxcLzg/figures
+failures seed=1 file: 22/22 as expected, load 6.3->7.5
+failures seed=1 pack: 24/24 as expected, load 7.5->9.4
+[1/8] pack W=2 R=2 rep=0 ingest 108.4 MiB/s load 9.4->9.0 valid=1
+[2/8] file W=1 R=0 rep=0 ingest 28.8 MiB/s load 9.0->8.6 valid=1
+[3/8] file W=2 R=2 rep=0 ingest 41.2 MiB/s load 8.6->9.0 valid=1
+[4/8] pack W=1 R=2 rep=0 ingest 81.2 MiB/s load 9.0->8.6 valid=1
+[5/8] file W=1 R=2 rep=0 ingest 28.7 MiB/s load 8.6->9.9 valid=1
+[6/8] pack W=1 R=0 rep=0 ingest 80.1 MiB/s load 9.9->9.4 valid=1
+[7/8] file W=2 R=0 rep=0 ingest 37.3 MiB/s load 9.4->9.1 valid=1
+[8/8] pack W=2 R=0 rep=0 ingest 105.2 MiB/s load 9.1->8.9 valid=1
+leakage run=0 size=65536 load 8.9->8.5 valid=1
+leakage run=1 size=65536 load 8.5->10.4 valid=1
+quick run complete; outputs in $TMPDIR/casx_quick.BxcLzg (tracked files untouched)

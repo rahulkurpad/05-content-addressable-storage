@@ -2,6 +2,12 @@
 
 A digest is never authorization: every read goes through (principal, tenant, name)
 and the grants table; there is no API that fetches by digest on behalf of a principal.
+
+`shared=True` lets several processes on one host open the same store. SQLite (WAL) serializes the commit
+transactions and readers do not block; an ingest holds a shared flock on `store.lock` from its first
+write until its commit, and recovery and digest migration take it exclusively, so recovery never removes
+the not-yet-committed objects of a running ingest. The packed layout serializes appends per (kind, scope).
+`last_timing` records the lock waits of the last ingest. There is no cross-host or networked locking.
 """
 
 from __future__ import annotations
@@ -18,6 +24,7 @@ from pathlib import Path
 from .chunking import ChunkerSpec, chunk_lengths
 from .errors import AuthorizationError, IntegrityError, InvalidInput, ManifestError
 from .hashing import ALGO_NAMES, ALGOS, digest
+from .locks import FileLock
 from .manifest import FORMATS, Manifest, parse_manifest
 from .pack import DEFAULT_PACK_BYTES, PackStore
 from .store import BlobStore, Fault, check_scope, open_db
@@ -68,6 +75,8 @@ class CasService:
         secret: bytes | None = None,
         layout: str = "file",
         pack_bytes: int = DEFAULT_PACK_BYTES,
+        shared: bool = False,
+        busy_timeout_s: float = 600.0,
     ):
         if algo not in ALGOS:
             raise InvalidInput("unsupported algorithm")
@@ -88,15 +97,27 @@ class CasService:
         self._secret = secret if secret is not None else os.urandom(32)
         self.expose_dedup_stats = expose_dedup_stats
         self.fault = fault
-        self.db = open_db(self.root / "catalog.sqlite")
+        self.shared = shared
+        self.last_timing: dict[str, float] = {}
+        self.db = open_db(self.root / "catalog.sqlite", busy_timeout_s if shared else None)
+        self._lock = FileLock(self.root / "store.lock") if shared else None
         if layout == "pack":
-            self.store = PackStore(self.root, self.db, durable=durable, fault=fault, pack_bytes=pack_bytes)
+            self.store = PackStore(self.root, self.db, durable=durable, fault=fault, pack_bytes=pack_bytes, shared=shared)
         else:
             self.store = BlobStore(self.root, durable=durable, fault=fault)
 
     def close(self) -> None:
         self.store.close_fds()
         self.db.close()
+        if self._lock is not None:
+            self._lock.close()
+
+    def _exclusive(self) -> float:
+        return self._lock.acquire(exclusive=True) if self._lock is not None else 0.0
+
+    def _unlock(self) -> None:
+        if self._lock is not None:
+            self._lock.release()
 
     def _scope(self, tenant: str) -> str:
         check_scope(tenant)
@@ -139,6 +160,20 @@ class CasService:
         )
 
     def ingest(self, p: Principal, name: str, data: bytes, media_type: str | None = None) -> Receipt:
+        if self._lock is None:
+            return self._ingest(p, name, data, media_type)
+        t0 = time.perf_counter()
+        wait = self._lock.acquire(exclusive=False)
+        a0 = getattr(self.store, "append_lock_wait_s", 0.0)
+        try:
+            r = self._ingest(p, name, data, media_type)
+        finally:
+            self._lock.release()
+        self.last_timing.update(store_lock_s=wait, append_lock_s=getattr(self.store, "append_lock_wait_s", 0.0) - a0,
+                                total_s=time.perf_counter() - t0)
+        return r
+
+    def _ingest(self, p: Principal, name: str, data: bytes, media_type: str | None) -> Receipt:
         check_name(name)
         tenant = p.tenant
         self._authorize(p, tenant, name, "write")
@@ -178,7 +213,12 @@ class CasService:
         self._hook("before_commit")
         self.store.prepare_commit()
         db = self.db
-        db.execute("BEGIN IMMEDIATE")
+        if self.shared:
+            tb = time.perf_counter()
+            db.execute("BEGIN IMMEDIATE")
+            self.last_timing = {"db_lock_s": time.perf_counter() - tb}
+        else:
+            db.execute("BEGIN IMMEDIATE")
         try:
             self.store.commit_locations(db)
             for d, n in entries:
@@ -294,7 +334,19 @@ class CasService:
         return {"checked": checked, "bytes": nbytes, "bad": bad}
 
     def recover(self) -> dict:
-        """Remove temp files and unreferenced chunk/manifest files left by interrupted ingests (pack layout: truncate pack tails)."""
+        """Remove temp files and unreferenced chunk/manifest files left by interrupted ingests (pack layout: truncate pack tails).
+
+        With `shared=True` this waits for running ingests to finish and blocks new ones until it returns."""
+        wait = self._exclusive()
+        try:
+            out = self._recover()
+        finally:
+            self._unlock()
+        if self.shared:
+            out["store_lock_wait_s"] = wait
+        return out
+
+    def _recover(self) -> dict:
         if self.layout == "pack":
             return self.store.recover()
         removed_tmp = self.store.clean_tmp()
@@ -315,6 +367,13 @@ class CasService:
         """Rehash every asset version under `new_algo`; logical (tenant,name,version) is unchanged."""
         if new_algo not in ALGOS:
             raise InvalidInput("unsupported algorithm")
+        self._exclusive()
+        try:
+            return self._migrate(new_algo)
+        finally:
+            self._unlock()
+
+    def _migrate(self, new_algo: str) -> dict:
         na = ALGOS[new_algo]
         rows = self.db.execute("SELECT tenant,name,version,algo,manifest FROM assets WHERE algo<>?", (na,)).fetchall()
         done = 0
@@ -365,12 +424,19 @@ class CasService:
 
     def drop_unreferenced(self) -> dict:
         """Delete index rows with refs==0 and (via recover) their files; used after migration."""
+        self._exclusive()
+        try:
+            return self._drop_unreferenced()
+        finally:
+            self._unlock()
+
+    def _drop_unreferenced(self) -> dict:
         n = self.db.execute("DELETE FROM chunks WHERE refs<=0").rowcount
         if self.layout == "pack":
             live_chunks = {(r[0], ALGO_NAMES[r[1]], r[2].hex()) for r in self.db.execute("SELECT scope,algo,digest FROM chunks")}
             live_man = {(self._scope(r[0]), ALGO_NAMES[r[1]], r[2].hex()) for r in self.db.execute("SELECT tenant,algo,manifest FROM assets")}
             self.store.drop_locations(live_chunks, live_man)
-        r = self.recover()
+        r = self._recover()
         return {"index_rows_removed": n, **r}
 
     def stats(self) -> dict:
